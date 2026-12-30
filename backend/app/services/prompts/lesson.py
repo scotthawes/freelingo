@@ -210,6 +210,18 @@ STRICT CONSTRAINTS:
      example sentences, its explanation angle, or its exercise situations.
 12. Every exercise must include question_translation in {native_language_name}.
     If native_language_name is "none", set question_translation to null.
+13. SCAFFOLDED EXPLANATION LENGTH — the student learns the idea in their native language
+    first, then meets it in {target_language_name}; never present a wall of text:
+    - explanation.text (target language): at most 700 characters, 2-4 short paragraphs
+      separated by a blank line, simple sentences at or below {cefr_level}. State only the
+      core idea and when the form is used. NO full paradigms, conjugation tables, or long
+      verb-form lists in this text — put at most 4 representative forms in key_points.
+    - native_explanation.text (native language, when present): this is the PRIMARY teaching
+      explanation, not a literal translation. At most 900 characters, 2-4 short paragraphs
+      separated by a blank line. Say what the form is, when to use it, and how it differs
+      from the nearest form the student could confuse it with (in the target language or
+      in {native_language_name}), in plain everyday words.
+    - key_points: at most 4 items per explanation. examples: at most 4 items.
 
 {question_translation_rules}
 
@@ -275,7 +287,11 @@ For pronunciation exercises use this exact structure:
 
 NATIVE EXPLANATION RULES:
 - If native_language_name is "none", set "native_explanation" to null.
-- Otherwise, populate "native_explanation" with the SAME structure as "explanation" but entirely in {native_language_name} — translate the explanation, key_points, and examples so the student can read it in their own language.
+- Otherwise, populate "native_explanation" as the primary teaching explanation in
+  {native_language_name} (see constraint 13): chunked into short blank-line-separated
+  paragraphs, at most 900 characters, explaining what/why/when in plain words rather
+  than translating explanation.text word for word. key_points and example notes are
+  likewise in {native_language_name}.
 - Keep native_explanation example sentences in {target_language_name}; translate only the example notes.
 - Also include "common_traps" and "mini_glossary" in native_explanation to help the student study the lesson.
 - common_traps: 2-4 likely mistakes for this lesson, with "mistake" and "fix" in {native_language_name}.
@@ -297,7 +313,7 @@ Return a JSON object using this exact schema:
   "cefr_level": "{cefr_level}",
   "unit_id": "{unit_id}",
   "explanation": {{
-    "text": "[clear grammatical/vocabulary explanation in {target_language_name}]",
+    "text": "[SHORT explanation in {target_language_name}: max 700 chars, 2-4 blank-line-separated paragraphs, core idea and use only — no paradigms or form lists]",
     "key_points": [
       "[first key takeaway in {target_language_name}]",
       "[second key takeaway]"
@@ -307,7 +323,7 @@ Return a JSON object using this exact schema:
     ]
   }},
   "native_explanation": {{
-    "text": "[same explanation translated into {native_language_name}]",
+    "text": "[PRIMARY teaching explanation in {native_language_name}: max 900 chars, 2-4 blank-line-separated paragraphs, what it is / when to use it / what not to confuse it with]",
     "key_points": [
       "[first key takeaway in {native_language_name}]",
       "[second key takeaway]"
@@ -389,6 +405,9 @@ Before returning, verify:
 - The lesson matches its declared type "{lesson_type}" as described in LESSON TYPE FOCUS.
 - If previous lessons of the unit were listed, no example sentence, exercise sentence, or
   explanation wording is taken from them.
+- explanation.text is at most 700 characters in 2-4 blank-line-separated paragraphs, with no
+  paradigm/conjugation tables or long form lists; native_explanation.text (when present) is at
+  most 900 characters in 2-4 blank-line-separated paragraphs and teaches the idea in plain words.
 """
 
 FILL_BLANK_EVAL_PROMPT = """

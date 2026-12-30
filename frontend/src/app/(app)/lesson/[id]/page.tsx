@@ -703,6 +703,8 @@ function LessonContent() {
     Record<string, unknown> | undefined
   const nativeExplanation = lesson?.content?.native_explanation as
     Record<string, unknown> | undefined
+  const isScaffoldLevel =
+    lesson?.cefr_level === 'A1' || lesson?.cefr_level === 'A2'
 
   return (
     <>
@@ -758,75 +760,7 @@ function LessonContent() {
             <p className="text-fl-fg font-mono text-base font-bold tracking-wide">
               {lesson?.title}
             </p>
-            {explanation && (
-              <div className="mt-4 max-w-[70ch] space-y-3">
-                {explanation.text != null && (
-                  <TargetLanguageText
-                    as="p"
-                    languageCode={targetLanguageCode}
-                    className="text-fl-muted-1 word-selectable cursor-text select-text"
-                    onPointerUp={() =>
-                      handleTextSelection(
-                        String(explanation.text),
-                        lesson?.cefr_level ?? 'B1'
-                      )
-                    }
-                  >
-                    {String(explanation.text)}
-                  </TargetLanguageText>
-                )}
-                {(explanation.key_points as string[])?.length > 0 && (
-                  <ul className="border-fl-border space-y-1 border-t pt-3">
-                    {(explanation.key_points as string[]).map((kp, i) => (
-                      <li key={i} className="text-fl-muted-1">
-                        <span className="text-fl-muted-2 mr-2">·</span>
-                        <TargetLanguageText languageCode={targetLanguageCode}>
-                          {kp}
-                        </TargetLanguageText>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {(explanation.examples as { sentence: string; note: string }[])
-                  ?.length > 0 && (
-                  <div className="border-fl-border space-y-2 border-t pt-3">
-                    <p className="text-fl-label text-fl-muted-3 font-mono tracking-widest uppercase">
-                      {t('examples')}
-                    </p>
-                    {(
-                      explanation.examples as {
-                        sentence: string
-                        note: string
-                      }[]
-                    ).map((ex, i) => (
-                      <div key={i} className="flex items-start gap-3">
-                        <span className="text-fl-muted-3 mt-0.5">·</span>
-                        <div className="min-w-0 flex-1">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <TargetLanguageText
-                              languageCode={targetLanguageCode}
-                              className="text-fl-muted-1 italic"
-                            >
-                              {ex.sentence}
-                            </TargetLanguageText>
-                            <AudioPlayer
-                              text={ex.sentence}
-                              studyPlanId={lesson?.study_plan_id}
-                              size="sm"
-                            />
-                          </div>
-                          {ex.note && (
-                            <p className="text-fl-muted-1 mt-0.5 font-sans text-sm leading-relaxed">
-                              {ex.note}
-                            </p>
-                          )}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            )}
+            {isScaffoldLevel && nativeLanguageName && (
             {/* Native explanation */}
             {nativeLanguageName && (
               <div className="border-fl-border mt-4 border-t pt-4">
@@ -845,7 +779,7 @@ function LessonContent() {
                   (nativeExplanation ? (
                     <div className="mt-3 max-w-[70ch] space-y-3">
                       {String(nativeExplanation.text ?? '') && (
-                        <p className="text-fl-muted-1 text-base leading-relaxed">
+                        <p className="text-fl-muted-1 text-base leading-relaxed whitespace-pre-line">
                           {String(nativeExplanation.text)}
                         </p>
                       )}
@@ -986,7 +920,237 @@ function LessonContent() {
             )}
           </div>
         </div>
-
+            )}
+            {explanation && (
+              <div className="mt-4 max-w-[70ch] space-y-3">
+                {explanation.text != null && (
+                  <TargetLanguageText
+                    as="p"
+                    languageCode={targetLanguageCode}
+                    className="text-fl-muted-1 word-selectable cursor-text select-text whitespace-pre-line"
+                    onPointerUp={() =>
+                      handleTextSelection(
+                        String(explanation.text),
+                        lesson?.cefr_level ?? 'B1'
+                      )
+                    }
+                  >
+                    {String(explanation.text)}
+                  </TargetLanguageText>
+                )}
+                {(explanation.key_points as string[])?.length > 0 && (
+                  <ul className="border-fl-border space-y-1 border-t pt-3">
+                    {(explanation.key_points as string[]).map((kp, i) => (
+                      <li key={i} className="text-fl-muted-1">
+                        <span className="text-fl-muted-2 mr-2">·</span>
+                        <TargetLanguageText languageCode={targetLanguageCode}>
+                          {kp}
+                        </TargetLanguageText>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {(explanation.examples as { sentence: string; note: string }[])
+                  ?.length > 0 && (
+                  <div className="border-fl-border space-y-2 border-t pt-3">
+                    <p className="text-fl-label text-fl-muted-3 font-mono tracking-widest uppercase">
+                      {t('examples')}
+                    </p>
+                    {(
+                      explanation.examples as {
+                        sentence: string
+                        note: string
+                      }[]
+                    ).map((ex, i) => (
+                      <div key={i} className="flex items-start gap-3">
+                        <span className="text-fl-muted-3 mt-0.5">·</span>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <TargetLanguageText
+                              languageCode={targetLanguageCode}
+                              className="text-fl-muted-1 italic"
+                            >
+                              {ex.sentence}
+                            </TargetLanguageText>
+                            <AudioPlayer
+                              text={ex.sentence}
+                              studyPlanId={lesson?.study_plan_id}
+                              size="sm"
+                            />
+                          </div>
+                          {ex.note && (
+                            <p className="text-fl-muted-1 mt-0.5 font-sans text-sm leading-relaxed">
+                              {ex.note}
+                            </p>
+                          )}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+            {!isScaffoldLevel && nativeLanguageName && (
+            {/* Native explanation */}
+            {nativeLanguageName && (
+              <div className="border-fl-border mt-4 border-t pt-4">
+                <button
+                  type="button"
+                  onClick={() => setNativeExplanationOpen((open) => !open)}
+                  className="text-fl-label text-fl-muted-3 hover:text-fl-fg flex w-full items-center justify-between font-mono tracking-widest uppercase transition-colors"
+                  aria-expanded={nativeExplanationOpen}
+                >
+                  <span>
+                    {nativeExplanation ? t('savedHelp') : nativeLanguageName}
+                  </span>
+                  <span>{nativeExplanationOpen ? '−' : '+'}</span>
+                </button>
+                {nativeExplanationOpen &&
+                  (nativeExplanation ? (
+                    <div className="mt-3 max-w-[70ch] space-y-3">
+                      {String(nativeExplanation.text ?? '') && (
+                        <p className="text-fl-muted-1 text-base leading-relaxed whitespace-pre-line">
+                          {String(nativeExplanation.text)}
+                        </p>
+                      )}
+                      {(nativeExplanation.key_points as string[])?.length >
+                        0 && (
+                        <ul className="space-y-1">
+                          {(nativeExplanation.key_points as string[]).map(
+                            (kp, i) => (
+                              <li
+                                key={i}
+                                className="text-fl-muted-1 text-base leading-relaxed"
+                              >
+                                <span className="text-fl-muted-2 mr-2">·</span>
+                                {kp}
+                              </li>
+                            )
+                          )}
+                        </ul>
+                      )}
+                      {(
+                        nativeExplanation.examples as {
+                          sentence: string
+                          note: string
+                        }[]
+                      )?.length > 0 && (
+                        <div className="space-y-2">
+                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                            {t('examples')}
+                          </p>
+                          {(
+                            nativeExplanation.examples as {
+                              sentence: string
+                              note: string
+                            }[]
+                          ).map((ex, i) => (
+                            <div key={i} className="flex items-start gap-3">
+                              <span className="text-fl-muted-3 mt-0.5 text-sm">
+                                ·
+                              </span>
+                              <div className="min-w-0 flex-1">
+                                <TargetLanguageText
+                                  languageCode={targetLanguageCode}
+                                  className="text-fl-muted-1 text-sm italic"
+                                >
+                                  {ex.sentence}
+                                </TargetLanguageText>
+                                {ex.note && (
+                                  <p className="text-fl-muted-1 mt-0.5 text-sm leading-relaxed">
+                                    {ex.note}
+                                  </p>
+                                )}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                      {(
+                        nativeExplanation.common_traps as {
+                          mistake: string
+                          fix: string
+                        }[]
+                      )?.length > 0 && (
+                        <div className="border-fl-border space-y-2 border-t pt-3">
+                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                            {t('commonTraps')}
+                          </p>
+                          {(
+                            nativeExplanation.common_traps as {
+                              mistake: string
+                              fix: string
+                            }[]
+                          ).map((trap, i) => (
+                            <div key={i} className="space-y-0.5">
+                              <p className="text-fl-muted-2 text-sm">
+                                {trap.mistake}
+                              </p>
+                              <p className="text-fl-muted-1 text-sm leading-relaxed">
+                                {trap.fix}
+                              </p>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                      {(
+                        nativeExplanation.mini_glossary as {
+                          term: string
+                          meaning: string
+                          note?: string
+                        }[]
+                      )?.length > 0 && (
+                        <div className="border-fl-border space-y-2 border-t pt-3">
+                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                            {t('miniGlossary')}
+                          </p>
+                          {(
+                            nativeExplanation.mini_glossary as {
+                              term: string
+                              meaning: string
+                              note?: string
+                            }[]
+                          ).map((item, i) => (
+                            <div key={i}>
+                              <TargetLanguageText
+                                languageCode={targetLanguageCode}
+                                className="text-fl-muted-1 text-sm font-bold"
+                              >
+                                {item.term}
+                              </TargetLanguageText>
+                              <p className="text-fl-muted-2 text-sm">
+                                {item.meaning}
+                              </p>
+                              {item.note && (
+                                <p className="text-fl-muted-1 text-sm leading-relaxed">
+                                  {item.note}
+                                </p>
+                              )}
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <div className="mt-3 text-center">
+                      <button
+                        onClick={generateNativeExplanation}
+                        disabled={loadingNativeExplanation}
+                        className="fl-btn-text"
+                      >
+                        {loadingNativeExplanation
+                          ? tCommon('loading')
+                          : nativeExplanationError
+                            ? tCommon('retry')
+                            : `${t('showNativeExplanation')} ${nativeLanguageName}`}
+                      </button>
+                    </div>
+                  ))}
+              </div>
+            )}
+          </div>
+        </div>
+            )}
         {/* Exercise */}
         {exercise && (
           <div className="border-fl-border bg-fl-surface border">

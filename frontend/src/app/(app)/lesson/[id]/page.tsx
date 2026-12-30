@@ -135,11 +135,19 @@ function ChunkCarousel({
   paragraphs: string[]
   renderParagraph: (paragraph: string, index: number) => ReactNode
 }) {
+  return (
+    <NodeCarousel
+      items={paragraphs.map((paragraph, i) => renderParagraph(paragraph, i))}
+    />
+  )
+}
+
+function NodeCarousel({ items }: { items: ReactNode[] }) {
   const [index, setIndex] = useState(0)
   const touchStartX = useRef<number | null>(null)
-  const clamped = Math.min(index, Math.max(paragraphs.length - 1, 0))
-  if (paragraphs.length <= 1) {
-    return <>{paragraphs.map((paragraph, i) => renderParagraph(paragraph, i))}</>
+  const clamped = Math.min(index, Math.max(items.length - 1, 0))
+  if (items.length <= 1) {
+    return <>{items}</>
   }
   return (
     <div>
@@ -151,11 +159,11 @@ function ChunkCarousel({
           if (touchStartX.current == null) return
           const delta = event.changedTouches[0].clientX - touchStartX.current
           touchStartX.current = null
-          if (delta < -40) setIndex((value) => Math.min(value + 1, paragraphs.length - 1))
+          if (delta < -40) setIndex((value) => Math.min(value + 1, items.length - 1))
           else if (delta > 40) setIndex((value) => Math.max(value - 1, 0))
         }}
       >
-        {renderParagraph(paragraphs[clamped], clamped)}
+        {items[clamped]}
       </div>
       <div className="mt-3 flex items-center justify-between">
         <button
@@ -168,7 +176,7 @@ function ChunkCarousel({
           <ChevronLeft className="h-5 w-5" />
         </button>
         <div className="flex items-center gap-2">
-          {paragraphs.map((_, i) => (
+          {items.map((_, i) => (
             <button
               key={i}
               type="button"
@@ -181,15 +189,15 @@ function ChunkCarousel({
             />
           ))}
           <span className="text-fl-muted-2 ml-2 text-xs font-semibold">
-            {clamped + 1} / {paragraphs.length}
+            {clamped + 1} / {items.length}
           </span>
         </div>
         <button
           type="button"
           aria-label="Next"
-          disabled={clamped === paragraphs.length - 1}
+          disabled={clamped === items.length - 1}
           onClick={() =>
-            setIndex((value) => Math.min(value + 1, paragraphs.length - 1))
+            setIndex((value) => Math.min(value + 1, items.length - 1))
           }
           className="fl-btn-icon border-fl-border bg-fl-surface-2 rounded-full border disabled:opacity-40"
         >
@@ -977,14 +985,14 @@ function LessonContent() {
                       )}
                       {(nativeExplanation.key_points as string[])?.length >
                         0 && (
-                        <ul className="space-y-1">
+                        <ul className="space-y-2">
                           {(nativeExplanation.key_points as string[]).map(
                             (kp, i) => (
                               <li
                                 key={i}
-                                className="text-fl-muted-1 text-base leading-relaxed"
+                                className="bg-fl-surface-2 text-fl-fg-2 flex items-start gap-2 rounded-lg border px-3 py-2 text-sm leading-relaxed"
                               >
-                                <span className="text-fl-muted-2 mr-2">·</span>
+                                <span className="text-fl-tense-a font-bold">✓</span>
                                 {kp}
                               </li>
                             )
@@ -1007,10 +1015,10 @@ function LessonContent() {
                               note: string
                             }[]
                           ).map((ex, i) => (
-                            <div key={i} className="flex items-start gap-3">
-                              <span className="text-fl-muted-3 mt-0.5 text-sm">
-                                ·
-                              </span>
+                            <div
+                              key={i}
+                              className="border-fl-border bg-fl-surface rounded-lg border px-3 py-2"
+                            >
                               <div className="min-w-0 flex-1">
                                 <TargetLanguageText
                                   languageCode={targetLanguageCode}
@@ -1044,12 +1052,17 @@ function LessonContent() {
                               fix: string
                             }[]
                           ).map((trap, i) => (
-                            <div key={i} className="space-y-0.5">
-                              <p className="text-fl-muted-2 text-sm">
-                                {trap.mistake}
+                            <div
+                              key={i}
+                              className="border-fl-warning/50 bg-fl-warning/5 rounded-lg border border-l-4 px-3 py-2"
+                            >
+                              <p className="text-fl-muted-2 flex items-start gap-2 text-sm">
+                                <span className="text-fl-error-fg font-bold">✕</span>
+                                <span>{trap.mistake}</span>
                               </p>
-                              <p className="text-fl-muted-1 text-sm leading-relaxed">
-                                {trap.fix}
+                              <p className="text-fl-fg-2 mt-1 flex items-start gap-2 text-sm leading-relaxed">
+                                <span className="text-fl-success font-bold">✓</span>
+                                <span>{trap.fix}</span>
                               </p>
                             </div>
                           ))}
@@ -1073,7 +1086,10 @@ function LessonContent() {
                               note?: string
                             }[]
                           ).map((item, i) => (
-                            <div key={i}>
+                            <div
+                              key={i}
+                              className="border-fl-border bg-fl-surface rounded-lg border px-3 py-2"
+                            >
                               <TargetLanguageText
                                 languageCode={targetLanguageCode}
                                 className="text-fl-muted-1 text-sm font-bold"
@@ -1159,10 +1175,13 @@ function LessonContent() {
                     )}
                   />}
                 {(explanation.key_points as string[])?.length > 0 && (
-                  <ul className="border-fl-border space-y-1 border-t pt-3">
+                  <ul className="border-fl-border mt-4 space-y-2 border-t pt-3">
                     {(explanation.key_points as string[]).map((kp, i) => (
-                      <li key={i} className="text-fl-muted-1">
-                        <span className="text-fl-muted-2 mr-2">·</span>
+                      <li
+                        key={i}
+                        className="bg-fl-surface-2 text-fl-fg-2 flex items-start gap-2 rounded-lg border px-3 py-2 text-sm leading-relaxed"
+                      >
+                        <span className="text-fl-tense-a font-bold">✓</span>
                         <TargetLanguageText languageCode={targetLanguageCode}>
                           {kp}
                         </TargetLanguageText>
@@ -1176,19 +1195,22 @@ function LessonContent() {
                     <p className="text-fl-label text-fl-muted-3 font-mono tracking-widest uppercase">
                       {t('examples')}
                     </p>
-                    {(
-                      explanation.examples as {
-                        sentence: string
-                        note: string
-                      }[]
-                    ).map((ex, i) => (
-                      <div key={i} className="flex items-start gap-3">
-                        <span className="text-fl-muted-3 mt-0.5">·</span>
-                        <div className="min-w-0 flex-1">
+                    <NodeCarousel
+                      items={(
+                        explanation.examples as {
+                          sentence: string
+                          note: string
+                        }[]
+                      ).map((ex, i) => (
+                        <div
+                          key={i}
+                          className="border-fl-border bg-fl-surface-2 rounded-xl border px-4 py-3"
+                        >
+                          <div className="min-w-0 flex-1">
                           <div className="flex flex-wrap items-center gap-2">
                             <TargetLanguageText
                               languageCode={targetLanguageCode}
-                              className="text-fl-muted-1 italic"
+                              className="text-fl-fg text-base italic"
                             >
                               {ex.sentence}
                             </TargetLanguageText>
@@ -1203,9 +1225,10 @@ function LessonContent() {
                               {ex.note}
                             </p>
                           )}
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      ))}
+                    />
                   </div>
                 )}
               </div>
@@ -1252,14 +1275,14 @@ function LessonContent() {
                       )}
                       {(nativeExplanation.key_points as string[])?.length >
                         0 && (
-                        <ul className="space-y-1">
+                        <ul className="space-y-2">
                           {(nativeExplanation.key_points as string[]).map(
                             (kp, i) => (
                               <li
                                 key={i}
-                                className="text-fl-muted-1 text-base leading-relaxed"
+                                className="bg-fl-surface-2 text-fl-fg-2 flex items-start gap-2 rounded-lg border px-3 py-2 text-sm leading-relaxed"
                               >
-                                <span className="text-fl-muted-2 mr-2">·</span>
+                                <span className="text-fl-tense-a font-bold">✓</span>
                                 {kp}
                               </li>
                             )
@@ -1282,10 +1305,10 @@ function LessonContent() {
                               note: string
                             }[]
                           ).map((ex, i) => (
-                            <div key={i} className="flex items-start gap-3">
-                              <span className="text-fl-muted-3 mt-0.5 text-sm">
-                                ·
-                              </span>
+                            <div
+                              key={i}
+                              className="border-fl-border bg-fl-surface rounded-lg border px-3 py-2"
+                            >
                               <div className="min-w-0 flex-1">
                                 <TargetLanguageText
                                   languageCode={targetLanguageCode}
@@ -1319,12 +1342,17 @@ function LessonContent() {
                               fix: string
                             }[]
                           ).map((trap, i) => (
-                            <div key={i} className="space-y-0.5">
-                              <p className="text-fl-muted-2 text-sm">
-                                {trap.mistake}
+                            <div
+                              key={i}
+                              className="border-fl-warning/50 bg-fl-warning/5 rounded-lg border border-l-4 px-3 py-2"
+                            >
+                              <p className="text-fl-muted-2 flex items-start gap-2 text-sm">
+                                <span className="text-fl-error-fg font-bold">✕</span>
+                                <span>{trap.mistake}</span>
                               </p>
-                              <p className="text-fl-muted-1 text-sm leading-relaxed">
-                                {trap.fix}
+                              <p className="text-fl-fg-2 mt-1 flex items-start gap-2 text-sm leading-relaxed">
+                                <span className="text-fl-success font-bold">✓</span>
+                                <span>{trap.fix}</span>
                               </p>
                             </div>
                           ))}
@@ -1348,7 +1376,10 @@ function LessonContent() {
                               note?: string
                             }[]
                           ).map((item, i) => (
-                            <div key={i}>
+                            <div
+                              key={i}
+                              className="border-fl-border bg-fl-surface rounded-lg border px-3 py-2"
+                            >
                               <TargetLanguageText
                                 languageCode={targetLanguageCode}
                                 className="text-fl-muted-1 text-sm font-bold"
@@ -1562,7 +1593,7 @@ function LessonContent() {
                     return (
                       <label
                         key={opt}
-                        className={`flex w-full items-center gap-3 border px-4 py-3 text-left transition-colors ${
+                        className={`flex w-full items-center gap-3 rounded-xl border px-4 py-3 text-left transition-colors ${
                           isCorrect
                             ? 'text-fl-fg border-fl-success/50 bg-fl-success/5'
                             : isWrongSelection
@@ -1626,7 +1657,7 @@ function LessonContent() {
               ) : exercise.exercise_type === 'pronunciation' ? (
                 <div className="space-y-4">
                   {/* Target phrase + listen button */}
-                  <div className="border-fl-border bg-fl-bg flex flex-wrap items-center gap-3 border px-4 py-4">
+                  <div className="border-fl-border bg-fl-surface-2 flex flex-wrap items-center gap-3 rounded-xl border px-4 py-4">
                     <TargetLanguageText
                       languageCode={targetLanguageCode}
                       className="text-fl-fg flex-1 font-bold"
@@ -1932,28 +1963,33 @@ function LessonContent() {
             []) as LessonVocabularyItem[]
           if (!vocabItems.length) return null
           return (
-            <div className="border-fl-border bg-fl-surface border p-5">
+            <div className="border-fl-border bg-fl-surface rounded-xl border p-5 shadow-sm">
               <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
                 {t('vocabulary')}
               </p>
-              <div className="space-y-3">
-                {vocabItems.map((item, idx) => (
-                  <div key={idx} className="border-fl-border border px-4 py-3">
+              <NodeCarousel
+                items={vocabItems.map((item, idx) => (
+                  <div
+                    key={idx}
+                    className="border-fl-border bg-fl-surface-2 rounded-xl border px-4 py-3"
+                  >
                     <div className="mb-2 flex flex-wrap items-start justify-between gap-3">
                       <div className="min-w-0 flex-1">
                         {item.word && (
                           <TargetLanguageText
                             as="p"
                             languageCode={targetLanguageCode}
-                            className="text-fl-fg font-semibold"
+                            className="text-fl-fg text-lg font-bold"
                             reading={item.reading}
                           >
                             {item.word}
                           </TargetLanguageText>
                         )}
                         {item.translation && (
-                          <p className="text-fl-muted-2 mt-1 text-sm">
-                            {item.translation}
+                          <p className="mt-1.5">
+                            <span className="border-fl-accent text-fl-accent inline-block rounded-full border px-2 py-0.5 text-sm font-medium">
+                              {item.translation}
+                            </span>
                           </p>
                         )}
                       </div>
@@ -1975,7 +2011,7 @@ function LessonContent() {
                       </TargetLanguageText>
                     )}
                     {item.example && (
-                      <div className="border-fl-border mt-3 border-t pt-3">
+                      <div className="border-fl-border bg-fl-surface mt-3 rounded-lg border px-3 py-2">
                         <TargetLanguageText
                           as="p"
                           languageCode={targetLanguageCode}
@@ -1991,13 +2027,14 @@ function LessonContent() {
                       </div>
                     )}
                     {item.note && (
-                      <p className="text-fl-hint text-fl-muted-3 mt-3 text-sm">
+                      <p className="text-fl-muted-2 mt-3 text-sm">
+                        <span className="text-fl-tense-b font-bold">Note: </span>
                         {item.note}
                       </p>
                     )}
                   </div>
                 ))}
-              </div>
+              />
             </div>
           )
         })()}
@@ -2007,7 +2044,7 @@ function LessonContent() {
           const grammarRefs = (lesson?.content?.grammar_refs ?? []) as string[]
           if (!grammarRefs.length) return null
           return (
-            <div className="border-fl-border bg-fl-surface border p-5">
+            <div className="border-fl-border bg-fl-surface rounded-xl border p-5 shadow-sm">
               <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
                 {t('relatedGrammar')}
               </p>
@@ -2019,7 +2056,7 @@ function LessonContent() {
                     <Link
                       key={slug}
                       href={`/grammar/${slug}`}
-                      className="fl-btn-secondary fl-btn-compact"
+                      className="fl-btn-secondary fl-btn-compact rounded-full"
                     >
                       ● {topic.title}
                     </Link>

@@ -761,6 +761,7 @@ function LessonContent() {
               {lesson?.title}
             </p>
             {isScaffoldLevel && nativeLanguageName && (
+              <>
             {/* Native explanation */}
             {nativeLanguageName && (
               <div className="border-fl-border mt-4 border-t pt-4">
@@ -918,8 +919,7 @@ function LessonContent() {
                   ))}
               </div>
             )}
-          </div>
-        </div>
+              </>
             )}
             {explanation && (
               <div className="mt-4 max-w-[70ch] space-y-3">
@@ -991,6 +991,7 @@ function LessonContent() {
               </div>
             )}
             {!isScaffoldLevel && nativeLanguageName && (
+              <>
             {/* Native explanation */}
             {nativeLanguageName && (
               <div className="border-fl-border mt-4 border-t pt-4">
@@ -1148,9 +1149,11 @@ function LessonContent() {
                   ))}
               </div>
             )}
+              </>
+            )}
           </div>
         </div>
-            )}
+
         {/* Exercise */}
         {exercise && (
           <div className="border-fl-border bg-fl-surface border">

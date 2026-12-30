@@ -11,7 +11,21 @@ import {
 import { useParams, useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
-import { Check, ChevronLeft, ChevronRight, Diff, X } from 'lucide-react'
+import {
+  BookMarked,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Diff,
+  GraduationCap,
+  Hourglass,
+  Languages,
+  Lightbulb,
+  ListChecks,
+  Quote,
+  TriangleAlert,
+  X,
+} from 'lucide-react'
 import { apiFetch } from '@/lib/api'
 import { useProgressStore } from '@/store/progress'
 import { useLanguageStore, waitForLanguageSwitch } from '@/store/language'
@@ -220,7 +234,8 @@ function PastTenseTimeline({ title }: { title?: string }) {
   }, [])
   return (
     <div className="border-fl-border bg-fl-surface-2 mt-4 rounded-xl border p-4">
-      <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
+      <p className="text-fl-label text-fl-muted-2 mb-3 flex items-center gap-1.5 font-mono tracking-widest uppercase">
+        <Hourglass className="h-3.5 w-3.5" aria-hidden="true" />
         {title ?? 'Timeline'}
       </p>
       <div>
@@ -954,7 +969,8 @@ function LessonContent() {
                   className="text-fl-label text-fl-muted-3 hover:text-fl-fg flex w-full items-center justify-between font-mono tracking-widest uppercase transition-colors"
                   aria-expanded={nativeExplanationOpen}
                 >
-                  <span>
+                  <span className="flex items-center gap-1.5">
+                    <Lightbulb className="h-3.5 w-3.5" aria-hidden="true" />
                     {nativeExplanation ? t('savedHelp') : nativeLanguageName}
                   </span>
                   <span>{nativeExplanationOpen ? '−' : '+'}</span>
@@ -1006,7 +1022,8 @@ function LessonContent() {
                         }[]
                       )?.length > 0 && (
                         <div className="space-y-2">
-                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                          <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
+                            <Quote className="h-3.5 w-3.5" aria-hidden="true" />
                             {t('examples')}
                           </p>
                           {(
@@ -1043,7 +1060,8 @@ function LessonContent() {
                         }[]
                       )?.length > 0 && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
-                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                          <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
+                            <TriangleAlert className="h-3.5 w-3.5" aria-hidden="true" />
                             {t('commonTraps')}
                           </p>
                           {(
@@ -1076,7 +1094,8 @@ function LessonContent() {
                         }[]
                       )?.length > 0 && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
-                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                          <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
+                            <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
                             {t('miniGlossary')}
                           </p>
                           {(
@@ -1192,7 +1211,8 @@ function LessonContent() {
                 {(explanation.examples as { sentence: string; note: string }[])
                   ?.length > 0 && (
                   <div className="border-fl-border space-y-2 border-t pt-3">
-                    <p className="text-fl-label text-fl-muted-3 font-mono tracking-widest uppercase">
+                    <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono tracking-widest uppercase">
+                      <Quote className="h-3.5 w-3.5" aria-hidden="true" />
                       {t('examples')}
                     </p>
                     <NodeCarousel
@@ -1244,7 +1264,8 @@ function LessonContent() {
                   className="text-fl-label text-fl-muted-3 hover:text-fl-fg flex w-full items-center justify-between font-mono tracking-widest uppercase transition-colors"
                   aria-expanded={nativeExplanationOpen}
                 >
-                  <span>
+                  <span className="flex items-center gap-1.5">
+                    <Lightbulb className="h-3.5 w-3.5" aria-hidden="true" />
                     {nativeExplanation ? t('savedHelp') : nativeLanguageName}
                   </span>
                   <span>{nativeExplanationOpen ? '−' : '+'}</span>
@@ -1296,7 +1317,8 @@ function LessonContent() {
                         }[]
                       )?.length > 0 && (
                         <div className="space-y-2">
-                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                          <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
+                            <Quote className="h-3.5 w-3.5" aria-hidden="true" />
                             {t('examples')}
                           </p>
                           {(
@@ -1333,7 +1355,8 @@ function LessonContent() {
                         }[]
                       )?.length > 0 && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
-                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                          <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
+                            <TriangleAlert className="h-3.5 w-3.5" aria-hidden="true" />
                             {t('commonTraps')}
                           </p>
                           {(
@@ -1366,7 +1389,8 @@ function LessonContent() {
                         }[]
                       )?.length > 0 && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
-                          <p className="text-fl-label text-fl-muted-3 font-mono text-xs tracking-widest uppercase">
+                          <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
+                            <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
                             {t('miniGlossary')}
                           </p>
                           {(
@@ -1427,7 +1451,8 @@ function LessonContent() {
             <div className="border-fl-border flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">
               <div className="flex items-center gap-2">
                 <span className="text-fl-label text-fl-muted-2">●</span>
-                <span className="text-fl-caption text-fl-muted-1 font-mono tracking-widest uppercase">
+                <span className="text-fl-caption text-fl-muted-1 flex items-center gap-1.5 font-mono tracking-widest uppercase">
+                  <ListChecks className="h-3.5 w-3.5" aria-hidden="true" />
                   {t('exercise')} {currentExercise + 1} / {exercises.length}
                 </span>
               </div>
@@ -1964,7 +1989,8 @@ function LessonContent() {
           if (!vocabItems.length) return null
           return (
             <div className="border-fl-border bg-fl-surface rounded-xl border p-5 shadow-sm">
-              <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
+              <p className="text-fl-label text-fl-muted-2 mb-3 flex items-center gap-1.5 font-mono tracking-widest uppercase">
+                <Languages className="h-3.5 w-3.5" aria-hidden="true" />
                 {t('vocabulary')}
               </p>
               <NodeCarousel
@@ -2045,7 +2071,8 @@ function LessonContent() {
           if (!grammarRefs.length) return null
           return (
             <div className="border-fl-border bg-fl-surface rounded-xl border p-5 shadow-sm">
-              <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
+              <p className="text-fl-label text-fl-muted-2 mb-3 flex items-center gap-1.5 font-mono tracking-widest uppercase">
+                <GraduationCap className="h-3.5 w-3.5" aria-hidden="true" />
                 {t('relatedGrammar')}
               </p>
               <div className="flex flex-wrap gap-2">

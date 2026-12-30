@@ -5,6 +5,7 @@ import {
   useCallback,
   useEffect,
   useLayoutEffect,
+  useMemo,
   useRef,
   useState,
 } from 'react'
@@ -226,6 +227,114 @@ function NodeCarousel({ items }: { items: ReactNode[] }) {
  * Visual for lessons contrasting the imparfait (background scene) with the
  * passé composé (main event). Rendered only when the lesson text covers both.
  */
+/** Plain-English grammar terms that deserve an in-place reminder. */
+const STATIC_GLOSSARY_TERMS: { term: string; meaning: string }[] = [
+  {
+    term: 'past participle',
+    meaning:
+      'The “-ed” form of a verb (parlé, vendu, allé). With avoir or être it builds compound tenses like the passé composé.',
+  },
+  {
+    term: 'auxiliary',
+    meaning:
+      'A helper verb that carries the tense — avoir or être here — while the main verb becomes the past participle.',
+  },
+  {
+    term: 'infinitive',
+    meaning: 'The dictionary form of a verb: parler, vendre, aller.',
+  },
+  {
+    term: 'agreement',
+    meaning:
+      'Making the past participle match the subject in gender and number (elle est allée, ils sont allés).',
+  },
+  {
+    term: 'tense',
+    meaning: 'The form that shows when something happens: past, present, future.',
+  },
+  {
+    term: 'subject',
+    meaning: 'Who or what does the action (je, elle, nous…).',
+  },
+  {
+    term: 'reflexive',
+    meaning:
+      'A verb used with se/me/te… where the subject acts on itself (se lever = to get up).',
+  },
+  {
+    term: 'gender',
+    meaning: 'Masculine or feminine — affects adjectives and past participles with être.',
+  },
+]
+
+type GlossaryEntry = { term: string; meaning: string; note?: string }
+
+/**
+ * Renders text with known terms tappable: tapping a term opens a small card
+ * with its meaning in place (no navigation, no losing your spot).
+ */
+function GlossaryText({
+  text,
+  entries,
+}: {
+  text: string
+  entries: GlossaryEntry[]
+}) {
+  const [openTerm, setOpenTerm] = useState<string | null>(null)
+  const terms = useMemo(() => {
+    const seen = new Set<string>()
+    return entries
+      .filter((entry) => {
+        const key = entry.term.toLowerCase()
+        if (!key || seen.has(key)) return false
+        seen.add(key)
+        return true
+      })
+      .sort((a, b) => b.term.length - a.term.length)
+  }, [entries])
+  if (!terms.length) return <>{text}</>
+  const pattern = new RegExp(
+    `(${terms
+      .map((entry) => entry.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+      .join('|')})`,
+    'gi'
+  )
+  const parts = text.split(pattern).filter(Boolean)
+  const byLowerTerm = new Map(terms.map((entry) => [entry.term.toLowerCase(), entry]))
+  return (
+    <>
+      {parts.map((part, i) => {
+        const entry = byLowerTerm.get(part.toLowerCase())
+        if (!entry) return <span key={i}>{part}</span>
+        const isOpen = openTerm === entry.term.toLowerCase()
+        return (
+          <span key={i} className="relative inline-block">
+            <button
+              type="button"
+              aria-expanded={isOpen}
+              onClick={() =>
+                setOpenTerm(isOpen ? null : entry.term.toLowerCase())
+              }
+              className="border-fl-tense-b text-inherit cursor-help border-b border-dotted font-medium"
+            >
+              {part}
+            </button>
+            {isOpen && (
+              <span className="border-fl-border bg-fl-surface text-fl-fg-2 absolute top-full left-1/2 z-20 mt-1 block w-56 -translate-x-1/2 rounded-xl border p-3 text-sm leading-relaxed shadow-lg">
+                <span className="text-fl-fg block font-bold">{entry.term}</span>
+                <span className="mt-0.5 block">{entry.meaning}</span>
+                {entry.note && (
+                  <span className="text-fl-muted-1 mt-1 block">{entry.note}</span>
+                )}
+              </span>
+            )}
+          </span>
+        )
+      })}
+    </>
+  )
+}
+
 function PastTenseTimeline({ title }: { title?: string }) {
   const [mounted, setMounted] = useState(false)
   useEffect(() => {
@@ -881,6 +990,11 @@ function LessonContent() {
     Record<string, unknown> | undefined
   const nativeExplanation = lesson?.content?.native_explanation as
     Record<string, unknown> | undefined
+  const glossaryEntries: GlossaryEntry[] = [
+    ...STATIC_GLOSSARY_TERMS,
+    ...(((nativeExplanation?.mini_glossary as GlossaryEntry[] | undefined) ??
+      []) as GlossaryEntry[]),
+  ]
   const isScaffoldLevel =
     lesson?.cefr_level === 'A1' || lesson?.cefr_level === 'A2'
   const lessonTextCombined = [
@@ -993,7 +1107,7 @@ function LessonContent() {
                                 {i + 1}
                               </span>
                               <p className="text-fl-fg-2 text-base leading-relaxed">
-                                {paragraph}
+                                <GlossaryText text={paragraph} entries={glossaryEntries} />
                               </p>
                             </div>
                           )}
@@ -1009,7 +1123,9 @@ function LessonContent() {
                                 className="bg-fl-surface-2 text-fl-fg-2 flex items-start gap-2 rounded-lg border px-3 py-2 text-sm leading-relaxed"
                               >
                                 <span className="text-fl-tense-a font-bold">✓</span>
-                                {kp}
+                                <span>
+                                  <GlossaryText text={kp} entries={glossaryEntries} />
+                                </span>
                               </li>
                             )
                           )}
@@ -1288,7 +1404,7 @@ function LessonContent() {
                                 {i + 1}
                               </span>
                               <p className="text-fl-fg-2 text-base leading-relaxed">
-                                {paragraph}
+                                <GlossaryText text={paragraph} entries={glossaryEntries} />
                               </p>
                             </div>
                           )}
@@ -1304,7 +1420,9 @@ function LessonContent() {
                                 className="bg-fl-surface-2 text-fl-fg-2 flex items-start gap-2 rounded-lg border px-3 py-2 text-sm leading-relaxed"
                               >
                                 <span className="text-fl-tense-a font-bold">✓</span>
-                                {kp}
+                                <span>
+                                  <GlossaryText text={kp} entries={glossaryEntries} />
+                                </span>
                               </li>
                             )
                           )}

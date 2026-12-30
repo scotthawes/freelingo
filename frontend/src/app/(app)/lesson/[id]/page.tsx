@@ -123,6 +123,61 @@ function isListeningReady(exercise: ExerciseItem) {
   )
 }
 
+/**
+ * Visual for lessons contrasting the imparfait (background scene) with the
+ * passé composé (main event). Rendered only when the lesson text covers both.
+ */
+function PastTenseTimeline({ title }: { title?: string }) {
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => {
+    const id = requestAnimationFrame(() => setMounted(true))
+    return () => cancelAnimationFrame(id)
+  }, [])
+  return (
+    <div className="border-fl-border bg-fl-surface-2 mt-4 rounded-xl border p-4">
+      <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
+        {title ?? 'Timeline'}
+      </p>
+      <div className="relative h-16">
+        <div
+          className="bg-fl-tense-a absolute top-5 left-0 h-3 rounded-full transition-[width] duration-1000 ease-out motion-reduce:transition-none"
+          style={{ width: mounted ? '100%' : '0%' }}
+        />
+        <p className="text-fl-tense-a absolute bottom-0 left-0 text-xs font-semibold">
+          imparfait — the scene: habit, description, what was going on
+        </p>
+        <div
+          className="absolute top-2 left-[62%] transition-all delay-700 duration-500 motion-reduce:transition-none"
+          style={{
+            opacity: mounted ? 1 : 0,
+            transform: mounted ? 'scale(1)' : 'scale(0.3)',
+          }}
+        >
+          <span className="bg-fl-tense-b relative flex h-6 w-6">
+            <span className="bg-fl-tense-b absolute inline-flex h-full w-full animate-ping rounded-full opacity-60 motion-reduce:animate-none" />
+            <span className="bg-fl-tense-b relative inline-flex h-6 w-6 rounded-full border-2 border-fl-surface" />
+          </span>
+        </div>
+        <p className="text-fl-tense-b absolute right-0 bottom-0 text-xs font-semibold">
+          passé composé — the event: finished, specific
+        </p>
+      </div>
+      <p
+        className="text-fl-fg mt-3 text-base transition-opacity delay-1000 duration-700 motion-reduce:transition-none"
+        style={{ opacity: mounted ? 1 : 0 }}
+      >
+        Il{' '}
+        <span className="text-fl-tense-a font-semibold">pleuvait</span> quand le
+        téléphone{' '}
+        <span className="text-fl-tense-b font-semibold">a sonné</span>.
+      </p>
+      <p className="text-fl-muted-1 mt-1 text-sm">
+        It was raining (background) when the phone rang (main event).
+      </p>
+    </div>
+  )
+}
+
 function LessonContent() {
   const t = useTranslations('lesson')
   const tListening = useTranslations('listening')
@@ -705,6 +760,26 @@ function LessonContent() {
     Record<string, unknown> | undefined
   const isScaffoldLevel =
     lesson?.cefr_level === 'A1' || lesson?.cefr_level === 'A2'
+  const lessonTextCombined = [
+    String(
+      (lesson?.content?.explanation as Record<string, unknown> | undefined)
+        ?.text ?? ''
+    ),
+    String(
+      (
+        lesson?.content?.native_explanation as
+          | Record<string, unknown>
+          | undefined
+      )?.text ?? ''
+    ),
+    lesson?.title ?? '',
+  ]
+    .join(' ')
+    .toLowerCase()
+  const showPastTimeline =
+    lessonTextCombined.includes('imparfait') &&
+    (lessonTextCombined.includes('passé composé') ||
+      lessonTextCombined.includes('passe compose'))
 
   return (
     <>
@@ -718,7 +793,7 @@ function LessonContent() {
           />
         )}
         {/* Lesson header */}
-        <div className="border-fl-border bg-fl-surface border">
+        <div className="border-fl-border bg-fl-surface rounded-xl border shadow-sm">
           <div className="border-fl-border flex items-center justify-between border-b px-6 py-4">
             <div className="flex items-center gap-2">
               <span className="text-fl-label text-fl-muted-2">●</span>
@@ -779,11 +854,24 @@ function LessonContent() {
                 {nativeExplanationOpen &&
                   (nativeExplanation ? (
                     <div className="mt-3 max-w-[70ch] space-y-3">
-                      {String(nativeExplanation.text ?? '') && (
-                        <p className="text-fl-muted-1 text-base leading-relaxed whitespace-pre-line">
-                          {String(nativeExplanation.text)}
-                        </p>
-                      )}
+                      {String(nativeExplanation.text ?? '') &&
+                        String(nativeExplanation.text)
+                          .split(/\n\s*\n/)
+                          .filter(Boolean)
+                          .map((paragraph, i) => (
+                            <div
+                              key={i}
+                              className="border-fl-accent bg-fl-surface-2 animate-in fade-in slide-in-from-bottom-2 flex items-start gap-3 rounded-lg border border-l-4 p-4 duration-500 motion-reduce:animate-none"
+                              style={{ animationDelay: `${i * 120}ms` }}
+                            >
+                              <span className="bg-fl-accent text-fl-accent-fg mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold">
+                                {i + 1}
+                              </span>
+                              <p className="text-fl-fg-2 text-base leading-relaxed">
+                                {paragraph}
+                              </p>
+                            </div>
+                          ))}
                       {(nativeExplanation.key_points as string[])?.length >
                         0 && (
                         <ul className="space-y-1">
@@ -921,23 +1009,50 @@ function LessonContent() {
             )}
               </>
             )}
+            {showPastTimeline && <PastTenseTimeline />}
             {explanation && (
               <div className="mt-4 max-w-[70ch] space-y-3">
-                {explanation.text != null && (
-                  <TargetLanguageText
-                    as="p"
-                    languageCode={targetLanguageCode}
-                    className="text-fl-muted-1 word-selectable cursor-text select-text whitespace-pre-line"
-                    onPointerUp={() =>
-                      handleTextSelection(
-                        String(explanation.text),
-                        lesson?.cefr_level ?? 'B1'
-                      )
-                    }
-                  >
-                    {String(explanation.text)}
-                  </TargetLanguageText>
-                )}
+                {explanation.text != null &&
+                  String(explanation.text)
+                    .split(/\n\s*\n/)
+                    .filter(Boolean)
+                    .map((paragraph, i) => (
+                      <div
+                        key={i}
+                        className="border-fl-border bg-fl-surface-2 animate-in fade-in slide-in-from-bottom-2 flex items-start gap-3 rounded-lg border p-4 duration-500 motion-reduce:animate-none"
+                        style={{ animationDelay: `${i * 120}ms` }}
+                      >
+                        <span
+                          className={cn(
+                            'mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold text-fl-bg',
+                            i % 2 === 0 ? 'bg-fl-tense-a' : 'bg-fl-tense-b'
+                          )}
+                        >
+                          {i + 1}
+                        </span>
+                        <TargetLanguageText
+                          as="p"
+                          languageCode={targetLanguageCode}
+                          className="text-fl-fg-2 word-selectable flex-1 cursor-text text-base leading-relaxed select-text"
+                          onPointerUp={() =>
+                            handleTextSelection(
+                              paragraph,
+                              lesson?.cefr_level ?? 'B1'
+                            )
+                          }
+                        >
+                          {paragraph}
+                        </TargetLanguageText>
+                        {lesson && (
+                          <AudioPlayer
+                            text={paragraph}
+                            studyPlanId={lesson.study_plan_id}
+                            size="sm"
+                            icon
+                          />
+                        )}
+                      </div>
+                    ))}
                 {(explanation.key_points as string[])?.length > 0 && (
                   <ul className="border-fl-border space-y-1 border-t pt-3">
                     {(explanation.key_points as string[]).map((kp, i) => (
@@ -1009,11 +1124,24 @@ function LessonContent() {
                 {nativeExplanationOpen &&
                   (nativeExplanation ? (
                     <div className="mt-3 max-w-[70ch] space-y-3">
-                      {String(nativeExplanation.text ?? '') && (
-                        <p className="text-fl-muted-1 text-base leading-relaxed whitespace-pre-line">
-                          {String(nativeExplanation.text)}
-                        </p>
-                      )}
+                      {String(nativeExplanation.text ?? '') &&
+                        String(nativeExplanation.text)
+                          .split(/\n\s*\n/)
+                          .filter(Boolean)
+                          .map((paragraph, i) => (
+                            <div
+                              key={i}
+                              className="border-fl-accent bg-fl-surface-2 animate-in fade-in slide-in-from-bottom-2 flex items-start gap-3 rounded-lg border border-l-4 p-4 duration-500 motion-reduce:animate-none"
+                              style={{ animationDelay: `${i * 120}ms` }}
+                            >
+                              <span className="bg-fl-accent text-fl-accent-fg mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold">
+                                {i + 1}
+                              </span>
+                              <p className="text-fl-fg-2 text-base leading-relaxed">
+                                {paragraph}
+                              </p>
+                            </div>
+                          ))}
                       {(nativeExplanation.key_points as string[])?.length >
                         0 && (
                         <ul className="space-y-1">
@@ -1156,7 +1284,7 @@ function LessonContent() {
 
         {/* Exercise */}
         {exercise && (
-          <div className="border-fl-border bg-fl-surface border">
+          <div className="border-fl-border bg-fl-surface rounded-xl border shadow-sm">
             <div className="border-fl-border flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">
               <div className="flex items-center gap-2">
                 <span className="text-fl-label text-fl-muted-2">●</span>

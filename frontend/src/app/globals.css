@@ -67,10 +67,13 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  --radius-sm: 0px;
-  --radius-md: 0px;
-  --radius-lg: 0px;
-  --radius-xl: 0px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  /* Tense/role colours for grammar visuals (background vs main event) */
+  --color-fl-tense-a: var(--fl-tense-a);
+  --color-fl-tense-b: var(--fl-tense-b);
   /* Avatar halo animations */
   --animate-halo-idle: halo-idle 3s ease-in-out infinite;
   --animate-halo-speaking: halo-speaking 0.65s ease-in-out infinite;
@@ -81,9 +84,11 @@
   --fl-bg: #0c1316;
   --fl-bg-alt: #0d0d0d;
   --fl-surface: #131d22;
-  --fl-surface-2: #1a1a1a;
-  --fl-border: #29383f;
-  --fl-border-2: #444444;
+  --fl-surface-2: #1c2f38;
+  --fl-border: #2e4550;
+  --fl-border-2: #47626f;
+  --fl-tense-a: #6cb4d6;
+  --fl-tense-b: #f2b04e;
   --fl-muted-4: #666666;
   --fl-muted-3: #777777;
   --fl-muted-2: #888888;
@@ -121,7 +126,7 @@
   --border: var(--fl-border);
   --input: #1a1a1a;
   --ring: #444444;
-  --radius: 0px;
+  --radius: 14px;
   --sidebar: var(--fl-bg);
   --sidebar-foreground: #f5f5f5;
   --sidebar-primary: #f5f5f5;
@@ -347,9 +352,9 @@ html[data-theme='light'] {
   --fl-bg: #f2f6f7;
   --fl-bg-alt: #f0f0f0;
   --fl-surface: #fbfcfc;
-  --fl-surface-2: #eeeeee;
+  --fl-surface-2: #e8f0f2;
   --fl-border: #d7e1e5;
-  --fl-border-2: #aaaaaa;
+  --fl-border-2: #9db8c0;
   --fl-muted-4: #999999;
   --fl-muted-3: #888888;
   --fl-muted-2: #777777;
@@ -368,6 +373,8 @@ html[data-theme='light'] {
   --fl-warning: #92400e;
   --fl-accent: #286779;
   --fl-accent-fg: #ffffff;
+  --fl-tense-a: #1f6f9f;
+  --fl-tense-b: #b97a12;
   /* shadcn token overrides (light) */
   --background: var(--fl-bg);
   --foreground: #0a0a0a;

@@ -138,29 +138,52 @@ function PastTenseTimeline({ title }: { title?: string }) {
       <p className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
         {title ?? 'Timeline'}
       </p>
-      <div className="relative h-16">
-        <div
-          className="bg-fl-tense-a absolute top-5 left-0 h-3 rounded-full transition-[width] duration-1000 ease-out motion-reduce:transition-none"
-          style={{ width: mounted ? '100%' : '0%' }}
-        />
-        <p className="text-fl-tense-a absolute bottom-0 left-0 text-xs font-semibold">
-          imparfait — the scene: habit, description, what was going on
-        </p>
-        <div
-          className="absolute top-2 left-[62%] transition-all delay-700 duration-500 motion-reduce:transition-none"
-          style={{
-            opacity: mounted ? 1 : 0,
-            transform: mounted ? 'scale(1)' : 'scale(0.3)',
-          }}
-        >
-          <span className="bg-fl-tense-b relative flex h-6 w-6">
-            <span className="bg-fl-tense-b absolute inline-flex h-full w-full animate-ping rounded-full opacity-60 motion-reduce:animate-none" />
-            <span className="bg-fl-tense-b relative inline-flex h-6 w-6 rounded-full border-2 border-fl-surface" />
+      <div>
+        <div className="relative mt-2 h-8">
+          <div
+            className="bg-fl-tense-a absolute top-2 left-0 h-4 rounded-full transition-[width] duration-1000 ease-out motion-reduce:transition-none"
+            style={{ width: mounted ? 'calc(100% - 14px)' : '0%' }}
+          />
+          <span className="text-fl-tense-a absolute top-0 right-0 text-lg leading-none font-bold">
+            →
           </span>
+          <div
+            className="absolute top-0 left-[62%] transition-all delay-700 duration-500 motion-reduce:transition-none"
+            style={{
+              opacity: mounted ? 1 : 0,
+              transform: mounted ? 'scale(1)' : 'scale(0.3)',
+            }}
+          >
+            <span className="relative flex h-8 w-8">
+              <span className="bg-fl-tense-b absolute inline-flex h-full w-full animate-ping rounded-full opacity-60 motion-reduce:animate-none" />
+              <span className="bg-fl-tense-b relative inline-flex h-8 w-8 rounded-full border-[3px] border-fl-surface" />
+            </span>
+          </div>
         </div>
-        <p className="text-fl-tense-b absolute right-0 bottom-0 text-xs font-semibold">
-          passé composé — the event: finished, specific
-        </p>
+        <div className="mt-3 space-y-1.5 text-sm leading-snug">
+          <p className="flex items-center gap-2">
+            <span className="bg-fl-tense-a inline-block h-3 w-8 shrink-0 rounded-full" />
+            <span>
+              <span className="text-fl-tense-a font-semibold">imparfait</span>
+              <span className="text-fl-muted-1">
+                {' '}
+                — the scene: habit, description, what was going on
+              </span>
+            </span>
+          </p>
+          <p className="flex items-center gap-2">
+            <span className="bg-fl-tense-b inline-block h-3 w-8 shrink-0 rounded-full" />
+            <span>
+              <span className="text-fl-tense-b font-semibold">
+                passé composé
+              </span>
+              <span className="text-fl-muted-1">
+                {' '}
+                — the event: finished, specific
+              </span>
+            </span>
+          </p>
+        </div>
       </div>
       <p
         className="text-fl-fg mt-3 text-base transition-opacity delay-1000 duration-700 motion-reduce:transition-none"

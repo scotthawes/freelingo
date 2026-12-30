@@ -1,6 +1,7 @@
 'use client'
 
 import {
+  type ReactNode,
   useCallback,
   useEffect,
   useLayoutEffect,
@@ -10,7 +11,7 @@ import {
 import { useParams, useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
-import { Check, Diff, X } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight, Diff, X } from 'lucide-react'
 import { apiFetch } from '@/lib/api'
 import { useProgressStore } from '@/store/progress'
 import { useLanguageStore, waitForLanguageSwitch } from '@/store/language'
@@ -120,6 +121,82 @@ function isListeningReady(exercise: ExerciseItem) {
       (option) => typeof option === 'string' && option.trim()
     ) &&
     exercise.options.includes(exercise.correct_answer)
+  )
+}
+
+/**
+ * One-chunk-at-a-time carousel for explanation paragraphs: swipe or use the
+ * arrows/dots. Falls back to a plain stack for a single paragraph.
+ */
+function ChunkCarousel({
+  paragraphs,
+  renderParagraph,
+}: {
+  paragraphs: string[]
+  renderParagraph: (paragraph: string, index: number) => ReactNode
+}) {
+  const [index, setIndex] = useState(0)
+  const touchStartX = useRef<number | null>(null)
+  const clamped = Math.min(index, Math.max(paragraphs.length - 1, 0))
+  if (paragraphs.length <= 1) {
+    return <>{paragraphs.map((paragraph, i) => renderParagraph(paragraph, i))}</>
+  }
+  return (
+    <div>
+      <div
+        onTouchStart={(event) => {
+          touchStartX.current = event.touches[0].clientX
+        }}
+        onTouchEnd={(event) => {
+          if (touchStartX.current == null) return
+          const delta = event.changedTouches[0].clientX - touchStartX.current
+          touchStartX.current = null
+          if (delta < -40) setIndex((value) => Math.min(value + 1, paragraphs.length - 1))
+          else if (delta > 40) setIndex((value) => Math.max(value - 1, 0))
+        }}
+      >
+        {renderParagraph(paragraphs[clamped], clamped)}
+      </div>
+      <div className="mt-3 flex items-center justify-between">
+        <button
+          type="button"
+          aria-label="Previous"
+          disabled={clamped === 0}
+          onClick={() => setIndex((value) => Math.max(value - 1, 0))}
+          className="fl-btn-icon border-fl-border bg-fl-surface-2 rounded-full border disabled:opacity-40"
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </button>
+        <div className="flex items-center gap-2">
+          {paragraphs.map((_, i) => (
+            <button
+              key={i}
+              type="button"
+              aria-label={`Go to part ${i + 1}`}
+              onClick={() => setIndex(i)}
+              className={cn(
+                'h-2.5 rounded-full transition-all motion-reduce:transition-none',
+                i === clamped ? 'bg-fl-accent w-6' : 'bg-fl-border-2 w-2.5'
+              )}
+            />
+          ))}
+          <span className="text-fl-muted-2 ml-2 text-xs font-semibold">
+            {clamped + 1} / {paragraphs.length}
+          </span>
+        </div>
+        <button
+          type="button"
+          aria-label="Next"
+          disabled={clamped === paragraphs.length - 1}
+          onClick={() =>
+            setIndex((value) => Math.min(value + 1, paragraphs.length - 1))
+          }
+          className="fl-btn-icon border-fl-border bg-fl-surface-2 rounded-full border disabled:opacity-40"
+        >
+          <ChevronRight className="h-5 w-5" />
+        </button>
+      </div>
+    </div>
   )
 }
 
@@ -877,11 +954,12 @@ function LessonContent() {
                 {nativeExplanationOpen &&
                   (nativeExplanation ? (
                     <div className="mt-3 max-w-[70ch] space-y-3">
-                      {String(nativeExplanation.text ?? '') &&
-                        String(nativeExplanation.text)
-                          .split(/\n\s*\n/)
-                          .filter(Boolean)
-                          .map((paragraph, i) => (
+                      {String(nativeExplanation.text ?? '') && (
+                        <ChunkCarousel
+                          paragraphs={String(nativeExplanation.text)
+                            .split(/\n\s*\n/)
+                            .filter(Boolean)}
+                          renderParagraph={(paragraph, i) => (
                             <div
                               key={i}
                               className="border-fl-accent bg-fl-surface-2 animate-in fade-in slide-in-from-bottom-2 flex items-start gap-3 rounded-lg border border-l-4 p-4 duration-500 motion-reduce:animate-none"
@@ -894,7 +972,9 @@ function LessonContent() {
                                 {paragraph}
                               </p>
                             </div>
-                          ))}
+                          )}
+                        />
+                      )}
                       {(nativeExplanation.key_points as string[])?.length >
                         0 && (
                         <ul className="space-y-1">
@@ -1036,10 +1116,11 @@ function LessonContent() {
             {explanation && (
               <div className="mt-4 max-w-[70ch] space-y-3">
                 {explanation.text != null &&
-                  String(explanation.text)
-                    .split(/\n\s*\n/)
-                    .filter(Boolean)
-                    .map((paragraph, i) => (
+                  <ChunkCarousel
+                    paragraphs={String(explanation.text)
+                      .split(/\n\s*\n/)
+                      .filter(Boolean)}
+                    renderParagraph={(paragraph, i) => (
                       <div
                         key={i}
                         className="border-fl-border bg-fl-surface-2 animate-in fade-in slide-in-from-bottom-2 flex items-start gap-3 rounded-lg border p-4 duration-500 motion-reduce:animate-none"
@@ -1075,7 +1156,8 @@ function LessonContent() {
                           />
                         )}
                       </div>
-                    ))}
+                    )}
+                  />}
                 {(explanation.key_points as string[])?.length > 0 && (
                   <ul className="border-fl-border space-y-1 border-t pt-3">
                     {(explanation.key_points as string[]).map((kp, i) => (
@@ -1147,11 +1229,12 @@ function LessonContent() {
                 {nativeExplanationOpen &&
                   (nativeExplanation ? (
                     <div className="mt-3 max-w-[70ch] space-y-3">
-                      {String(nativeExplanation.text ?? '') &&
-                        String(nativeExplanation.text)
-                          .split(/\n\s*\n/)
-                          .filter(Boolean)
-                          .map((paragraph, i) => (
+                      {String(nativeExplanation.text ?? '') && (
+                        <ChunkCarousel
+                          paragraphs={String(nativeExplanation.text)
+                            .split(/\n\s*\n/)
+                            .filter(Boolean)}
+                          renderParagraph={(paragraph, i) => (
                             <div
                               key={i}
                               className="border-fl-accent bg-fl-surface-2 animate-in fade-in slide-in-from-bottom-2 flex items-start gap-3 rounded-lg border border-l-4 p-4 duration-500 motion-reduce:animate-none"
@@ -1164,7 +1247,9 @@ function LessonContent() {
                                 {paragraph}
                               </p>
                             </div>
-                          ))}
+                          )}
+                        />
+                      )}
                       {(nativeExplanation.key_points as string[])?.length >
                         0 && (
                         <ul className="space-y-1">

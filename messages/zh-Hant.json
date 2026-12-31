@@ -2784,6 +2784,8 @@
     "tense_subjonctif_passe": "過去虛擬式",
     "tense_infinitif_passe": "過去不定式",
     "tense_passe_simple": "簡單過去時",
-    "tense_participe_present": "現在分詞"
+    "tense_participe_present": "現在分詞",
+    "weakestTitle": "最弱組合",
+    "practiceThis": "練習這個"
   }
 }

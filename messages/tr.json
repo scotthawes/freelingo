@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "Dilek geçmiş zaman",
     "tense_infinitif_passe": "Geçmiş mastar",
     "tense_passe_simple": "Geçmiş zaman (edebi)",
-    "tense_participe_present": "Şimdiki zaman ortacı"
+    "tense_participe_present": "Şimdiki zaman ortacı",
+    "weakestTitle": "En zayıf kombinasyonlar",
+    "practiceThis": "Bunu çalış"
   }
 }

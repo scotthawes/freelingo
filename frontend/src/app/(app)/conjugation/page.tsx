@@ -35,6 +35,13 @@ function allowedPersons(tense: string): number[] {
 
 type Tense = (typeof TENSES)[number]
 
+interface MasteryEntry {
+  infinitive: string
+  tense: string
+  correct: number
+  total: number
+}
+
 interface VerbOption {
   infinitive: string
   group: string
@@ -74,6 +81,16 @@ export default function ConjugationPage() {
   const t = useTranslations('conjugation')
   const activeLanguage = useLanguageStore((state) => state.activeLanguage)
   const [verbs, setVerbs] = useState<VerbOption[] | null>(null)
+  const [mastery, setMastery] = useState<MasteryEntry[]>([])
+
+  const loadMastery = async () => {
+    try {
+      const res = await apiFetch('/api/lessons/conjugation/mastery')
+      if (res.ok) setMastery((await res.json()) as MasteryEntry[])
+    } catch {
+      // Mastery is supplementary; the drill works without it.
+    }
+  }
   const [failed, setFailed] = useState(false)
   const [tense, setTense] = useState<Tense>('present')
   const [negative, setNegative] = useState(false)
@@ -84,6 +101,10 @@ export default function ConjugationPage() {
   const [checking, setChecking] = useState(false)
   const [streak, setStreak] = useState(0)
   const [score, setScore] = useState({ correct: 0, total: 0 })
+
+  useEffect(() => {
+    void loadMastery()
+  }, [])
 
   useEffect(() => {
     let cancelled = false
@@ -102,12 +123,28 @@ export default function ConjugationPage() {
     }
   }, [])
 
+  const pickVerb = (): string => {
+    if (!verbs?.length) return ''
+    if (selectedVerb !== 'all') return selectedVerb
+    const weightFor = (verb: VerbOption) => {
+      const entry = mastery.find(
+        (m) => m.infinitive === verb.infinitive && m.tense === tense
+      )
+      if (!entry) return 2
+      return 1 + (entry.total - entry.correct) * 2
+    }
+    const totalWeight = verbs.reduce((sum, v) => sum + weightFor(v), 0)
+    let ticket = Math.random() * totalWeight
+    for (const verb of verbs) {
+      ticket -= weightFor(verb)
+      if (ticket <= 0) return verb.infinitive
+    }
+    return randomItem(verbs).infinitive
+  }
+
   const nextPrompt = () => {
     if (!verbs?.length) return
-    const infinitive =
-      selectedVerb === 'all'
-        ? randomItem(verbs).infinitive
-        : selectedVerb
+    const infinitive = pickVerb()
     setPrompt({ infinitive, person: randomItem(allowedPersons(tense)) })
     setAnswer('')
     setResult(null)
@@ -141,9 +178,11 @@ export default function ConjugationPage() {
         total: prev.total + 1,
       }))
       setStreak((prev) => (data.correct ? prev + 1 : 0))
+      void loadMastery()
       if (!data.correct) {
         // Misses become SRS grammar cards (fire-and-forget).
-        void apiFetch('/api/flashcards', {
+        void loadMastery()
+      void apiFetch('/api/flashcards', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -313,6 +352,54 @@ export default function ConjugationPage() {
               {t('score')}: {score.correct}/{score.total}
             </span>
           </div>
+        </div>
+      )}
+
+      {mastery.filter((m) => m.total > 0).length > 0 && (
+        <div className="border-fl-border bg-fl-surface shrink-0 space-y-2 rounded-xl border p-4">
+          <h2 className="text-fl-fg text-sm font-semibold">{t('weakestTitle')}</h2>
+          <ul className="space-y-1.5">
+            {[...mastery]
+              .sort(
+                (a, b) =>
+                  a.correct / a.total - b.correct / b.total || b.total - a.total
+              )
+              .slice(0, 5)
+              .map((entry) => (
+                <li
+                  key={`${entry.infinitive}-${entry.tense}`}
+                  className="flex flex-wrap items-center justify-between gap-2 text-sm"
+                >
+                  <span>
+                    <TargetLanguageText
+                      languageCode={activeLanguage?.code ?? 'fr-FR'}
+                      className="text-fl-fg font-semibold"
+                    >
+                      {entry.infinitive}
+                    </TargetLanguageText>{' '}
+                    <span className="text-fl-muted-1">
+                      · {t(`tense_${entry.tense}`)} · {entry.correct}/{entry.total}
+                    </span>
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setTense(entry.tense as Tense)
+                      setSelectedVerb(entry.infinitive)
+                      setPrompt({
+                        infinitive: entry.infinitive,
+                        person: randomItem(allowedPersons(entry.tense)),
+                      })
+                      setAnswer('')
+                      setResult(null)
+                    }}
+                    className="fl-btn-secondary fl-btn-compact rounded-full"
+                  >
+                    {t('practiceThis')}
+                  </button>
+                </li>
+              ))}
+          </ul>
         </div>
       )}
     </div>

@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "Konjunktiv minulý",
     "tense_infinitif_passe": "Infinitiv minulý",
     "tense_passe_simple": "Historický čas",
-    "tense_participe_present": "Příčestí přítomné"
+    "tense_participe_present": "Příčestí přítomné",
+    "weakestTitle": "Nejslabší kombinace",
+    "practiceThis": "Procvičit"
   }
 }

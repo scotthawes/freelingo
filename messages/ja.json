@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "接続法過去",
     "tense_infinitif_passe": "不定詞過去形",
     "tense_passe_simple": "単純過去（文語）",
-    "tense_participe_present": "現在分詞"
+    "tense_participe_present": "現在分詞",
+    "weakestTitle": "最も弱い組み合わせ",
+    "practiceThis": "これを練習"
   }
 }

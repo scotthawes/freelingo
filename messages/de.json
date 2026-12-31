@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "Konjunktiv Perfekt",
     "tense_infinitif_passe": "Infinitiv Perfekt",
     "tense_passe_simple": "Imperfekt (literarisch)",
-    "tense_participe_present": "Partizip Präsens"
+    "tense_participe_present": "Partizip Präsens",
+    "weakestTitle": "Schwächste Kombinationen",
+    "practiceThis": "Üben"
   }
 }

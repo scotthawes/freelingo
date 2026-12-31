@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "접속법 과거",
     "tense_infinitif_passe": "부정사 과거",
     "tense_passe_simple": "단순과거 (문어)",
-    "tense_participe_present": "현재분사"
+    "tense_participe_present": "현재분사",
+    "weakestTitle": "가장 약한 조합",
+    "practiceThis": "이것 연습하기"
   }
 }

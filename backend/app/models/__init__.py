@@ -12,6 +12,7 @@ from app.models.grammar_practice import (
     GrammarPracticeSession,
     GrammarPracticeTopic,
 )
+from app.models.conjugation_attempt import ConjugationAttempt
 from app.models.journal import JournalEntry
 from app.models.lesson import Exercise, Lesson
 from app.models.listening import ListeningAttempt, ListeningExercise
@@ -47,6 +48,7 @@ __all__ = [
     "GrammarPracticeRequest",
     "GrammarPracticeSession",
     "GrammarPracticeTopic",
+    "ConjugationAttempt",
     "JournalEntry",
     "Exercise",
     "Lesson",

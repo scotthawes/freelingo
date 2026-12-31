@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "Сослагательное прошедшее",
     "tense_infinitif_passe": "Прошедший инфинитив",
     "tense_passe_simple": "Простое прошедшее (книжн.)",
-    "tense_participe_present": "Причастие настоящего времени"
+    "tense_participe_present": "Причастие настоящего времени",
+    "weakestTitle": "Самые слабые сочетания",
+    "practiceThis": "Потренировать это"
   }
 }

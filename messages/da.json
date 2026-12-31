@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "Konjunktiv datid",
     "tense_infinitif_passe": "Infinitiv datid",
     "tense_passe_simple": "Historisk datid",
-    "tense_participe_present": "Præsens participium"
+    "tense_participe_present": "Præsens participium",
+    "weakestTitle": "Svageste kombinationer",
+    "practiceThis": "Øv dette"
   }
 }

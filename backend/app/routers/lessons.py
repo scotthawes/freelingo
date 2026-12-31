@@ -20,6 +20,7 @@ from app.core.deps import (
     get_redis,
 )
 from app.core.limiter import limiter
+from app.models.conjugation_attempt import ConjugationAttempt
 from app.models.flashcard import Flashcard
 from app.models.lesson import Exercise, Lesson
 from app.models.study_plan import StudyPlan
@@ -635,11 +636,40 @@ async def list_conjugation_verbs(
     ]
 
 
+@router.get("/conjugation/mastery")
+async def conjugation_mastery(
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+) -> list[dict]:
+    """Per verb×tense attempt tallies for the conjugation drill."""
+    rows = (
+        await db.execute(
+            select(
+                ConjugationAttempt.infinitive,
+                ConjugationAttempt.tense,
+                ConjugationAttempt.correct,
+            ).where(ConjugationAttempt.user_id == current_user.id)
+        )
+    ).all()
+    grouped: dict[tuple[str, str], dict] = {}
+    for infinitive, tense, correct in rows:
+        bucket = grouped.setdefault(
+            (infinitive, tense),
+            {"infinitive": infinitive, "tense": tense, "correct": 0, "total": 0},
+        )
+        bucket["total"] += 1
+        if correct:
+            bucket["correct"] += 1
+    return sorted(grouped.values(), key=lambda e: (-e["total"], e["infinitive"]))
+
+
 @router.post("/conjugation/check")
 @limiter.limit("60/minute")
 async def check_conjugation(
     request: Request,
     current_user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+    db: AsyncSession = Depends(get_db),
 ) -> dict:
     """Deterministically check one conjugated form (no LLM involved)."""
     from app.data.conjugation import PERSONS, TENSES, VERBS, conjugate
@@ -677,8 +707,20 @@ async def check_conjugation(
         example = f"{pronoun} {expected}."
     else:
         example = f"{pronoun} {expected}."
+    is_correct = _norm(answer) == _norm(expected)
+    db.add(
+        ConjugationAttempt(
+            user_id=current_user.id,
+            study_plan_id=plan.id,
+            infinitive=infinitive,
+            tense=tense,
+            person=person,
+            correct=is_correct,
+        )
+    )
+    await db.commit()
     return {
-        "correct": _norm(answer) == _norm(expected),
+        "correct": is_correct,
         "expected": expected,
         "example_sentence": example,
         "person_label": pronoun,

@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "Konjunktiivin perfekti",
     "tense_infinitif_passe": "Infinitiivin perfekti",
     "tense_passe_simple": "Historiallinen imperfekti",
-    "tense_participe_present": "Presensin partisiippi"
+    "tense_participe_present": "Presensin partisiippi",
+    "weakestTitle": "Heikoimmat yhdistelmät",
+    "practiceThis": "Harjoittele tätä"
   }
 }

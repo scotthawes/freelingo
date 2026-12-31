@@ -2786,6 +2786,8 @@
     "tense_subjonctif_passe": "过去虚拟式",
     "tense_infinitif_passe": "过去不定式",
     "tense_passe_simple": "简单过去时",
-    "tense_participe_present": "现在分词"
+    "tense_participe_present": "现在分词",
+    "weakestTitle": "最弱组合",
+    "practiceThis": "练习这个"
   }
 }

@@ -601,59 +601,6 @@ function FlashcardsContent({
             </div>
           </fieldset>
 
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div
-              role="group"
-              aria-label={t('reviewMode')}
-              className="border-fl-border flex max-w-full flex-wrap gap-1 rounded-full border p-1"
-            >
-              <button
-                aria-pressed={!speakingMode}
-                disabled={generating}
-                onClick={() => {
-                  setSpeakingMode(false)
-                  setFlipped(false)
-                }}
-                className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-              >
-                <BookOpen className="size-4 shrink-0" aria-hidden="true" />
-                <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
-              </button>
-              <button
-                aria-pressed={speakingMode}
-                disabled={generating}
-                onClick={() => {
-                  setSpeakingMode(true)
-                  setFlipped(false)
-                }}
-                className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-              >
-                <Mic className="size-4 shrink-0" aria-hidden="true" />
-                <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
-              </button>
-            </div>
-            {!speakingMode && (
-              <div
-                role="group"
-                aria-label={t('backPreference')}
-                className="border-fl-border flex max-w-full flex-wrap gap-1 rounded-full border p-1"
-              >
-                {(['translation', 'definition'] as const).map((value) => (
-                  <button
-                    key={value}
-                    type="button"
-                    aria-pressed={preference.value === value}
-                    disabled={preference.loading || !preference.loaded}
-                    onClick={() => void preference.save(value)}
-                    className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${preference.value === value ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-                  >
-                    {t(value === 'translation' ? 'field_translation' : 'field_definition')}
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
-
           {scopedDue.length === 0 && (
             <p className="text-fl-muted-1 text-sm">{t('sessionScopeEmpty')}</p>
           )}
@@ -852,6 +799,59 @@ function FlashcardsContent({
               />
             </div>
           </div>
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div
+            role="group"
+            aria-label={t('reviewMode')}
+            className="border-fl-border flex max-w-full flex-wrap gap-1 rounded-full border p-1"
+          >
+            <button
+              aria-pressed={!speakingMode}
+              disabled={generating}
+              onClick={() => {
+                setSpeakingMode(false)
+                setFlipped(false)
+              }}
+              className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+            >
+              <BookOpen className="size-4 shrink-0" aria-hidden="true" />
+              <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
+            </button>
+            <button
+              aria-pressed={speakingMode}
+              disabled={generating}
+              onClick={() => {
+                setSpeakingMode(true)
+                setFlipped(false)
+              }}
+              className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+            >
+              <Mic className="size-4 shrink-0" aria-hidden="true" />
+              <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
+            </button>
+          </div>
+          {!speakingMode && (
+            <div
+              role="group"
+              aria-label={t('backPreference')}
+              className="border-fl-border flex max-w-full flex-wrap gap-1 rounded-full border p-1"
+            >
+              {(['translation', 'definition'] as const).map((value) => (
+                <button
+                  key={value}
+                  type="button"
+                  aria-pressed={preference.value === value}
+                  disabled={preference.loading || !preference.loaded}
+                  onClick={() => void preference.save(value)}
+                  className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${preference.value === value ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+                >
+                  {t(value === 'translation' ? 'field_translation' : 'field_definition')}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
           {/* ── Standard mode ── */}
           {!speakingMode && (
             <>

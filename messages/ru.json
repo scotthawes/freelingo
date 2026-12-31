@@ -606,7 +606,19 @@
     "treasureHowTo": "Прочитайте или прослушайте каждую инструкцию и используйте стрелки, чтобы пройти маршрут.",
     "treasureDone": "Сокровище найдено!",
     "treasureMoves": "Ходы:",
-    "treasurePlayAgain": "Новое сокровище"
+    "treasurePlayAgain": "Новое сокровище",
+    "stationTitle": "Объявление на вокзале",
+    "stationDescription": "Послушайте объявление и найдите детали отправления.",
+    "stationHowTo": "Внимательно слушайте, затем ответьте по вариантам на табло отправления.",
+    "stationQCity": "Куда идёт поезд?",
+    "stationQTime": "Во сколько отправляется?",
+    "stationQPlatform": "С какой платформы?",
+    "stationCorrect": "Верно!",
+    "stationWrong": "Не совсем.",
+    "stationNext": "Далее",
+    "stationScore": "Счёт:",
+    "stationDone": "Поездка завершена — ваш счёт:",
+    "stationPlayAgain": "Играть снова"
   },
   "nav": {
     "situations": "Повседневные ситуации",

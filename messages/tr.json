@@ -606,7 +606,19 @@
     "treasureHowTo": "Her yönergeyi oku veya dinle, rotayı izlemek için okları kullan.",
     "treasureDone": "Hazine bulundu!",
     "treasureMoves": "Hamleler:",
-    "treasurePlayAgain": "Yeni hazine"
+    "treasurePlayAgain": "Yeni hazine",
+    "stationTitle": "İstasyon Anonsu",
+    "stationDescription": "Anonsu dinle ve kalkış detaylarını bul.",
+    "stationHowTo": "Dikkatle dinle, sonra kalkış tablosundaki seçeneklerle yanıtla.",
+    "stationQCity": "Tren nereye gidiyor?",
+    "stationQTime": "Saat kaçta kalkıyor?",
+    "stationQPlatform": "Hangi perondan?",
+    "stationCorrect": "Doğru!",
+    "stationWrong": "Tam değil.",
+    "stationNext": "Sonraki",
+    "stationScore": "Puan:",
+    "stationDone": "Yolculuk tamamlandı — puanın:",
+    "stationPlayAgain": "Tekrar oyna"
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

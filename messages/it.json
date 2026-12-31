@@ -606,7 +606,19 @@
     "treasureHowTo": "Leggi o ascolta ogni istruzione, poi usa le frecce per seguire il percorso.",
     "treasureDone": "Tesoro trovato!",
     "treasureMoves": "Mosse:",
-    "treasurePlayAgain": "Nuovo tesoro"
+    "treasurePlayAgain": "Nuovo tesoro",
+    "stationTitle": "Annuncio in stazione",
+    "stationDescription": "Ascolta l'annuncio e trova i dettagli della partenza.",
+    "stationHowTo": "Ascolta attentamente, poi rispondi con le opzioni del tabellone delle partenze.",
+    "stationQCity": "Dove va il treno?",
+    "stationQTime": "A che ora parte?",
+    "stationQPlatform": "Da quale binario?",
+    "stationCorrect": "Corretto!",
+    "stationWrong": "Non proprio.",
+    "stationNext": "Avanti",
+    "stationScore": "Punteggio:",
+    "stationDone": "Viaggio completato — il tuo punteggio:",
+    "stationPlayAgain": "Gioca ancora"
   },
   "nav": {
     "situations": "Situazioni quotidiane",

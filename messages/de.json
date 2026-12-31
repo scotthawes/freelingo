@@ -606,7 +606,19 @@
     "treasureHowTo": "Lies oder höre jede Anweisung und gehe dann mit den Pfeilen die Route.",
     "treasureDone": "Schatz gefunden!",
     "treasureMoves": "Züge:",
-    "treasurePlayAgain": "Neuer Schatz"
+    "treasurePlayAgain": "Neuer Schatz",
+    "stationTitle": "Bahnhofsdurchsage",
+    "stationDescription": "Höre dir die Durchsage an und finde die Abfahrtsdetails.",
+    "stationHowTo": "Höre genau zu und antworte dann anhand der Abfahrtstafel.",
+    "stationQCity": "Wohin fährt der Zug?",
+    "stationQTime": "Um wie viel Uhr fährt er ab?",
+    "stationQPlatform": "Von welchem Gleis?",
+    "stationCorrect": "Richtig!",
+    "stationWrong": "Nicht ganz.",
+    "stationNext": "Weiter",
+    "stationScore": "Punkte:",
+    "stationDone": "Reise beendet — deine Punktzahl:",
+    "stationPlayAgain": "Nochmal spielen"
   },
   "nav": {
     "situations": "Alltagssituationen",

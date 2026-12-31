@@ -606,7 +606,19 @@
     "treasureHowTo": "Citește sau ascultă fiecare instrucțiune, apoi folosește săgețile pentru a urma traseul.",
     "treasureDone": "Comoară găsită!",
     "treasureMoves": "Mutări:",
-    "treasurePlayAgain": "Comoară nouă"
+    "treasurePlayAgain": "Comoară nouă",
+    "stationTitle": "Anunț în gară",
+    "stationDescription": "Ascultă anunțul și găsește detaliile plecării.",
+    "stationHowTo": "Ascultă cu atenție, apoi răspunde folosind opțiunile de pe panoul de plecări.",
+    "stationQCity": "Unde merge trenul?",
+    "stationQTime": "La ce oră pleacă?",
+    "stationQPlatform": "De la ce peron?",
+    "stationCorrect": "Corect!",
+    "stationWrong": "Nu chiar.",
+    "stationNext": "Înainte",
+    "stationScore": "Scor:",
+    "stationDone": "Călătorie încheiată — scorul tău:",
+    "stationPlayAgain": "Joacă din nou"
   },
   "nav": {
     "situations": "Situații cotidiene",

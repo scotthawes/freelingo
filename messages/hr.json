@@ -606,7 +606,19 @@
     "treasureHowTo": "Pročitaj ili poslušaj svaku uputu i koristi strelice za kretanje rutom.",
     "treasureDone": "Blago pronađeno!",
     "treasureMoves": "Potezi:",
-    "treasurePlayAgain": "Novo blago"
+    "treasurePlayAgain": "Novo blago",
+    "stationTitle": "Objava na kolodvoru",
+    "stationDescription": "Poslušaj objavu i pronađi podatke o odlasku.",
+    "stationHowTo": "Pažljivo slušaj, zatim odgovori pomoću opcija na ploči odlazaka.",
+    "stationQCity": "Kamo ide vlak?",
+    "stationQTime": "U koliko sati polazi?",
+    "stationQPlatform": "S kojeg perona?",
+    "stationCorrect": "Točno!",
+    "stationWrong": "Nije baš.",
+    "stationNext": "Sljedeće",
+    "stationScore": "Bodovi:",
+    "stationDone": "Putovanje završeno — tvoji bodovi:",
+    "stationPlayAgain": "Igraj ponovno"
   },
   "nav": {
     "situations": "Svakodnevne situacije",

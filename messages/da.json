@@ -606,7 +606,19 @@
     "treasureHowTo": "Læs eller lyt til hver instruks, og brug pilene til at gå ruten.",
     "treasureDone": "Skat fundet!",
     "treasureMoves": "Træk:",
-    "treasurePlayAgain": "Ny skat"
+    "treasurePlayAgain": "Ny skat",
+    "stationTitle": "Stationmeddelelse",
+    "stationDescription": "Lyt til meddelelsen og find afgangsoplysningerne.",
+    "stationHowTo": "Lyt godt efter, og svar så med valgene på afgangstavlen.",
+    "stationQCity": "Hvor skal toget hen?",
+    "stationQTime": "Hvornår kører det?",
+    "stationQPlatform": "Fra hvilken perron?",
+    "stationCorrect": "Korrekt!",
+    "stationWrong": "Ikke helt.",
+    "stationNext": "Næste",
+    "stationScore": "Point:",
+    "stationDone": "Rejsen færdig — dine point:",
+    "stationPlayAgain": "Spil igen"
   },
   "nav": {
     "situations": "Hverdagssituationer",

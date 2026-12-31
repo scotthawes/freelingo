@@ -606,7 +606,19 @@
     "treasureHowTo": "Read or listen to each instruction, then use the arrows to walk the route.",
     "treasureDone": "Treasure found!",
     "treasureMoves": "Moves:",
-    "treasurePlayAgain": "New treasure"
+    "treasurePlayAgain": "New treasure",
+    "stationTitle": "Station Announcement",
+    "stationDescription": "Listen to the announcement and find the departure details.",
+    "stationHowTo": "Listen carefully, then answer from the departure board options.",
+    "stationQCity": "Where is the train going?",
+    "stationQTime": "What time does it leave?",
+    "stationQPlatform": "From which platform?",
+    "stationCorrect": "Correct!",
+    "stationWrong": "Not quite.",
+    "stationNext": "Next",
+    "stationScore": "Score:",
+    "stationDone": "Journey complete — your score:",
+    "stationPlayAgain": "Play again"
   },
   "nav": {
     "situations": "Everyday situations",

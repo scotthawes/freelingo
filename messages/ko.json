@@ -606,7 +606,19 @@
     "treasureHowTo": "각 지침을 읽거나 듣고 화살표로 경로를 이동하세요.",
     "treasureDone": "보물을 찾았습니다!",
     "treasureMoves": "이동 횟수:",
-    "treasurePlayAgain": "새 보물"
+    "treasurePlayAgain": "새 보물",
+    "stationTitle": "역 안내 방송",
+    "stationDescription": "안내 방송을 듣고 출발 정보를 찾으세요.",
+    "stationHowTo": "주의 깊게 듣고 출발 안내판 옵션으로 답하세요.",
+    "stationQCity": "기차가 어디로 가나요?",
+    "stationQTime": "몇 시에 출발하나요?",
+    "stationQPlatform": "몇 번 승강장에서 출발하나요?",
+    "stationCorrect": "정답입니다!",
+    "stationWrong": "아쉽습니다.",
+    "stationNext": "다음",
+    "stationScore": "점수:",
+    "stationDone": "여행 완료 — 당신의 점수:",
+    "stationPlayAgain": "다시 플레이"
   },
   "nav": {
     "situations": "상황별 회화",

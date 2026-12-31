@@ -606,7 +606,19 @@
     "treasureHowTo": "Lê ou ouve cada instrução e usa as setas para seguir o percurso.",
     "treasureDone": "Tesouro encontrado!",
     "treasureMoves": "Movimentos:",
-    "treasurePlayAgain": "Novo tesouro"
+    "treasurePlayAgain": "Novo tesouro",
+    "stationTitle": "Anúncio na estação",
+    "stationDescription": "Ouve o anúncio e encontra os detalhes da partida.",
+    "stationHowTo": "Ouve com atenção e responde com as opções do painel de partidas.",
+    "stationQCity": "Para onde vai o comboio?",
+    "stationQTime": "A que horas parte?",
+    "stationQPlatform": "De que linha/plataforma?",
+    "stationCorrect": "Correto!",
+    "stationWrong": "Não exatamente.",
+    "stationNext": "Seguinte",
+    "stationScore": "Pontuação:",
+    "stationDone": "Viagem concluída — a tua pontuação:",
+    "stationPlayAgain": "Jogar outra vez"
   },
   "nav": {
     "situations": "Situações do dia a dia",

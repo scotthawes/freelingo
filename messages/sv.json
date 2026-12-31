@@ -606,7 +606,19 @@
     "treasureHowTo": "Läs eller lyssna på varje instruktion och använd pilarna för att följa rutten.",
     "treasureDone": "Skatten hittad!",
     "treasureMoves": "Drag:",
-    "treasurePlayAgain": "Ny skatt"
+    "treasurePlayAgain": "Ny skatt",
+    "stationTitle": "Stationsmeddelande",
+    "stationDescription": "Lyssna på meddelandet och hitta avgångsuppgifterna.",
+    "stationHowTo": "Lyssna noga och svara sedan med alternativen på avgångstavlan.",
+    "stationQCity": "Vart går tåget?",
+    "stationQTime": "När går det?",
+    "stationQPlatform": "Från vilken plattform?",
+    "stationCorrect": "Rätt!",
+    "stationWrong": "Inte riktigt.",
+    "stationNext": "Nästa",
+    "stationScore": "Poäng:",
+    "stationDone": "Resan klar — din poäng:",
+    "stationPlayAgain": "Spela igen"
   },
   "nav": {
     "situations": "Vardagssituationer",

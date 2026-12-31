@@ -606,7 +606,19 @@
     "treasureHowTo": "閱讀或收聽每條指令，然後用箭頭沿路線行走。",
     "treasureDone": "找到寶藏了！",
     "treasureMoves": "步數：",
-    "treasurePlayAgain": "新寶藏"
+    "treasurePlayAgain": "新寶藏",
+    "stationTitle": "車站廣播",
+    "stationDescription": "聽廣播並找出出發資訊。",
+    "stationHowTo": "認真收聽，然後根據出發牌上的選項回答。",
+    "stationQCity": "火車開往哪裡？",
+    "stationQTime": "幾點出發？",
+    "stationQPlatform": "從幾號站台出發？",
+    "stationCorrect": "正確！",
+    "stationWrong": "不太對。",
+    "stationNext": "下一個",
+    "stationScore": "得分：",
+    "stationDone": "旅程完成——你的得分：",
+    "stationPlayAgain": "再玩一次"
   },
   "nav": {
     "situations": "生活情境對話",

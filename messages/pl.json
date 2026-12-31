@@ -606,7 +606,19 @@
     "treasureHowTo": "Przeczytaj lub posłuchaj każdej instrukcji i użyj strzałek, aby przejść trasę.",
     "treasureDone": "Skarb znaleziony!",
     "treasureMoves": "Ruchy:",
-    "treasurePlayAgain": "Nowy skarb"
+    "treasurePlayAgain": "Nowy skarb",
+    "stationTitle": "Komunikat na stacji",
+    "stationDescription": "Posłuchaj komunikatu i znajdź szczegóły odjazdu.",
+    "stationHowTo": "Słuchaj uważnie, a następnie odpowiedz na podstawie opcji na tablicy odjazdów.",
+    "stationQCity": "Dokąd jedzie pociąg?",
+    "stationQTime": "O której godzinie odjeżdża?",
+    "stationQPlatform": "Z którego peronu?",
+    "stationCorrect": "Dobrze!",
+    "stationWrong": "Nie do końca.",
+    "stationNext": "Dalej",
+    "stationScore": "Wynik:",
+    "stationDone": "Podróż zakończona — Twój wynik:",
+    "stationPlayAgain": "Graj ponownie"
   },
   "nav": {
     "situations": "Codzienne sytuacje",

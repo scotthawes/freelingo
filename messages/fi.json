@@ -606,7 +606,19 @@
     "treasureHowTo": "Lue tai kuuntele jokainen ohje ja käytä nuolia reitin kulkemiseen.",
     "treasureDone": "Aarre löytyi!",
     "treasureMoves": "Siirrot:",
-    "treasurePlayAgain": "Uusi aarre"
+    "treasurePlayAgain": "Uusi aarre",
+    "stationTitle": "Asemakuulutus",
+    "stationDescription": "Kuuntele kuulutusta ja etsi lähtötiedot.",
+    "stationHowTo": "Kuuntele tarkkaan ja vastaa lähtötaulun vaihtoehdoista.",
+    "stationQCity": "Minne juna menee?",
+    "stationQTime": "Mihin aikaan se lähtee?",
+    "stationQPlatform": "Miltä laiturilta?",
+    "stationCorrect": "Oikein!",
+    "stationWrong": "Ei ihan.",
+    "stationNext": "Seuraava",
+    "stationScore": "Pisteet:",
+    "stationDone": "Matka valmis — pisteesi:",
+    "stationPlayAgain": "Pelaa uudelleen"
   },
   "nav": {
     "situations": "Arjen tilanteet",

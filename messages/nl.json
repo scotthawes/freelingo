@@ -606,7 +606,19 @@
     "treasureHowTo": "Lees of luister naar elke instructie en gebruik de pijlen om de route te volgen.",
     "treasureDone": "Schat gevonden!",
     "treasureMoves": "Zetten:",
-    "treasurePlayAgain": "Nieuwe schat"
+    "treasurePlayAgain": "Nieuwe schat",
+    "stationTitle": "Omroepbericht op het station",
+    "stationDescription": "Luister naar de omroep en vind de vertrekgegevens.",
+    "stationHowTo": "Luister goed en antwoord dan met de opties op het vertrekbord.",
+    "stationQCity": "Waar gaat de trein naartoe?",
+    "stationQTime": "Hoe laat vertrekt hij?",
+    "stationQPlatform": "Vanaf welk perron?",
+    "stationCorrect": "Juist!",
+    "stationWrong": "Niet helemaal.",
+    "stationNext": "Volgende",
+    "stationScore": "Score:",
+    "stationDone": "Reis voltooid — je score:",
+    "stationPlayAgain": "Opnieuw spelen"
   },
   "nav": {
     "situations": "Alledaagse situaties",

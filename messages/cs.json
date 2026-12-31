@@ -606,7 +606,19 @@
     "treasureHowTo": "Přečtěte si nebo poslechněte každý pokyn a pomocí šipek projděte trasu.",
     "treasureDone": "Poklad nalezen!",
     "treasureMoves": "Tahy:",
-    "treasurePlayAgain": "Nový poklad"
+    "treasurePlayAgain": "Nový poklad",
+    "stationTitle": "Hlášení na nádraží",
+    "stationDescription": "Poslechněte si hlášení a najděte údaje o odjezdu.",
+    "stationHowTo": "Pozorně poslouchejte a odpovězte podle možností na odjezdové tabuli.",
+    "stationQCity": "Kam jede vlak?",
+    "stationQTime": "V kolik hodin odjíždí?",
+    "stationQPlatform": "Z jakého nástupiště?",
+    "stationCorrect": "Správně!",
+    "stationWrong": "Ne úplně.",
+    "stationNext": "Další",
+    "stationScore": "Skóre:",
+    "stationDone": "Cesta dokončena — vaše skóre:",
+    "stationPlayAgain": "Hrát znovu"
   },
   "nav": {
     "situations": "Každodenní situace",

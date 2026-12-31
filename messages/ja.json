@@ -606,7 +606,19 @@
     "treasureHowTo": "各指示を読んだり聞いたりして、矢印でルートを進んでください。",
     "treasureDone": "宝を見つけました！",
     "treasureMoves": "手数：",
-    "treasurePlayAgain": "新しい宝"
+    "treasurePlayAgain": "新しい宝",
+    "stationTitle": "駅のアナウンス",
+    "stationDescription": "アナウンスを聞いて出発情報を特定してください。",
+    "stationHowTo": "よく聞いて、出発案内の選択肢から答えてください。",
+    "stationQCity": "列車はどこへ向かいますか？",
+    "stationQTime": "何時に出発しますか？",
+    "stationQPlatform": "何番線から出発しますか？",
+    "stationCorrect": "正解です！",
+    "stationWrong": "惜しいです。",
+    "stationNext": "次へ",
+    "stationScore": "スコア：",
+    "stationDone": "旅の完了 — スコア：",
+    "stationPlayAgain": "もう一度プレイ"
   },
   "nav": {
     "situations": "場面別会話",

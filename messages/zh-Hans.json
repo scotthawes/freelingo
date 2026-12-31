@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "简单过去时",
     "tense_participe_present": "现在分词",
     "weakestTitle": "最弱组合",
-    "practiceThis": "练习这个"
+    "practiceThis": "练习这个",
+    "goal": "目标",
+    "sessionLength": "会话长度",
+    "startSession": "开始会话",
+    "summaryTitle": "会话总结",
+    "again": "再来一次",
+    "backToSetup": "返回设置",
+    "addedCard": "已加入你的卡片——今天到期",
+    "showHint": "显示提示",
+    "hideHint": "隐藏提示",
+    "noMasteryYet": "暂无记录——你最弱的组合会显示在这里。",
+    "deepLinkNote": "来自你的课程——准备好后点击开始。"
   }
 }

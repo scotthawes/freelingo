@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Pasado simple",
     "tense_participe_present": "Participio presente",
     "weakestTitle": "Combinaciones más débiles",
-    "practiceThis": "Practicar esto"
+    "practiceThis": "Practicar esto",
+    "goal": "Objetivo",
+    "sessionLength": "Duración de la sesión",
+    "startSession": "Empezar la sesión",
+    "summaryTitle": "Resumen de la sesión",
+    "again": "Otra vez",
+    "backToSetup": "Volver a configuración",
+    "addedCard": "Añadido a tus tarjetas — vence hoy",
+    "showHint": "Mostrar pista",
+    "hideHint": "Ocultar pista",
+    "noMasteryYet": "Aún no hay historial: tus combinaciones más débiles aparecerán aquí.",
+    "deepLinkNote": "Desde tu lección: pulsa Empezar cuando estés listo."
   }
 }

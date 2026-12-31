@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Aorist (književni)",
     "tense_participe_present": "Prezentni particip",
     "weakestTitle": "Najslabije kombinacije",
-    "practiceThis": "Vježbaj ovo"
+    "practiceThis": "Vježbaj ovo",
+    "goal": "Cilj",
+    "sessionLength": "Trajanje sesije",
+    "startSession": "Započni sesiju",
+    "summaryTitle": "Sažetak sesije",
+    "again": "Ponovno",
+    "backToSetup": "Natrag na postavke",
+    "addedCard": "Dodano u tvoje kartice — dospijeva danas",
+    "showHint": "Prikaži trag",
+    "hideHint": "Sakrij trag",
+    "noMasteryYet": "Još nema povijesti — tvoje najslabije kombinacije pojavit će se ovdje.",
+    "deepLinkNote": "Iz tvoje lekcije — pritisni Započni kad si spreman."
   }
 }

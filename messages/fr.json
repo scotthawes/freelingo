@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Passé simple",
     "tense_participe_present": "Participe présent",
     "weakestTitle": "Combinaisons les plus faibles",
-    "practiceThis": "S'entraîner là-dessus"
+    "practiceThis": "S'entraîner là-dessus",
+    "goal": "Objectif",
+    "sessionLength": "Durée de session",
+    "startSession": "Commencer la session",
+    "summaryTitle": "Bilan de session",
+    "again": "Encore",
+    "backToSetup": "Retour au réglage",
+    "addedCard": "Ajouté à tes cartes — dû aujourd'hui",
+    "showHint": "Afficher l'indice",
+    "hideHint": "Masquer l'indice",
+    "noMasteryYet": "Pas encore d'historique — tes combinaisons les plus faibles apparaîtront ici.",
+    "deepLinkNote": "Depuis ta leçon — appuie sur Commencer quand tu es prêt."
   }
 }

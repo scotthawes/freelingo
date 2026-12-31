@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Passato remoto",
     "tense_participe_present": "Gerundio",
     "weakestTitle": "Combinazioni più deboli",
-    "practiceThis": "Esercitati"
+    "practiceThis": "Esercitati",
+    "goal": "Obiettivo",
+    "sessionLength": "Durata sessione",
+    "startSession": "Inizia la sessione",
+    "summaryTitle": "Riepilogo sessione",
+    "again": "Ancora",
+    "backToSetup": "Torna alla configurazione",
+    "addedCard": "Aggiunto alle tue carte — in scadenza oggi",
+    "showHint": "Mostra suggerimento",
+    "hideHint": "Nascondi suggerimento",
+    "noMasteryYet": "Nessuna cronologia ancora — le tue combinazioni più deboli appariranno qui.",
+    "deepLinkNote": "Dalla tua lezione — premi Inizia quando sei pronto."
   }
 }

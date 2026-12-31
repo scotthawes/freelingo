@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Imperfekt (literarisch)",
     "tense_participe_present": "Partizip Präsens",
     "weakestTitle": "Schwächste Kombinationen",
-    "practiceThis": "Üben"
+    "practiceThis": "Üben",
+    "goal": "Ziel",
+    "sessionLength": "Sitzungslänge",
+    "startSession": "Sitzung starten",
+    "summaryTitle": "Sitzungsübersicht",
+    "again": "Nochmal",
+    "backToSetup": "Zurück zur Einrichtung",
+    "addedCard": "Zu deinen Karteikarten hinzugefügt — heute fällig",
+    "showHint": "Tipp zeigen",
+    "hideHint": "Tipp ausblenden",
+    "noMasteryYet": "Noch keine Übungshistorie — deine schwächsten Kombinationen erscheinen hier.",
+    "deepLinkNote": "Von deiner Lektion — drücke Start, wenn du bereit bist."
   }
 }

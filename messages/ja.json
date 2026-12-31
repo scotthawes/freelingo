@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "単純過去（文語）",
     "tense_participe_present": "現在分詞",
     "weakestTitle": "最も弱い組み合わせ",
-    "practiceThis": "これを練習"
+    "practiceThis": "これを練習",
+    "goal": "目標",
+    "sessionLength": "セッションの長さ",
+    "startSession": "セッションを開始",
+    "summaryTitle": "セッションのまとめ",
+    "again": "もう一度",
+    "backToSetup": "設定に戻る",
+    "addedCard": "カードに追加しました — 今日が期限です",
+    "showHint": "ヒントを表示",
+    "hideHint": "ヒントを隠す",
+    "noMasteryYet": "まだ履歴がありません。最も弱い組み合わせがここに表示されます。",
+    "deepLinkNote": "レッスンから来ました。準備ができたら「開始」を押してください。"
   }
 }

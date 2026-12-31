@@ -2787,6 +2787,17 @@
     "tense_passe_simple": "簡單過去時",
     "tense_participe_present": "現在分詞",
     "weakestTitle": "最弱組合",
-    "practiceThis": "練習這個"
+    "practiceThis": "練習這個",
+    "goal": "目標",
+    "sessionLength": "會話長度",
+    "startSession": "開始會話",
+    "summaryTitle": "會話總結",
+    "again": "再來一次",
+    "backToSetup": "返回設定",
+    "addedCard": "已加入你的卡片——今天到期",
+    "showHint": "顯示提示",
+    "hideHint": "隱藏提示",
+    "noMasteryYet": "暫無記錄——你最弱的組合會顯示在這裡。",
+    "deepLinkNote": "來自你的課程——準備好後點擊開始。"
   }
 }

@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Perfect simplu",
     "tense_participe_present": "Participiu prezent",
     "weakestTitle": "Cele mai slabe combinații",
-    "practiceThis": "Exersează aceasta"
+    "practiceThis": "Exersează aceasta",
+    "goal": "Obiectiv",
+    "sessionLength": "Durata sesiunii",
+    "startSession": "Începe sesiunea",
+    "summaryTitle": "Rezumatul sesiunii",
+    "again": "Din nou",
+    "backToSetup": "Înapoi la configurare",
+    "addedCard": "Adăugat la cardurile tale — scadent azi",
+    "showHint": "Arată indiciul",
+    "hideHint": "Ascunde indiciul",
+    "noMasteryYet": "Nicio istorie încă — cele mai slabe combinații vor apărea aici.",
+    "deepLinkNote": "Din lecția ta — apasă Începe când ești gata."
   }
 }

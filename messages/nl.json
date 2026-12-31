@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Onvoltooid verleden (literair)",
     "tense_participe_present": "Tegenwoordig deelwoord",
     "weakestTitle": "Zwakste combinaties",
-    "practiceThis": "Oefen dit"
+    "practiceThis": "Oefen dit",
+    "goal": "Doel",
+    "sessionLength": "Sessieduur",
+    "startSession": "Sessie starten",
+    "summaryTitle": "Sessieoverzicht",
+    "again": "Opnieuw",
+    "backToSetup": "Terug naar instellingen",
+    "addedCard": "Toegevoegd aan je kaarten — vandaag aan de beurt",
+    "showHint": "Hint tonen",
+    "hideHint": "Hint verbergen",
+    "noMasteryYet": "Nog geen geschiedenis — je zwakste combinaties verschijnen hier.",
+    "deepLinkNote": "Uit je les — druk op Starten als je er klaar voor bent."
   }
 }

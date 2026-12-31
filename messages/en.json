@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Past historic",
     "tense_participe_present": "Present participle",
     "weakestTitle": "Weakest combinations",
-    "practiceThis": "Practise this"
+    "practiceThis": "Practise this",
+    "goal": "Goal",
+    "sessionLength": "Session length",
+    "startSession": "Start session",
+    "summaryTitle": "Session summary",
+    "again": "Again",
+    "backToSetup": "Back to setup",
+    "addedCard": "Added to your flashcards — due today",
+    "showHint": "Show hint",
+    "hideHint": "Hide hint",
+    "noMasteryYet": "No drill history yet — your weakest combinations will appear here.",
+    "deepLinkNote": "From your lesson — press Start when ready."
   }
 }

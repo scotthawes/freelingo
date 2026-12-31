@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "단순과거 (문어)",
     "tense_participe_present": "현재분사",
     "weakestTitle": "가장 약한 조합",
-    "practiceThis": "이것 연습하기"
+    "practiceThis": "이것 연습하기",
+    "goal": "목표",
+    "sessionLength": "세션 길이",
+    "startSession": "세션 시작",
+    "summaryTitle": "세션 요약",
+    "again": "다시",
+    "backToSetup": "설정으로 돌아가기",
+    "addedCard": "카드에 추가됨 — 오늘 복습 예정",
+    "showHint": "힌트 보기",
+    "hideHint": "힌트 숨기기",
+    "noMasteryYet": "아직 기록이 없습니다. 가장 약한 조합이 여기에 표시됩니다.",
+    "deepLinkNote": "레슨에서 왔습니다. 준비되면 시작을 누르세요."
   }
 }

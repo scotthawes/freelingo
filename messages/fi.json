@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Historiallinen imperfekti",
     "tense_participe_present": "Presensin partisiippi",
     "weakestTitle": "Heikoimmat yhdistelmät",
-    "practiceThis": "Harjoittele tätä"
+    "practiceThis": "Harjoittele tätä",
+    "goal": "Tavoite",
+    "sessionLength": "Istunnon pituus",
+    "startSession": "Aloita istunto",
+    "summaryTitle": "Istunnon yhteenveto",
+    "again": "Uudelleen",
+    "backToSetup": "Takaisin asetuksiin",
+    "addedCard": "Lisätty kortteihisi — erääntyy tänään",
+    "showHint": "Näytä vihje",
+    "hideHint": "Piilota vihje",
+    "noMasteryYet": "Ei vielä historiaa — heikoimmat yhdistelmäsi näkyvät täällä.",
+    "deepLinkNote": "Oppitunnistasi — paina Aloita kun olet valmis."
   }
 }

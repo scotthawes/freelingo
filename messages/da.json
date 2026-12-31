@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Historisk datid",
     "tense_participe_present": "Præsens participium",
     "weakestTitle": "Svageste kombinationer",
-    "practiceThis": "Øv dette"
+    "practiceThis": "Øv dette",
+    "goal": "Mål",
+    "sessionLength": "Sessionslængde",
+    "startSession": "Start sessionen",
+    "summaryTitle": "Sessionsoversigt",
+    "again": "Igen",
+    "backToSetup": "Tilbage til opsætning",
+    "addedCard": "Føjet til dine kort — forfalder i dag",
+    "showHint": "Vis hint",
+    "hideHint": "Skjul hint",
+    "noMasteryYet": "Ingen historik endnu — dine svageste kombinationer vises her.",
+    "deepLinkNote": "Fra din lektion — tryk på Start, når du er klar."
   }
 }

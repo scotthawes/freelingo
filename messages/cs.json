@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Historický čas",
     "tense_participe_present": "Příčestí přítomné",
     "weakestTitle": "Nejslabší kombinace",
-    "practiceThis": "Procvičit"
+    "practiceThis": "Procvičit",
+    "goal": "Cíl",
+    "sessionLength": "Délka relace",
+    "startSession": "Zahájit relaci",
+    "summaryTitle": "Přehled relace",
+    "again": "Znovu",
+    "backToSetup": "Zpět k nastavení",
+    "addedCard": "Přidáno na vaše kartičky — dnes splatné",
+    "showHint": "Zobrazit nápovědu",
+    "hideHint": "Skrýt nápovědu",
+    "noMasteryYet": "Zatím žádná historie — vaše nejslabší kombinace se objeví zde.",
+    "deepLinkNote": "Z vaší lekce — stiskněte Začít, až budete připraveni."
   }
 }

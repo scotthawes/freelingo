@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Historisk preteritum",
     "tense_participe_present": "Presensparticip",
     "weakestTitle": "Svagaste kombinationer",
-    "practiceThis": "Öva detta"
+    "practiceThis": "Öva detta",
+    "goal": "Mål",
+    "sessionLength": "Sessionslängd",
+    "startSession": "Starta sessionen",
+    "summaryTitle": "Sessionsöversikt",
+    "again": "Igen",
+    "backToSetup": "Tillbaka till inställning",
+    "addedCard": "Tillagt i dina kort — förfaller idag",
+    "showHint": "Visa ledtråd",
+    "hideHint": "Dölj ledtråd",
+    "noMasteryYet": "Ingen historik ännu — dina svagaste kombinationer visas här.",
+    "deepLinkNote": "Från din lektion — tryck på Start när du är redo."
   }
 }

@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Geçmiş zaman (edebi)",
     "tense_participe_present": "Şimdiki zaman ortacı",
     "weakestTitle": "En zayıf kombinasyonlar",
-    "practiceThis": "Bunu çalış"
+    "practiceThis": "Bunu çalış",
+    "goal": "Hedef",
+    "sessionLength": "Oturum uzunluğu",
+    "startSession": "Oturumu başlat",
+    "summaryTitle": "Oturum özeti",
+    "again": "Tekrar",
+    "backToSetup": "Kuruluma dön",
+    "addedCard": "Kartlarına eklendi — bugün vadesi doluyor",
+    "showHint": "İpucunu göster",
+    "hideHint": "İpucunu gizle",
+    "noMasteryYet": "Henüz geçmiş yok — en zayıf kombinasyonların burada görünür.",
+    "deepLinkNote": "Dersinden — hazır olduğunda Başlat'a bas."
   }
 }

@@ -2789,6 +2789,17 @@
     "tense_passe_simple": "Czas przeszły prosty (literacki)",
     "tense_participe_present": "Imiesłów przysłowkowy współczesny",
     "weakestTitle": "Najsłabsze kombinacje",
-    "practiceThis": "Ćwicz to"
+    "practiceThis": "Ćwicz to",
+    "goal": "Cel",
+    "sessionLength": "Długość sesji",
+    "startSession": "Rozpocznij sesję",
+    "summaryTitle": "Podsumowanie sesji",
+    "again": "Jeszcze raz",
+    "backToSetup": "Wróć do ustawień",
+    "addedCard": "Dodano do Twoich fiszek — termin dziś",
+    "showHint": "Pokaż wskazówkę",
+    "hideHint": "Ukryj wskazówkę",
+    "noMasteryYet": "Brak historii — Twoje najsłabsze kombinacje pojawią się tutaj.",
+    "deepLinkNote": "Z Twojej lekcji — naciśnij Start, gdy będziesz gotowy."
   }
 }

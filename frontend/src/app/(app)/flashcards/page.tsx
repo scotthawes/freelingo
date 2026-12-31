@@ -89,6 +89,24 @@ function FlashcardsContent({
   const [reviewing, setReviewing] = useState(false)
   const reviewingRef = useRef(false)
   const swipeStartX = useRef<number | null>(null)
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (stage !== 'review' || speakingMode || !flipped) return
+      const tag = (document.activeElement?.tagName ?? '').toLowerCase()
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return
+      const grades: Record<string, number> = {
+        Digit1: 0,
+        Digit2: 3,
+        Digit3: 4,
+        Digit4: 5,
+      }
+      const quality = grades[event.code]
+      if (quality !== undefined) void reviewCard(quality)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [stage, speakingMode, flipped, current])
   const [dragX, setDragX] = useState(0)
   const dragMovedRef = useRef(false)
   const reviewAttempt = useRef<{
@@ -908,95 +926,52 @@ function FlashcardsContent({
                     {flipped ? t('tapToHide') : t('tapToReveal')}
                   </span>
                 </button>
+                {flipped && (
+                  <>
+                    <button
+                      type="button"
+                      aria-label={t('again')}
+                      onClick={() => void reviewCard(0)}
+                      className="border-fl-error-fg/70 text-fl-error-fg bg-fl-error-fg/15 absolute bottom-3 left-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                    >
+                      <X className="size-6" aria-hidden="true" />
+                      <span className="text-xs font-bold">{t('again')}</span>
+                    </button>
+                    <button
+                      type="button"
+                      aria-label={t('hard')}
+                      onClick={() => void reviewCard(3)}
+                      className="border-fl-warning/70 text-fl-warning bg-fl-warning/15 absolute top-3 left-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                    >
+                      <Minus className="size-6" aria-hidden="true" />
+                      <span className="text-xs font-bold">{t('hard')}</span>
+                    </button>
+                    <button
+                      type="button"
+                      aria-label={t('easy')}
+                      onClick={() => void reviewCard(5)}
+                      className="border-fl-accent text-fl-accent-fg bg-fl-accent absolute top-3 right-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2"
+                    >
+                      <Star className="size-6" aria-hidden="true" />
+                      <span className="text-xs font-bold">{t('easy')}</span>
+                    </button>
+                    <button
+                      type="button"
+                      aria-label={t('good')}
+                      onClick={() => void reviewCard(4)}
+                      className="border-fl-success/70 text-fl-success bg-fl-success/15 absolute right-3 bottom-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                    >
+                      <Check className="size-6" aria-hidden="true" />
+                      <span className="text-xs font-bold">{t('good')}</span>
+                    </button>
+                  </>
+                )}
               </div>
               </div>
               <p className="text-fl-muted-2 text-center text-xs sm:hidden">
                 {t('swipeHint')}
               </p>
 
-              {flipped && (
-                <div
-                  role="group"
-                  aria-labelledby="flashcard-rating-title"
-                  aria-describedby="flashcard-rating-help flashcard-rating-again"
-                  className="border-fl-border bg-fl-surface space-y-4 border p-4 sm:p-5"
-                >
-                  <div className="space-y-1">
-                    <p
-                      id="flashcard-rating-title"
-                      className="text-fl-fg font-sans font-medium"
-                    >
-                      {t('ratingTitle')}
-                    </p>
-                    <p
-                      id="flashcard-rating-help"
-                      className="text-fl-muted-1 font-sans text-sm"
-                    >
-                      {t('ratingHelp')}
-                    </p>
-                  </div>
-                  <div className="hidden gap-3 sm:grid sm:grid-cols-4">
-                    {[
-                      {
-                        key: 'again',
-                        q: 0,
-                        Icon: X,
-                        classes:
-                          'border-fl-error-fg/60 text-fl-error-fg bg-fl-error-fg/10 hover:bg-fl-error-fg/20',
-                      },
-                      {
-                        key: 'hard',
-                        q: 3,
-                        Icon: Minus,
-                        classes:
-                          'border-fl-warning/60 text-fl-warning bg-fl-warning/10 hover:bg-fl-warning/20',
-                      },
-                      {
-                        key: 'good',
-                        q: 4,
-                        Icon: Check,
-                        classes:
-                          'border-fl-success/60 text-fl-success bg-fl-success/10 hover:bg-fl-success/20',
-                      },
-                      {
-                        key: 'easy',
-                        q: 5,
-                        Icon: Star,
-                        classes:
-                          'border-fl-accent text-fl-accent-fg bg-fl-accent hover:opacity-90',
-                      },
-                    ].map(({ key, q, classes, Icon }) => (
-                      <div key={q} className="space-y-2 text-center">
-                        <button
-                          disabled={
-                            reviewing || reviewError || managing || generating
-                          }
-                          onClick={() => reviewCard(q)}
-                          aria-describedby={`flashcard-rating-${key}-hint`}
-                          className={`${classes} focus-visible:outline-fl-accent flex min-h-14 w-full flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40`}
-                        >
-                          <Icon className="size-5 shrink-0" aria-hidden="true" />
-                          <span className="text-xs font-semibold sm:text-sm">
-                            {t(key)}
-                          </span>
-                        </button>
-                        <p
-                          id={`flashcard-rating-${key}-hint`}
-                          className="text-fl-muted-1 line-clamp-2 text-xs leading-snug hidden sm:block"
-                        >
-                          {t(`${key}Hint`)}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                  <p
-                    id="flashcard-rating-again"
-                    className="border-fl-border text-fl-muted-2 border-t pt-3 text-sm leading-relaxed"
-                  >
-                    {t('againTomorrow')}
-                  </p>
-                </div>
-              )}
             </>
           )}
 

@@ -91,6 +91,8 @@ function FlashcardsContent({
   const [reviewing, setReviewing] = useState(false)
   const reviewingRef = useRef(false)
   const swipeStartX = useRef<number | null>(null)
+  const [dragX, setDragX] = useState(0)
+  const dragMovedRef = useRef(false)
   const reviewAttempt = useRef<{
     cardId: number
     word: string
@@ -796,19 +798,45 @@ function FlashcardsContent({
           {/* ── Standard mode ── */}
           {!speakingMode && (
             <>
+              <div className="relative mx-auto flex min-h-0 w-full max-w-3xl flex-1 flex-col">
+                <div
+                  aria-hidden="true"
+                  className="border-fl-border bg-fl-surface-2 absolute inset-0 translate-y-3 rotate-1 rounded-2xl border"
+                />
+                <div
+                  aria-hidden="true"
+                  className="border-fl-border bg-fl-surface-2 absolute inset-0 translate-y-1.5 rotate-[0.5deg] rounded-2xl border"
+                />
               <div
-                className="border-fl-accent/35 bg-fl-surface flex min-h-0 flex-1 flex-col shadow-sm rounded-2xl border overflow-hidden touch-pan-y"
-                onTouchStart={(event) => {
-                  swipeStartX.current = event.touches[0].clientX
+                style={{
+                  transform: dragX
+                    ? `translateX(${dragX}px) rotate(${dragX / 40}deg)`
+                    : undefined,
                 }}
-                onTouchEnd={(event) => {
+                className="border-fl-accent/35 bg-fl-surface relative z-10 flex min-h-0 flex-1 cursor-grab flex-col overflow-hidden rounded-2xl border shadow-sm touch-none active:cursor-grabbing"
+                onPointerDown={(event) => {
+                  swipeStartX.current = event.clientX
+                  dragMovedRef.current = false
+                }}
+                onPointerMove={(event) => {
+                  if (swipeStartX.current !== null) {
+                    setDragX(event.clientX - swipeStartX.current)
+                  }
+                }}
+                onPointerUp={(event) => {
                   const startX = swipeStartX.current
                   swipeStartX.current = null
+                  const delta = startX !== null ? event.clientX - startX : 0
+                  dragMovedRef.current = Math.abs(delta) > 10
+                  setDragX(0)
                   if (startX === null || reviewing || reviewError) return
-                  const delta = event.changedTouches[0].clientX - startX
-                  if (delta < -60 && flipped) void reviewCard(0)
-                  else if (delta > 60 && flipped) void reviewCard(4)
+                  if (delta < -80 && flipped) void reviewCard(0)
+                  else if (delta > 80 && flipped) void reviewCard(4)
                   else if (delta > 60 && !flipped) setFlipped(true)
+                }}
+                onPointerCancel={() => {
+                  swipeStartX.current = null
+                  setDragX(0)
                 }}
               >
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
@@ -836,8 +864,14 @@ function FlashcardsContent({
                   aria-expanded={flipped}
                   aria-label={flipped ? t('tapToHide') : t('tapToReveal')}
                   disabled={reviewing || reviewError || managing || generating}
-                  onClick={() => setFlipped(!flipped)}
-                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-4 p-5 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
+                  onClick={() => {
+                    if (dragMovedRef.current) {
+                      dragMovedRef.current = false
+                      return
+                    }
+                    setFlipped(!flipped)
+                  }}
+                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-4 overflow-y-auto p-5 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
                   key={`${cards[current].id}-${flipped}`}
                 >
                   {!flipped ? (
@@ -845,7 +879,7 @@ function FlashcardsContent({
                       as="span"
                       key="front"
                       languageCode={targetLanguageCode}
-                      className="text-fl-fg max-w-full text-3xl font-semibold [overflow-wrap:anywhere] break-words sm:text-4xl"
+                      className="text-fl-fg max-w-full text-4xl font-bold [overflow-wrap:anywhere] break-words sm:text-6xl lg:text-7xl"
                     >
                       {cards[current].word}
                     </TargetLanguageText>
@@ -853,7 +887,7 @@ function FlashcardsContent({
                     <>
                       {backContent === 'translation' &&
                       cards[current].translation.trim() ? (
-                        <span className="text-fl-fg-2 max-w-full font-sans text-xl leading-relaxed [overflow-wrap:anywhere] break-words">
+                        <span className="text-fl-fg-2 max-w-full font-sans text-2xl leading-relaxed [overflow-wrap:anywhere] break-words sm:text-3xl">
                           {cards[current].translation}
                         </span>
                       ) : (
@@ -877,7 +911,7 @@ function FlashcardsContent({
                         <TargetLanguageText
                           as="span"
                           languageCode={targetLanguageCode}
-                          className="text-fl-muted-1 italic"
+                          className="text-fl-muted-1 text-base italic sm:text-lg"
                         >
                           {cards[current].example_sentence}
                         </TargetLanguageText>
@@ -895,6 +929,7 @@ function FlashcardsContent({
                     {flipped ? t('tapToHide') : t('tapToReveal')}
                   </span>
                 </button>
+              </div>
               </div>
 
               {flipped && (

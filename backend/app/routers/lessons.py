@@ -19,6 +19,7 @@ from app.core.deps import (
     get_redis,
 )
 from app.core.limiter import limiter
+from app.models.flashcard import Flashcard
 from app.models.lesson import Exercise, Lesson
 from app.models.study_plan import StudyPlan
 from app.models.user import User
@@ -730,6 +731,59 @@ async def complete_lesson(
     return lesson
 
 
+PRODUCTION_EXERCISE_TYPES = {"fill_blank", "free_write", "pronunciation"}
+
+
+async def _sync_grammar_flashcard(
+    db: AsyncSession, exercise: Exercise, lesson: Lesson, plan: StudyPlan, user_id: int
+) -> None:
+    """Keep an SRS grammar-production card in step with this exercise's outcome.
+
+    A failed production attempt creates (or revives) a card whose front is the
+    exercise prompt and whose answer is the correct form; a later correct
+    attempt suspends it. Multiple-choice (recognition) never creates cards.
+    """
+    if exercise.exercise_type not in PRODUCTION_EXERCISE_TYPES:
+        return
+    prompt_word = exercise.question.strip()[:100]
+    if not prompt_word:
+        return
+    existing = (
+        await db.scalars(
+            select(Flashcard).where(
+                Flashcard.user_id == user_id,
+                Flashcard.study_plan_id == plan.id,
+                Flashcard.word == prompt_word,
+                Flashcard.source == "grammar_error",
+            )
+        )
+    ).first()
+    score = float(exercise.score or 0)
+    if score >= 1:
+        if existing is not None:
+            existing.is_suspended = True
+        return
+    if existing is not None:
+        existing.is_suspended = False
+        return
+    filled = (
+        exercise.question.replace("___", exercise.correct_answer, 1)
+        if "___" in exercise.question
+        else exercise.correct_answer
+    )
+    db.add(
+        Flashcard(
+            user_id=user_id,
+            study_plan_id=plan.id,
+            word=prompt_word,
+            definition=(exercise.explanation or exercise.feedback or "")[:1000],
+            example_sentence=filled[:1000],
+            translation=exercise.correct_answer[:255],
+            source="grammar_error",
+        )
+    )
+
+
 @router.post("/exercises/{exercise_id}/answer", response_model=ExerciseAnswerResponse)
 @limiter.limit("20/minute")
 async def answer_exercise(
@@ -913,6 +967,7 @@ async def answer_exercise(
     exercise.user_answer = data.answer
     exercise.feedback_language = feedback_language
     exercise.answered_at = datetime.now(UTC).replace(tzinfo=None)
+    await _sync_grammar_flashcard(db, exercise, lesson, plan, current_user.id)
     await db.commit()
     await db.refresh(exercise)
 

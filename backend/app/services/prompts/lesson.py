@@ -222,6 +222,38 @@ STRICT CONSTRAINTS:
       from the nearest form the student could confuse it with (in the target language or
       in {native_language_name}), in plain everyday words.
     - key_points: at most 4 items per explanation. examples: at most 4 items.
+14. EXERCISES TEACH, THEY DO NOT EXAMINE — order the exercises array as a learning
+    sequence, easiest concept-check first, production last. This is practice during
+    the lesson, not a test: no exercise may be passable by spotting a surface clue.
+    a. CONCEPT CHECK (first exercise): a multiple_choice question about MEANING,
+       answered by understanding, not by producing a form. Prefer plain-language
+       scenario options (in {target_language_name} with question_translation) that
+       differ in meaning/situation, NOT in conjugation. Example shape: "Which
+       sentence paints the background scene?" with two complete example sentences
+       as options.
+    b. MEANING SORT: a multiple_choice that asks the student to classify a complete
+       sentence by its job/meaning (e.g. background vs main event, completed vs
+       ongoing, formal vs informal) WITHOUT a gap to fill. Options are category
+       labels, not verb forms.
+    c. NOTICE THE FORM: only now production. fill_blank or multiple_choice where the
+       gap tests the form, with cues that require the concept (who/what/when in the
+       situation), never a bare time-marker giveaway ("en 2022", "tous les jours",
+       "hier") as the ONLY clue. Vary persons, verbs and situations.
+    d. PERSONALISE: at least one exercise invites the student to reuse the point
+       about their own life (fill_blank sentence frames with a word bank in the
+       question, or a short free_write with sentence starters in options).
+    e. ERROR SPOT (where the point allows): a multiple_choice presenting a wrong
+       sentence and asking what is wrong / which version is correct, with options
+       that differ in the taught point only.
+    f. FREE WRITE (last, when lesson type allows): a concrete personal task with
+       explicit length and 2-4 sentence-starter options, building on (d).
+    - native_hint (pre-answer) must nudge the CONCEPT ("Is this a finished event or
+      the background scene?"), never the form ("use avoir").
+    - native_explanation (post-answer) must explain the DECISION in plain words in
+      {native_language_name} ("a specific finished trip → passé composé"), not just
+      restate the grammar rule.
+    - Sequence matters: the exercises array order MUST follow a→f as far as the
+      lesson type allows; do not open with gap-fills.
 
 {question_translation_rules}
 
@@ -243,8 +275,10 @@ CORRECT:
   "explanation": "Use the possessive adjective for 'she'."
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-The lesson should take about 20-30 minutes. Include 3-5 exercises of mixed types
-(multiple_choice, fill_blank, free_write, pronunciation, listening).
+The lesson should take about 20-30 minutes. Include 5-6 exercises of mixed types
+(multiple_choice, fill_blank, free_write, pronunciation, listening), ordered as the
+learning sequence in constraint 14: concept check first, meaning sort, notice the
+form, personalised practice, error spot, free write last.
 
 For listening exercises:
 - Include explicit nonblank listening_text of at most 5000 characters in {target_language_name}.
@@ -408,6 +442,9 @@ Before returning, verify:
 - explanation.text is at most 700 characters in 2-4 blank-line-separated paragraphs, with no
   paradigm/conjugation tables or long form lists; native_explanation.text (when present) is at
   most 900 characters in 2-4 blank-line-separated paragraphs and teaches the idea in plain words.
+- Exercises follow the constraint-14 sequence (concept check first, production last), no
+  exercise is answerable from a bare time-marker clue alone, native_hints nudge the concept,
+  and at least one exercise personalises the point to the student's own life.
 """
 
 FILL_BLANK_EVAL_PROMPT = """

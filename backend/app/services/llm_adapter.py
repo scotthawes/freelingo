@@ -956,14 +956,23 @@ class LLMAdapter:
                 return await light_llm_adapter._structured_via_json(messages, schema, deadline=deadline)
             except Exception:
                 pass  # fall through to the main provider
-        # Use JSON mode for all providers — more reliable across versions
-        if deadline is None:
-            return await self._structured_via_json(messages, schema)
+        # Use JSON mode for all providers — more reliable across versions.
+        # Offline resilience: if the main provider is unreachable and a light
+        # (local) adapter is configured, retry the whole call against it.
         try:
-            async with asyncio.timeout_at(deadline):
-                return await self._structured_via_json(messages, schema, deadline=deadline)
-        except TimeoutError as exc:
-            raise LLMTimeoutError("Structured generation deadline reached") from exc
+            if deadline is None:
+                return await self._structured_via_json(messages, schema)
+            try:
+                async with asyncio.timeout_at(deadline):
+                    return await self._structured_via_json(messages, schema, deadline=deadline)
+            except TimeoutError as exc:
+                raise LLMTimeoutError("Structured generation deadline reached") from exc
+        except Exception:
+            if light_llm_adapter is not None and light_llm_adapter is not self:
+                return await light_llm_adapter._structured_via_json(
+                    messages, schema, deadline=deadline
+                )
+            raise
 
     async def _structured_via_json(
         self, messages: list[dict], schema: type[BaseModel], *, deadline: float | None = None

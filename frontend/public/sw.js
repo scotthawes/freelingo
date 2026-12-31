@@ -8,7 +8,9 @@
  *   generated media always come from the server.
  */
 
-const CACHE_NAME = 'freelingo-shell-v1'
+const CACHE_NAME = 'freelingo-shell-v2'
+const DATA_CACHE_NAME = 'freelingo-data-v1'
+const DATA_CACHE_PREFIXES = ['/api/lessons', '/api/flashcards', '/api/study-plan', '/api/progress']
 const SHELL_URLS = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png']
 
 self.addEventListener('install', (event) => {
@@ -26,7 +28,9 @@ self.addEventListener('activate', (event) => {
       .keys()
       .then((keys) =>
         Promise.all(
-          keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+          keys
+            .filter((key) => key !== CACHE_NAME && key !== DATA_CACHE_NAME)
+            .map((key) => caches.delete(key))
         )
       )
       .then(() => self.clients.claim())
@@ -50,6 +54,28 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
+  if (url.pathname.startsWith('/api/auth/')) return
+
+  // Read-only learning data: stale-while-revalidate so lessons, flashcards
+  // and progress remain browsable offline; refreshed in the background.
+  if (
+    url.pathname.startsWith('/api/') &&
+    DATA_CACHE_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))
+  ) {
+    event.respondWith(
+      caches.open(DATA_CACHE_NAME).then(async (cache) => {
+        const cached = await cache.match(request)
+        const network = fetch(request)
+          .then((response) => {
+            if (response.ok) cache.put(request, response.clone())
+            return response
+          })
+          .catch(() => cached)
+        return cached || network
+      })
+    )
+    return
+  }
   if (url.pathname.startsWith('/api/')) return
 
   if (request.mode === 'navigate') {

@@ -654,28 +654,7 @@ function FlashcardsContent({
             )}
           </div>
 
-          {scopedDue.length > 0 ? (
-            <div>
-              <p className="text-fl-muted-1 mb-2 text-sm font-medium">
-                {t('sessionUpNext')}
-              </p>
-              <div className="flex flex-wrap gap-1.5">
-                {scopedDue.slice(0, 3).map((card) => (
-                  <span
-                    key={card.id}
-                    className="border-fl-border bg-fl-surface-2 rounded-full border px-3 py-1 text-sm font-medium"
-                  >
-                    <TargetLanguageText
-                      languageCode={targetLanguageCode}
-                      className="text-fl-fg"
-                    >
-                      {card.word}
-                    </TargetLanguageText>
-                  </span>
-                ))}
-              </div>
-            </div>
-          ) : (
+          {scopedDue.length === 0 && (
             <p className="text-fl-muted-1 text-sm">{t('sessionScopeEmpty')}</p>
           )}
 

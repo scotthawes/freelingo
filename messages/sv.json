@@ -1330,7 +1330,9 @@
     "reviewDetails": "Repetitionsdetaljer",
     "retryReview": "Försök spara igen",
     "reviewRetryHint": "Försök igen för att hämta samma bedömning utan att räkna repetitionen två gånger.",
-    "contextChanged": "Språket eller studieplanen har ändrats. Kontrollera ordlistan innan du lägger till den igen."
+    "contextChanged": "Språket eller studieplanen har ändrats. Kontrollera ordlistan innan du lägger till den igen.",
+    "exportAnki": "Exportera till Anki",
+    "exportAnkiError": "Kunde inte exportera din lek. Försök igen."
   },
   "chat": {
     "title": "Lingu, din handledare",

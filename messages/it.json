@@ -1330,7 +1330,9 @@
     "reviewDetails": "Dettagli del ripasso",
     "retryReview": "Riprova il salvataggio",
     "reviewRetryHint": "Riprova per recuperare la stessa valutazione senza contare due volte il ripasso.",
-    "contextChanged": "La lingua o il piano è cambiato. Controlla il set di vocabolario prima di aggiungerlo di nuovo."
+    "contextChanged": "La lingua o il piano è cambiato. Controlla il set di vocabolario prima di aggiungerlo di nuovo.",
+    "exportAnki": "Esporta in Anki",
+    "exportAnkiError": "Impossibile esportare il tuo mazzo. Riprova."
   },
   "chat": {
     "title": "Lingu, il tuo tutor",

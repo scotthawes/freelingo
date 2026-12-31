@@ -2,7 +2,7 @@ import re
 from datetime import date
 from typing import Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Query, Request, status
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, status
 from sqlalchemy import func, or_, select, update
 from sqlalchemy.exc import DBAPIError
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -32,6 +32,7 @@ from app.schemas.flashcards import (
     FlashcardSuspension,
     VocabularyListResponse,
 )
+from app.services.anki_export import build_apkg
 from app.services.flashcard_sm2 import (
     generate_flashcards,
     lookup_word,
@@ -185,6 +186,42 @@ async def get_all_flashcards(
         .order_by(Flashcard.created_at.desc())
     )
     return result.scalars().all()
+
+
+@router.get("/anki-export")
+@limiter.limit("10/minute")
+async def export_anki_package(
+    request: Request,
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+):
+    """Download the learner's flashcards as an Anki .apkg package."""
+    plan = await _get_active_plan_or_404(db, current_user.id)
+    result = await db.execute(
+        select(Flashcard)
+        .where(
+            Flashcard.user_id == current_user.id,
+            Flashcard.study_plan_id == plan.id,
+            Flashcard.is_suspended.is_(False),
+        )
+        .order_by(Flashcard.word.asc())
+    )
+    cards = [
+        {
+            "word": card.word,
+            "translation": card.translation,
+            "example": card.example_sentence,
+            "note": card.definition,
+        }
+        for card in result.scalars().all()
+    ]
+    return Response(
+        content=build_apkg(cards),
+        media_type="application/octet-stream",
+        headers={
+            "Content-Disposition": 'attachment; filename="freelingo.apkg"',
+        },
+    )
 
 
 @router.post("", response_model=FlashcardResponse)

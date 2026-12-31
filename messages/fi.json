@@ -1330,7 +1330,9 @@
     "reviewDetails": "Kertauksen tiedot",
     "retryReview": "Yritä tallennusta uudelleen",
     "reviewRetryHint": "Yritä uudelleen palauttaaksesi saman arvion laskematta kertausta kahdesti.",
-    "contextChanged": "Kieli tai opintosuunnitelma muuttui. Tarkista sanasto ennen kuin lisäät sen uudelleen."
+    "contextChanged": "Kieli tai opintosuunnitelma muuttui. Tarkista sanasto ennen kuin lisäät sen uudelleen.",
+    "exportAnki": "Vie Ankiin",
+    "exportAnkiError": "Pakkaasi ei voitu viedä. Yritä uudelleen."
   },
   "chat": {
     "title": "Lingu, oma opettajasi",

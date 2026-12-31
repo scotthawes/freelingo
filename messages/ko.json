@@ -1330,7 +1330,9 @@
     "reviewDetails": "복습 상세 정보",
     "retryReview": "다시 저장",
     "reviewRetryHint": "다시 저장하면 같은 평가가 복구되며 복습 횟수는 중복으로 기록되지 않습니다.",
-    "contextChanged": "학습 언어나 학습 계획이 변경되었습니다. 단어 세트를 확인한 후 다시 추가해 주세요."
+    "contextChanged": "학습 언어나 학습 계획이 변경되었습니다. 단어 세트를 확인한 후 다시 추가해 주세요.",
+    "exportAnki": "Anki로 내보내기",
+    "exportAnkiError": "덱을 내보낼 수 없었습니다. 다시 시도해 주세요."
   },
   "chat": {
     "title": "나의 튜터 Lingu",

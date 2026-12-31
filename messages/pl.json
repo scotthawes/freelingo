@@ -1330,7 +1330,9 @@
     "reviewDetails": "Szczegóły powtórki",
     "retryReview": "Ponów zapis",
     "reviewRetryHint": "Spróbuj ponownie, aby odzyskać tę samą ocenę bez podwójnego naliczania powtórki.",
-    "contextChanged": "Język lub plan nauki się zmienił. Sprawdź zestaw słownictwa przed ponownym dodaniem."
+    "contextChanged": "Język lub plan nauki się zmienił. Sprawdź zestaw słownictwa przed ponownym dodaniem.",
+    "exportAnki": "Eksportuj do Anki",
+    "exportAnkiError": "Nie udało się wyeksportować talii. Spróbuj ponownie."
   },
   "chat": {
     "title": "Lingu, Twój korepetytor",

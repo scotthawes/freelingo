@@ -1330,7 +1330,9 @@
     "reviewDetails": "复习详情",
     "retryReview": "重新保存",
     "reviewRetryHint": "重试会保留刚才的评分，不会重复计算这次复习。",
-    "contextChanged": "语言或学习计划已更改。请确认词汇集后再重新添加。"
+    "contextChanged": "语言或学习计划已更改。请确认词汇集后再重新添加。",
+    "exportAnki": "导出到 Anki",
+    "exportAnkiError": "无法导出你的牌组。请重试。"
   },
   "chat": {
     "title": "你的导师 Lingu",

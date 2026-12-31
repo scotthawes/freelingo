@@ -1330,7 +1330,9 @@
     "reviewDetails": "Detalles del repaso",
     "retryReview": "Reintentar guardado",
     "reviewRetryHint": "Reintenta para recuperar la misma valoración sin contabilizar dos veces el repaso.",
-    "contextChanged": "El idioma o el plan ha cambiado. Revisa el conjunto de vocabulario antes de volver a añadirlo."
+    "contextChanged": "El idioma o el plan ha cambiado. Revisa el conjunto de vocabulario antes de volver a añadirlo.",
+    "exportAnki": "Exportar a Anki",
+    "exportAnkiError": "No se pudo exportar tu mazo. Inténtalo de nuevo."
   },
   "chat": {
     "title": "Lingu, tu tutor",

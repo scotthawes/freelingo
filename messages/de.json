@@ -1330,7 +1330,9 @@
     "reviewDetails": "Wiederholungsdetails",
     "retryReview": "Speichern erneut versuchen",
     "reviewRetryHint": "Versuche es erneut, um dieselbe Bewertung abzurufen, ohne die Wiederholung doppelt zu zählen.",
-    "contextChanged": "Die Sprache oder der Lernplan hat sich geändert. Prüfe das Vokabelset, bevor du es erneut hinzufügst."
+    "contextChanged": "Die Sprache oder der Lernplan hat sich geändert. Prüfe das Vokabelset, bevor du es erneut hinzufügst.",
+    "exportAnki": "Nach Anki exportieren",
+    "exportAnkiError": "Dein Deck konnte nicht exportiert werden. Bitte erneut versuchen."
   },
   "chat": {
     "title": "Lingu, dein Tutor",

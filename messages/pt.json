@@ -1330,7 +1330,9 @@
     "reviewDetails": "Detalhes da revisão",
     "retryReview": "Tentar guardar novamente",
     "reviewRetryHint": "Tenta novamente para recuperar a mesma avaliação sem contar a revisão duas vezes.",
-    "contextChanged": "O idioma ou o plano mudou. Confirma o conjunto de vocabulário antes de o adicionares novamente."
+    "contextChanged": "O idioma ou o plano mudou. Confirma o conjunto de vocabulário antes de o adicionares novamente.",
+    "exportAnki": "Exportar para o Anki",
+    "exportAnkiError": "Não foi possível exportar o teu baralho. Tenta novamente."
   },
   "chat": {
     "title": "Lingu, o seu tutor",

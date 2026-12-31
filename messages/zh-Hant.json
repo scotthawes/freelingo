@@ -1330,7 +1330,9 @@
     "reviewDetails": "複習明細",
     "retryReview": "重新儲存",
     "reviewRetryHint": "再試一次會保留剛才的評分，不會重複計算這次複習。",
-    "contextChanged": "語言或學習計畫已變更。請先確認詞彙集，再重新加入。"
+    "contextChanged": "語言或學習計畫已變更。請先確認詞彙集，再重新加入。",
+    "exportAnki": "匯出到 Anki",
+    "exportAnkiError": "無法匯出你的牌組。請重試。"
   },
   "chat": {
     "title": "你的導師 Lingu",

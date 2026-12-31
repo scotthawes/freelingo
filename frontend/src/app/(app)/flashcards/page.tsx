@@ -85,6 +85,7 @@ function FlashcardsContent({
     skipped_empty: number
   } | null>(null)
   const [generating, setGenerating] = useState(false)
+  const [exportError, setExportError] = useState(false)
   const [genError, setGenError] = useState('')
   const [speakingMode, setSpeakingMode] = useState(false)
   const [reviewing, setReviewing] = useState(false)
@@ -341,6 +342,32 @@ function FlashcardsContent({
             <BookOpen className="size-4 shrink-0" aria-hidden="true" />
             {t('myVocabularyBtn')}
           </Link>
+          <button
+            type="button"
+            className="fl-btn-secondary"
+            onClick={async () => {
+              try {
+                const res = await apiFetch('/api/flashcards/anki-export')
+                if (!res.ok) throw new Error(`${res.status}`)
+                const blob = await res.blob()
+                const url = URL.createObjectURL(blob)
+                const anchor = document.createElement('a')
+                anchor.href = url
+                anchor.download = 'freelingo.apkg'
+                anchor.click()
+                URL.revokeObjectURL(url)
+              } catch {
+                setExportError(true)
+              }
+            }}
+          >
+            {t('exportAnki')}
+          </button>
+          {exportError && (
+            <p role="alert" className="text-fl-error-fg w-full text-sm">
+              {t('exportAnkiError')}
+            </p>
+          )}
           <button
             disabled={
               stage === 'review' ||

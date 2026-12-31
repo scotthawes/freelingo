@@ -1330,7 +1330,9 @@
     "reviewDetails": "Tekrar ayrıntıları",
     "retryReview": "Kaydetmeyi yeniden dene",
     "reviewRetryHint": "Tekrarı iki kez saymadan aynı değerlendirmeyi almak için yeniden dene.",
-    "contextChanged": "Dil veya çalışma planı değişti. Tekrar eklemeden önce kelime setini kontrol et."
+    "contextChanged": "Dil veya çalışma planı değişti. Tekrar eklemeden önce kelime setini kontrol et.",
+    "exportAnki": "Anki'ye aktar",
+    "exportAnkiError": "Desten aktarılamadı. Lütfen tekrar dene."
   },
   "chat": {
     "title": "Lingu, eğitmeniniz",

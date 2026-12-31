@@ -1330,7 +1330,9 @@
     "reviewDetails": "Podrobnosti o opakování",
     "retryReview": "Zkusit uložit znovu",
     "reviewRetryHint": "Zkuste uložení znovu. Vaše hodnocení zůstane stejné a opakování se započítá jen jednou.",
-    "contextChanged": "Jazyk nebo studijní plán se změnil. Před dalším přidáním zkontrolujte sadu slov."
+    "contextChanged": "Jazyk nebo studijní plán se změnil. Před dalším přidáním zkontrolujte sadu slov.",
+    "exportAnki": "Exportovat do Anki",
+    "exportAnkiError": "Balíček se nepodařilo exportovat. Zkuste to prosím znovu."
   },
   "chat": {
     "title": "Lingu, váš lektor",

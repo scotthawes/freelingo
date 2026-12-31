@@ -1330,7 +1330,9 @@
     "reviewDetails": "Review details",
     "retryReview": "Retry saving",
     "reviewRetryHint": "Retry to recover the same rating without counting the review twice.",
-    "contextChanged": "The language or study plan changed. Check the vocabulary set before adding it again."
+    "contextChanged": "The language or study plan changed. Check the vocabulary set before adding it again.",
+    "exportAnki": "Export to Anki",
+    "exportAnkiError": "Could not export your deck. Please try again."
   },
   "chat": {
     "title": "Lingu, your tutor",

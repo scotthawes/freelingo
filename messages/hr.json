@@ -1330,7 +1330,9 @@
     "reviewDetails": "Pojedinosti ponavljanja",
     "retryReview": "Ponovi spremanje",
     "reviewRetryHint": "Pokušaj ponovno dohvatiti istu ocjenu bez dvostrukog brojanja ponavljanja.",
-    "contextChanged": "Jezik ili plan učenja se promijenio. Provjeri skup vokabulara prije ponovnog dodavanja."
+    "contextChanged": "Jezik ili plan učenja se promijenio. Provjeri skup vokabulara prije ponovnog dodavanja.",
+    "exportAnki": "Izvezi u Anki",
+    "exportAnkiError": "Nije moguće izvesti tvoj špil. Pokušaj ponovno."
   },
   "chat": {
     "title": "Lingu, tvoj učitelj",

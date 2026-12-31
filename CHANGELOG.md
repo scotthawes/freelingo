@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 ### Added
 
 - Admin > LLM Settings panel: manage LLM provider, base URL, model and API key at runtime (hot-applied, env remains fallback), with a live provider model picker, connection test, reset-to-env, and per-model usage visibility.
+- Lessons are now taught concept-first and adapt to recorded performance: explanations are short native-language-first chunks (French-first at B1+), exercises run concept check → meaning sort → guided form practice → personalised production, and free-write aids fade only after production accuracy is proven (unaided writing as the earned consolidation step). Lesson screens gained swipeable chunk/example/vocabulary carousels, a tense timeline visual, tappable glossary terms, section icons, a sticky Learn/Exercise/Vocabulary step switcher, and tappable sentence starters in free-write. See `specs/prompts.instructions.md` (Adaptive lesson generation and aid fading).
 
 ## [1.17.0] - 2026-12-30
 

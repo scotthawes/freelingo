@@ -214,6 +214,53 @@ Lesson generation and regeneration prompts require plain answer text for `multip
 `listening` options and forbid references to option positions or labels. The backend shuffles
 these options as described in `study-plan.instructions.md` (Exercise evaluation).
 
+### Adaptive lesson generation and aid fading
+
+Lesson generation is performance-aware. For each already-generated sibling lesson in the unit,
+the summary passed to the generator includes recorded exercise performance: a fully-correct
+count, a recognition tally (`multiple_choice`/`listening`), a production tally
+(`fill_blank`/`free_write`/`pronunciation`), and up to four failed exercises with the question,
+the student's answer, and the correct answer. "Fully correct" means an exercise score of 1.
+These rules live in the lesson-generation prompt (constraints 13–16 in
+`backend/app/services/prompts/lesson.py`); they are interpreted by the model at generation
+time, not enforced deterministically by backend code.
+
+Difficulty scaling means changing scaffolding and exercise demand, not changing the CEFR level
+or the curriculum point:
+
+- Concept items correct, production items failed: keep one quick concept check, then emphasise
+  guided form practice (word-bank or infinitive-cued `fill_blank`, personalised sentence
+  frames, error-spotting on the missed forms in new sentences). A `free_write` in this state
+  must carry sentence starters and stay short (2–3 sentences at A1/A2). Do not re-teach the
+  whole concept.
+- Concept items also failed: re-teach the concept from a different angle with new examples,
+  keep meaning-classification before any form production, and make first production
+  recognition-level (`multiple_choice`) rather than typed recall.
+- All items correct: raise demand by fading aids one level (below), not by adding volume.
+
+Aid fading is gated on the production tally of the most recent lesson on the point:
+
+- Production below 100%: aids stay — `free_write` options are tappable sentence starters
+  (rendered by the lesson UI as chips that insert text at the cursor) and `fill_blank` items
+  carry a word bank or infinitive cue. `free_write` options must not be empty.
+- Production 100% and recognition 100%: fade one level — starters shrink to single-word or
+  phrase prompts, word banks are removed (infinitive cue only).
+- Production 100% across the last two lessons practising the point, or production 100% after a
+  previously supported `free_write`: the `free_write` may be unaided (`options` empty). This
+  unsupported recall is the consolidation step and is only permitted once the form is reliable.
+- A failed unaided `free_write` drops the production tally below 100%, so starters are
+  reinstated at the next occurrence.
+- The gate reads recorded performance from earlier lessons only; it never fades aids
+  mid-lesson based on that lesson's own early exercises.
+
+Exercise order within a generated lesson follows a learning sequence (concept check, meaning
+sort, notice the form, personalise, error spot, free write last). Exercises must not be
+answerable from a bare surface clue such as a time marker alone, pre-answer hints must target
+the underlying concept, and post-answer explanations must explain the decision in the native
+language. Explanation length is bounded (target-language explanation at most 700 characters in
+short paragraphs; native-language teaching explanation at most 900 characters) so the concept
+is taught in the student's language before target-language practice.
+
 Listening lessons request actual `listening` exercises, with a self-contained `listening_text` suited
 to single-voice synthesis and multiple-choice questions answerable from that source. The source belongs
 to the exercise rather than the explanation. Prompts forbid exposing it in pre-answer support or

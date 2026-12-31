@@ -627,7 +627,18 @@
     "spotFound": "已找到的不同：",
     "spotMistakes": "错误：",
     "spotDone": "所有不同都找到了！",
-    "spotPlayAgain": "新图片"
+    "spotPlayAgain": "新图片",
+    "storyTitle": "故事接龙",
+    "storyDescription": "与主持人逐句共同创作故事。",
+    "storyHowTo": "主持人开篇。用目标语言写下一句话，主持人续写并记录你的语法。",
+    "storyStart": "开始故事",
+    "storyPlaceholder": "写下一句话…",
+    "storyYourSentence": "你的句子",
+    "storyContinue": "续写故事",
+    "storyDone": "故事完成！",
+    "storyFullStory": "你的故事",
+    "storyPlayAgain": "新故事",
+    "storyError": "主持人暂时不可用。请重试。"
   },
   "nav": {
     "situations": "生活情景对话",

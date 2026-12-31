@@ -627,7 +627,18 @@
     "spotFound": "Diferențe găsite:",
     "spotMistakes": "Greșeli:",
     "spotDone": "Toate diferențele găsite!",
-    "spotPlayAgain": "Imagini noi"
+    "spotPlayAgain": "Imagini noi",
+    "storyTitle": "Lanț de povești",
+    "storyDescription": "Construiește o poveste propoziție cu propoziție împreună cu gazda.",
+    "storyHowTo": "Gazda începe povestea. Scrie următoarea propoziție în limba țintă; el o continuă și îți notează gramatica.",
+    "storyStart": "Începe povestea",
+    "storyPlaceholder": "Scrie următoarea propoziție…",
+    "storyYourSentence": "Propoziția ta",
+    "storyContinue": "Continuă povestea",
+    "storyDone": "Poveste încheiată!",
+    "storyFullStory": "Povestea ta",
+    "storyPlayAgain": "Poveste nouă",
+    "storyError": "Gazda nu este disponibilă acum. Încearcă din nou."
   },
   "nav": {
     "situations": "Situații cotidiene",

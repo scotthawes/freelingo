@@ -22,6 +22,7 @@ from app.schemas.games import (
     GameType,
     InterrogationAskRequest,
     SentenceOrderAnswer,
+    StoryChainContinueRequest,
     TwoTruthsRequest,
     VocabularyPairAnswer,
 )
@@ -30,6 +31,8 @@ from app.services.games import (
     create_game,
     interrogation_answer,
     interrogation_scenario,
+    story_chain_continue,
+    story_chain_opening,
     two_truths_guess,
     expire_generations,
     game_output,
@@ -131,6 +134,48 @@ async def interrogation_ask(
             status_code=503, detail="The interrogation host is unavailable right now"
         ) from None
     return {"answer": answer.answer}
+
+
+@router.post("/story-chain/start")
+@limiter.limit("10/minute")
+async def story_chain_start(
+    request: Request,
+    user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+) -> dict:
+    try:
+        opening = await story_chain_opening(plan.target_language, plan.cefr_level)
+    except Exception:
+        raise HTTPException(
+            status_code=503, detail="The story host is unavailable right now"
+        ) from None
+    return {"opening": opening.opening}
+
+
+@router.post("/story-chain/continue")
+@limiter.limit("20/minute")
+async def story_chain_continue_endpoint(
+    request: Request,
+    body: StoryChainContinueRequest,
+    user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+) -> dict:
+    try:
+        result = await story_chain_continue(
+            body.history,
+            body.sentence,
+            plan.target_language,
+            user.native_language or "en",
+            plan.cefr_level,
+        )
+    except Exception:
+        raise HTTPException(
+            status_code=503, detail="The story host is unavailable right now"
+        ) from None
+    return {
+        "continuation": result.continuation,
+        "grammar_notes": result.grammar_notes,
+    }
 
 
 @router.post("/two-truths/guess")

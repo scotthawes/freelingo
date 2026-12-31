@@ -627,7 +627,18 @@
     "spotFound": "Nalezené rozdíly:",
     "spotMistakes": "Chyby:",
     "spotDone": "Všechny rozdíly nalezeny!",
-    "spotPlayAgain": "Nové obrázky"
+    "spotPlayAgain": "Nové obrázky",
+    "storyTitle": "Řetěz příběhů",
+    "storyDescription": "Vytvořte s hostitelem příběh větu po větě.",
+    "storyHowTo": "Hostitel příběh zahájí. Napište další větu v cílovém jazyce; on ji dokončí a poznamená vaši gramatiku.",
+    "storyStart": "Zahájit příběh",
+    "storyPlaceholder": "Napište další větu…",
+    "storyYourSentence": "Vaše věta",
+    "storyContinue": "Pokračovat v příběhu",
+    "storyDone": "Příběh dokončen!",
+    "storyFullStory": "Váš příběh",
+    "storyPlayAgain": "Nový příběh",
+    "storyError": "Hostitel je právě nedostupný. Zkuste to prosím znovu."
   },
   "nav": {
     "situations": "Každodenní situace",

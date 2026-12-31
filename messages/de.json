@@ -627,7 +627,18 @@
     "spotFound": "Gefundene Unterschiede:",
     "spotMistakes": "Fehler:",
     "spotDone": "Alle Unterschiede gefunden!",
-    "spotPlayAgain": "Neue Bilder"
+    "spotPlayAgain": "Neue Bilder",
+    "storyTitle": "Geschichtenkette",
+    "storyDescription": "Baue Satz für Satz mit dem Gastgeber eine Geschichte.",
+    "storyHowTo": "Der Gastgeber beginnt die Geschichte. Schreibe den nächsten Satz in der Zielsprache; er führt sie fort und kommentiert deine Grammatik.",
+    "storyStart": "Geschichte starten",
+    "storyPlaceholder": "Schreibe den nächsten Satz…",
+    "storyYourSentence": "Dein Satz",
+    "storyContinue": "Geschichte fortsetzen",
+    "storyDone": "Geschichte fertig!",
+    "storyFullStory": "Deine Geschichte",
+    "storyPlayAgain": "Neue Geschichte",
+    "storyError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen."
   },
   "nav": {
     "situations": "Alltagssituationen",

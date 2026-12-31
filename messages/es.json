@@ -627,7 +627,18 @@
     "spotFound": "Diferencias encontradas:",
     "spotMistakes": "Errores:",
     "spotDone": "¡Todas las diferencias encontradas!",
-    "spotPlayAgain": "Imágenes nuevas"
+    "spotPlayAgain": "Imágenes nuevas",
+    "storyTitle": "Cadena de historias",
+    "storyDescription": "Construye una historia frase a frase con el anfitrión.",
+    "storyHowTo": "El anfitrión empieza la historia. Escribe la siguiente frase en el idioma objetivo; él la continúa y comenta tu gramática.",
+    "storyStart": "Empezar la historia",
+    "storyPlaceholder": "Escribe la siguiente frase…",
+    "storyYourSentence": "Tu frase",
+    "storyContinue": "Continuar la historia",
+    "storyDone": "¡Historia terminada!",
+    "storyFullStory": "Tu historia",
+    "storyPlayAgain": "Historia nueva",
+    "storyError": "El anfitrión no está disponible ahora. Inténtalo de nuevo."
   },
   "nav": {
     "situations": "Situaciones cotidianas",

@@ -627,7 +627,18 @@
     "spotFound": "Pronađene razlike:",
     "spotMistakes": "Pogreške:",
     "spotDone": "Sve razlike pronađene!",
-    "spotPlayAgain": "Nove slike"
+    "spotPlayAgain": "Nove slike",
+    "storyTitle": "Lanac priča",
+    "storyDescription": "Gradi priču rečenicu po rečenicu s domaćinom.",
+    "storyHowTo": "Domaćin započinje priču. Napiši sljedeću rečenicu na ciljnom jeziku; on je nastavlja i bilježi tvoju gramatiku.",
+    "storyStart": "Započni priču",
+    "storyPlaceholder": "Napiši sljedeću rečenicu…",
+    "storyYourSentence": "Tvoja rečenica",
+    "storyContinue": "Nastavi priču",
+    "storyDone": "Priča dovršena!",
+    "storyFullStory": "Tvoja priča",
+    "storyPlayAgain": "Nova priča",
+    "storyError": "Domaćin trenutno nije dostupan. Pokušaj ponovno."
   },
   "nav": {
     "situations": "Svakodnevne situacije",

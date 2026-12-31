@@ -627,7 +627,18 @@
     "spotFound": "Hittade skillnader:",
     "spotMistakes": "Misstag:",
     "spotDone": "Alla skillnader hittade!",
-    "spotPlayAgain": "Nya bilder"
+    "spotPlayAgain": "Nya bilder",
+    "storyTitle": "Berättelsekedja",
+    "storyDescription": "Bygg en berättelse mening för mening med värden.",
+    "storyHowTo": "Värden börjar berättelsen. Skriv nästa mening på målspråket; han fortsätter den och noterar din grammatik.",
+    "storyStart": "Starta berättelsen",
+    "storyPlaceholder": "Skriv nästa mening…",
+    "storyYourSentence": "Din mening",
+    "storyContinue": "Fortsätt berättelsen",
+    "storyDone": "Berättelsen klar!",
+    "storyFullStory": "Din berättelse",
+    "storyPlayAgain": "Ny berättelse",
+    "storyError": "Värden är inte tillgänglig just nu. Försök igen."
   },
   "nav": {
     "situations": "Vardagssituationer",

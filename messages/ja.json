@@ -627,7 +627,18 @@
     "spotFound": "見つけた違い：",
     "spotMistakes": "間違い：",
     "spotDone": "すべての違いが見つかりました！",
-    "spotPlayAgain": "新しい画像"
+    "spotPlayAgain": "新しい画像",
+    "storyTitle": "ストーリーチェーン",
+    "storyDescription": "ホストと一文ずつ物語を作り上げてください。",
+    "storyHowTo": "ホストが物語を始めます。ターゲット言語で次の文を書いてください。ホストが続け、文法についてメモします。",
+    "storyStart": "物語を始める",
+    "storyPlaceholder": "次の文を書いてください…",
+    "storyYourSentence": "あなたの文",
+    "storyContinue": "物語を続ける",
+    "storyDone": "物語が完成しました！",
+    "storyFullStory": "あなたの物語",
+    "storyPlayAgain": "新しい物語",
+    "storyError": "ホストは現在利用できません。もう一度お試しください。"
   },
   "nav": {
     "situations": "場面別会話",

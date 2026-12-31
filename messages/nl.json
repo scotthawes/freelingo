@@ -627,7 +627,18 @@
     "spotFound": "Gevonden verschillen:",
     "spotMistakes": "Fouten:",
     "spotDone": "Alle verschillen gevonden!",
-    "spotPlayAgain": "Nieuwe afbeeldingen"
+    "spotPlayAgain": "Nieuwe afbeeldingen",
+    "storyTitle": "Verhalenketting",
+    "storyDescription": "Bouw samen met de gastheer zin voor zin een verhaal.",
+    "storyHowTo": "De gastheer begint het verhaal. Schrijf de volgende zin in de doeltaal; hij gaat verder en noteert je grammatica.",
+    "storyStart": "Start het verhaal",
+    "storyPlaceholder": "Schrijf de volgende zin…",
+    "storyYourSentence": "Jouw zin",
+    "storyContinue": "Ga verder met het verhaal",
+    "storyDone": "Verhaal voltooid!",
+    "storyFullStory": "Jouw verhaal",
+    "storyPlayAgain": "Nieuw verhaal",
+    "storyError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw."
   },
   "nav": {
     "situations": "Alledaagse situaties",

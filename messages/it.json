@@ -627,7 +627,18 @@
     "spotFound": "Differenze trovate:",
     "spotMistakes": "Errori:",
     "spotDone": "Tutte le differenze trovate!",
-    "spotPlayAgain": "Nuove immagini"
+    "spotPlayAgain": "Nuove immagini",
+    "storyTitle": "Catena di storie",
+    "storyDescription": "Costruisci una storia frase per frase con l'ospite.",
+    "storyHowTo": "L'ospite inizia la storia. Scrivi la frase successiva nella lingua di destinazione; lui la continua e nota la tua grammatica.",
+    "storyStart": "Inizia la storia",
+    "storyPlaceholder": "Scrivi la frase successiva…",
+    "storyYourSentence": "La tua frase",
+    "storyContinue": "Continua la storia",
+    "storyDone": "Storia completata!",
+    "storyFullStory": "La tua storia",
+    "storyPlayAgain": "Nuova storia",
+    "storyError": "L'ospite non è disponibile al momento. Riprova."
   },
   "nav": {
     "situations": "Situazioni quotidiane",

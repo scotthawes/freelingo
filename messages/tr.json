@@ -627,7 +627,18 @@
     "spotFound": "Bulunan farklar:",
     "spotMistakes": "Hatalar:",
     "spotDone": "Tüm farklar bulundu!",
-    "spotPlayAgain": "Yeni resimler"
+    "spotPlayAgain": "Yeni resimler",
+    "storyTitle": "Hikâye Zinciri",
+    "storyDescription": "Sunucuyla birlikte cümle cümle bir hikâye kur.",
+    "storyHowTo": "Sunucu hikâyeyi başlatır. Sonraki cümleyi hedef dilde yaz; o devam ettirir ve dil bilgini not eder.",
+    "storyStart": "Hikâyeyi başlat",
+    "storyPlaceholder": "Sonraki cümleyi yaz…",
+    "storyYourSentence": "Cümlen",
+    "storyContinue": "Hikâyeye devam et",
+    "storyDone": "Hikâye tamamlandı!",
+    "storyFullStory": "Hikâyen",
+    "storyPlayAgain": "Yeni hikâye",
+    "storyError": "Sunucu şu an müsait değil. Lütfen tekrar dene."
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

@@ -50,6 +50,20 @@ class InterrogationAskAnswer(BaseModel):
     answer: str = Field(min_length=1, max_length=800)
 
 
+class StoryChainOpening(BaseModel):
+    opening: str = Field(min_length=1, max_length=600)
+
+
+class StoryChainContinueRequest(BaseModel):
+    history: list[dict] = Field(default_factory=list, max_length=40)
+    sentence: str = Field(min_length=3, max_length=400)
+
+
+class StoryChainContinuation(BaseModel):
+    continuation: str = Field(min_length=1, max_length=1200)
+    grammar_notes: str = Field(min_length=1, max_length=1200)
+
+
 class TwoTruthsResponse(BaseModel):
     ai_guess: int
     player_lie_index: int

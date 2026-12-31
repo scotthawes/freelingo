@@ -627,7 +627,18 @@
     "spotFound": "Löydetyt erot:",
     "spotMistakes": "Virheet:",
     "spotDone": "Kaikki erot löytyivät!",
-    "spotPlayAgain": "Uudet kuvat"
+    "spotPlayAgain": "Uudet kuvat",
+    "storyTitle": "Tarinaketju",
+    "storyDescription": "Rakenna tarina lause lauseelta isännän kanssa.",
+    "storyHowTo": "Isäntä aloittaa tarinan. Kirjoita seuraava lause kohdekielellä; hän jatkaa sitä ja huomioi kielioppisi.",
+    "storyStart": "Aloita tarina",
+    "storyPlaceholder": "Kirjoita seuraava lause…",
+    "storyYourSentence": "Lauseesi",
+    "storyContinue": "Jatka tarinaa",
+    "storyDone": "Tarina valmis!",
+    "storyFullStory": "Tarinaasi",
+    "storyPlayAgain": "Uusi tarina",
+    "storyError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen."
   },
   "nav": {
     "situations": "Arjen tilanteet",

@@ -627,7 +627,18 @@
     "spotFound": "Fundne forskelle:",
     "spotMistakes": "Fejl:",
     "spotDone": "Alle forskelle fundet!",
-    "spotPlayAgain": "Nye billeder"
+    "spotPlayAgain": "Nye billeder",
+    "storyTitle": "Historiekæde",
+    "storyDescription": "Byg en historie sætning for sætning sammen med værten.",
+    "storyHowTo": "Værten begynder historien. Skriv den næste sætning på målsproget; han fortsætter den og noterer din grammatik.",
+    "storyStart": "Start historien",
+    "storyPlaceholder": "Skriv den næste sætning…",
+    "storyYourSentence": "Din sætning",
+    "storyContinue": "Fortsæt historien",
+    "storyDone": "Historien færdig!",
+    "storyFullStory": "Din historie",
+    "storyPlayAgain": "Ny historie",
+    "storyError": "Værten er ikke tilgængelig lige nu. Prøv igen."
   },
   "nav": {
     "situations": "Hverdagssituationer",

@@ -521,6 +521,56 @@ async def interrogation_answer(
     )
 
 
+async def story_chain_opening(target_language: str, level: str) -> object:
+    """Write the opening sentences of a collaborative story."""
+    from app.services.language_helpers import get_language_name
+    from app.schemas.games import StoryChainOpening
+
+    target_name = get_language_name(target_language)
+    prompt = (
+        f"Start a collaborative story in {target_name} for a CEFR {level} learner. "
+        f"Write 2-3 short, simple sentences that set a scene and end with a small "
+        f"hook the learner can continue (a decision, a sound, a surprise). "
+        f"Use present or past narration consistently; keep vocabulary at level."
+    )
+    return await llm_adapter.structured_output(
+        [{"role": "system", "content": prompt}], StoryChainOpening
+    )
+
+
+async def story_chain_continue(
+    history: list[dict],
+    sentence: str,
+    target_language: str,
+    native_language: str,
+    level: str,
+) -> object:
+    """Continue the story after the learner's sentence and note their grammar."""
+    from app.services.language_helpers import get_language_name, get_native_language_name
+    from app.schemas.games import StoryChainContinuation
+
+    target_name = get_language_name(target_language)
+    native_name = get_native_language_name(native_language)
+    transcript = "\n".join(
+        f"{entry.get('role', '?')}: {entry.get('text', '')}"
+        for entry in history[-20:]
+        if isinstance(entry, dict)
+    )
+    prompt = (
+        f"Continue a collaborative story in {target_name} at CEFR {level}. "
+        f"Story so far:\n{transcript}\n\n"
+        f"The learner just wrote: {sentence}\n\n"
+        f"Respond with: continuation (2-3 short sentences in {target_name} that react to "
+        f"the learner's sentence and end with a hook for their next sentence; keep tense "
+        f"consistency with the story so far), and grammar_notes (brief notes in {native_name} "
+        f"on the learner's sentence: praise correct forms, gently correct errors with the "
+        f"correct version quoted in {target_name})."
+    )
+    return await llm_adapter.structured_output(
+        [{"role": "system", "content": prompt}], StoryChainContinuation
+    )
+
+
 async def generate_game(session_id: str) -> None:
     """Durable deadline fences late workers; restarting the server leaves a recoverable failure."""
     async with db_session() as db:

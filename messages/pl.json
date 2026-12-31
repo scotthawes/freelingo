@@ -627,7 +627,18 @@
     "spotFound": "Znalezione różnice:",
     "spotMistakes": "Błędy:",
     "spotDone": "Wszystkie różnice znalezione!",
-    "spotPlayAgain": "Nowe obrazki"
+    "spotPlayAgain": "Nowe obrazki",
+    "storyTitle": "Łańcuch opowieści",
+    "storyDescription": "Buduj opowieść zdanie po zdaniu z gospodarzem.",
+    "storyHowTo": "Gospodarz rozpoczyna opowieść. Napisz następne zdanie w języku docelowym; on je kontynuuje i notuje twoją gramatykę.",
+    "storyStart": "Rozpocznij opowieść",
+    "storyPlaceholder": "Napisz następne zdanie…",
+    "storyYourSentence": "Twoje zdanie",
+    "storyContinue": "Kontynuuj opowieść",
+    "storyDone": "Opowieść ukończona!",
+    "storyFullStory": "Twoja opowieść",
+    "storyPlayAgain": "Nowa opowieść",
+    "storyError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie."
   },
   "nav": {
     "situations": "Codzienne sytuacje",

@@ -627,7 +627,18 @@
     "spotFound": "Differences found:",
     "spotMistakes": "Mistakes:",
     "spotDone": "All differences found!",
-    "spotPlayAgain": "New pictures"
+    "spotPlayAgain": "New pictures",
+    "storyTitle": "Story Chain",
+    "storyDescription": "Build a story sentence by sentence with the host.",
+    "storyHowTo": "The host starts the story. Write the next sentence in the target language; the host continues it and notes your grammar.",
+    "storyStart": "Start the story",
+    "storyPlaceholder": "Write the next sentence…",
+    "storyYourSentence": "Your sentence",
+    "storyContinue": "Continue the story",
+    "storyDone": "Story complete!",
+    "storyFullStory": "Your story",
+    "storyPlayAgain": "New story",
+    "storyError": "The host is unavailable right now. Please try again."
   },
   "nav": {
     "situations": "Everyday situations",

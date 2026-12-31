@@ -136,7 +136,7 @@ export default function OnboardingTour() {
     >
       <div className="border-fl-border flex shrink-0 items-center justify-between gap-4 border-b px-5 py-4 md:px-8">
         <span className="font-code text-sm font-bold tracking-widest uppercase">
-          FreeLingo
+          Ohlala
         </span>
         <div className="flex items-center gap-4">
           <span

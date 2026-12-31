@@ -21,8 +21,8 @@ import zipfile
 
 MODEL_ID = 1607392319
 DECK_ID = 2059400110
-DECK_NAME = "FreeLingo::Vocabulary"
-MODEL_NAME = "FreeLingo Vocabulary"
+DECK_NAME = "Ohlala::Vocabulary"
+MODEL_NAME = "Ohlala Vocabulary"
 
 _DDL = [
     """

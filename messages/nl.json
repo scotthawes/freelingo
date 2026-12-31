@@ -296,19 +296,19 @@
     "modes": {
       "intro": "Beschikbaar in de cloud, zonder installatie, of zelf gehost op je server.",
       "compare": "Opties vergelijken",
-      "accounts": "Elke installatie heeft eigen accounts en voortgang. De hoofdknop opent deze installatie; de FreeLingo Cloud-link opent de officiële dienst.",
-      "title": "Twee manieren om FreeLingo te gebruiken",
+      "accounts": "Elke installatie heeft eigen accounts en voortgang. De hoofdknop opent deze installatie; de Ohlala Cloud-link opent de officiële dienst.",
+      "title": "Twee manieren om Ohlala te gebruiken",
       "cloud": {
         "title": "Cloud · Wij beheren het",
-        "description": "Leer in je browser met de beheerde dienst van FreeLingo.",
+        "description": "Leer in je browser met de beheerde dienst van Ohlala.",
         "setup": "Hosting, onderhoud en updates inbegrepen.",
         "access": "AI en spraak inbegrepen binnen de gebruikslimieten van je plan.",
         "cost": "Begin gratis en kies Premium als je meer wilt oefenen.",
-        "cta": "FreeLingo Cloud openen"
+        "cta": "Ohlala Cloud openen"
       },
       "selfHosted": {
         "title": "Zelf gehost · Jij beheert het",
-        "description": "Installeer FreeLingo op je eigen infrastructuur en kies je AI- en spraakproviders.",
+        "description": "Installeer Ohlala op je eigen infrastructuur en kies je AI- en spraakproviders.",
         "setup": "Beheer installatie, instellingen en gegevensopslag.",
         "access": "Gratis opensourcesoftware onder AGPL-3.0.",
         "cost": "Infrastructuur, onderhoud en eventuele providerkosten betaal je zelf.",
@@ -318,19 +318,19 @@
     "faq": {
       "modes": {
         "question": "Wat is het verschil tussen cloud en zelf hosten?",
-        "answer": "FreeLingo Cloud is de beheerde dienst op freelingo.app: maak een account en leer zonder een server te beheren. Bij zelf hosten installeer en onderhoud je FreeLingo op je eigen infrastructuur en stel je AI- en spraakdiensten in. De beschikbare functies hangen af van je configuratie."
+        "answer": "Ohlala Cloud is de beheerde dienst op freelingo.app: maak een account en leer zonder een server te beheren. Bij zelf hosten installeer en onderhoud je Ohlala op je eigen infrastructuur en stel je AI- en spraakdiensten in. De beschikbare functies hangen af van je configuratie."
       },
       "free": {
         "question": "Kan ik gratis beginnen? Heb ik een betaalkaart nodig?",
         "answer": "Registratie vereist geen betaalkaart. Als de installatie een eerste periode Premium aanbiedt, start die bij registratie; daarna blijf je gratis met gebruikslimieten als je geen abonnement neemt. Een betaald abonnement begint bij het afsluiten, tenzij het plan uitdrukkelijk extra proefdagen biedt. Die abonnementsproef staat los van de eerste periode en vereist een betaalmethode."
       },
       "hosting": {
-        "question": "Wat heb ik nodig om FreeLingo zelf te hosten?",
+        "question": "Wat heb ik nodig om Ohlala zelf te hosten?",
         "answer": "Je hebt een server, Docker Compose en ingestelde AI- en spraakdiensten nodig. Je regelt installatie, updates en back-ups. De AGPL-3.0-software is gratis; infrastructuur en externe providers kunnen geld kosten. Hardwarevereisten en ondersteunde spraaktalen hangen af van de gekozen providers."
       },
       "data": {
         "question": "Waar worden mijn gegevens opgeslagen en verwerkt?",
-        "answer": "In Cloud beheert het FreeLingo-team de opslag en stuurt het AI- en spraakinhoud naar de dienstverleners voor verwerking. Bij zelf hosten bepaal je de opslag en providers: externe AI- of spraakdiensten ontvangen de betreffende inhoud. Zelf hosten betekent niet automatisch dat alle verwerking lokaal is."
+        "answer": "In Cloud beheert het Ohlala-team de opslag en stuurt het AI- en spraakinhoud naar de dienstverleners voor verwerking. Bij zelf hosten bepaal je de opslag en providers: externe AI- of spraakdiensten ontvangen de betreffende inhoud. Zelf hosten betekent niet automatisch dat alle verwerking lokaal is."
       },
       "languages": {
         "question": "Welke talen kan ik leren?",
@@ -353,10 +353,10 @@
     "heroSub": "Een pad om talen te leren: lessen op jouw niveau, oefeningen en spellen om je kennis te versterken en gesproken gesprekken met je AI-leerpartner.",
     "startFree": "Begin gratis met leren",
     "freeNote": "Geen betaalkaart nodig. Gratis toegang heeft gebruikslimieten; met Premium kun je meer doen.",
-    "seoTitle": "FreeLingo: leer talen met een plan en Lingu",
+    "seoTitle": "Ohlala: leer talen met een plan en Lingu",
     "seoDescription": "Leer talen van A1 tot C2 met een persoonlijk leerplan, oefeningen en spellen. Pas het geleerde toe in gesprekken met Lingu, je AI-tutor.",
     "journey": {
-      "title": "Zo werkt FreeLingo",
+      "title": "Zo werkt Ohlala",
       "learnTitle": "Leer in je eigen tempo",
       "learnDesc": "Ontdek je niveau met een niveautest en begin met een plan dat bij je past. Ga les voor les vooruit met een gestructureerd leerprogramma van A1 tot C2.",
       "practiceTitle": "Oefen en versterk je kennis",
@@ -374,7 +374,7 @@
     "navApps": "Apps",
     "apps": {
       "title": "Neem Lingu overal mee naartoe.",
-      "description": "Leer, oefen en praat op je iPhone of iPad. FreeLingo Cloud synchroniseert je voortgang. Binnenkort ook op Android™.",
+      "description": "Leer, oefen en praat op je iPhone of iPad. Ohlala Cloud synchroniseert je voortgang. Binnenkort ook op Android™.",
       "download": "Download Lingu in de App Store",
       "compatibility": "De app ondersteunt momenteel geen zelfgehoste installaties.",
       "credits": "Apple, het Apple logo, iPhone en iPad zijn handelsmerken van Apple Inc., geregistreerd in de VS en andere landen. App Store is een dienstmerk van Apple Inc. Android is een handelsmerk van Google LLC."
@@ -436,7 +436,7 @@
     "start": "Starten",
     "retry": "Opnieuw proberen",
     "or": "of",
-    "appName": "FreeLingo",
+    "appName": "Ohlala",
     "days": "dagen",
     "logout": "Uitloggen",
     "logoutConfirmTitle": "Uitloggen",
@@ -725,7 +725,7 @@
       "andWord": "en de",
       "privacyLink": "Privacybeleid",
       "termsRequired": "Je moet de voorwaarden accepteren om door te gaan",
-      "marketingEmailOptIn": "Ik wil aanbiedingen en belangrijk nieuws van FreeLingo per e-mail ontvangen. Geen spam.",
+      "marketingEmailOptIn": "Ik wil aanbiedingen en belangrijk nieuws van Ohlala per e-mail ontvangen. Geen spam.",
       "invalidPassword": "Het wachtwoord moet 10-25 tekens lang zijn en minimaal één hoofdletter, één cijfer en één symbool bevatten",
       "invalidUsernameChars": "Gebruikersnaam mag alleen letters, cijfers, koppeltekens, underscores en punten bevatten"
     },
@@ -786,7 +786,7 @@
     "nativeLanguage": "Moedertaal",
     "nativeLanguageHint": "Lingu geeft je uitleg en vertalingen in deze taal. De taal die je leert blijft hetzelfde.",
     "uiLocale": "Interfacetaal",
-    "uiLocaleHint": "Kies de taal voor de menu’s, knoppen en instellingen van FreeLingo.",
+    "uiLocaleHint": "Kies de taal voor de menu’s, knoppen en instellingen van Ohlala.",
     "newPassword": "Nieuw wachtwoord",
     "newPasswordPlaceholder": "Leeg laten om te behouden",
     "confirmPassword": "Wachtwoord bevestigen",
@@ -903,7 +903,7 @@
     "marketingEmailHint": "Je kunt deze voorkeur op elk moment wijzigen. Dit heeft geen invloed op de e-mails die je nodig hebt om je account te beheren.",
     "marketingEmailUnknown": "We konden je e-mailvoorkeur niet bevestigen. Probeer het opnieuw om te zien welke voorkeur is opgeslagen.",
     "sectionReview": "Review",
-    "reviewDescription": "Deel je ervaring met FreeLingo. Als je een al goedgekeurde review bewerkt, gaat die opnieuw ter beoordeling voordat hij openbaar verschijnt.",
+    "reviewDescription": "Deel je ervaring met Ohlala. Als je een al goedgekeurde review bewerkt, gaat die opnieuw ter beoordeling voordat hij openbaar verschijnt.",
     "reviewPending": "Wacht op goedkeuring",
     "reviewUpdate": "Bijwerken",
     "reviewSaved": "Review opgeslagen.",
@@ -917,29 +917,29 @@
   "legal": {
     "terms": {
       "pageTitle": "Gebruiksvoorwaarden",
-      "seoDescription": "Lees de voorwaarden van FreeLingo over accounts, toegestaan gebruik, gratis toegang en abonnementen op het platform voor het leren van talen.",
+      "seoDescription": "Lees de voorwaarden van Ohlala over accounts, toegestaan gebruik, gratis toegang en abonnementen op het platform voor het leren van talen.",
       "updated": "Laatst bijgewerkt: 30 december 2026",
-      "s1Title": "1. Over FreeLingo",
-      "s1Body": "FreeLingo is een open-source AI-gestuurd taalleerleerplatform dat beschikbaar is in twee modi: (1) zelf gehost, waarbij je het op je eigen infrastructuur uitvoert zonder kosten, en (2) als een gehoste service die wordt beheerd door het FreeLingo-team, met een gratis abonnement en betaalde abonnementen. Door deze service in een van beide modi te gebruiken, ga je akkoord met deze Gebruiksvoorwaarden.",
+      "s1Title": "1. Over Ohlala",
+      "s1Body": "Ohlala is een open-source AI-gestuurd taalleerleerplatform dat beschikbaar is in twee modi: (1) zelf gehost, waarbij je het op je eigen infrastructuur uitvoert zonder kosten, en (2) als een gehoste service die wordt beheerd door het Ohlala-team, met een gratis abonnement en betaalde abonnementen. Door deze service in een van beide modi te gebruiken, ga je akkoord met deze Gebruiksvoorwaarden.",
       "s2Title": "2. Toegestaan gebruik",
-      "s2Intro": "Je mag FreeLingo uitsluitend gebruiken voor persoonlijke taaleerlerdoeleinden. Je stemt ermee in om niet:",
+      "s2Intro": "Je mag Ohlala uitsluitend gebruiken voor persoonlijke taaleerlerdoeleinden. Je stemt ermee in om niet:",
       "s2i1": "Te proberen ongeautoriseerde toegang te krijgen tot een deel van het systeem.",
       "s2i2": "Kwaadaardige inhoud te uploaden of de service te verstoren.",
       "s2i3": "Je inloggegevens te delen met derden.",
       "s2i4": "Geautomatiseerde scripts of bots te gebruiken om de AI-tutorfuncties te misbruiken.",
       "s3Title": "3. Gebruikersaccounts",
-      "s3Body": "Je moet minimaal 16 jaar oud zijn om een account aan te maken en FreeLingo te gebruiken. Door je te registreren, bevestig je dat je aan deze leeftijdseis voldoet. Als we ontdekken dat een account toebehoort aan een persoon jonger dan 16 jaar, verwijderen we het account en alle bijbehorende gegevens zonder kennisgeving. Je bent verantwoordelijk voor het vertrouwelijk houden van je inloggegevens en voor alle activiteit op je account.",
-      "marketingEmails": "Bij het aanmaken van je account kun je kiezen of je aanbiedingen en belangrijk nieuws van FreeLingo per e-mail wilt ontvangen. Die keuze is vrijwillig en staat los van het accepteren van deze voorwaarden. Bij de invoering hebben we deze optie aangezet voor accounts die toen al bestonden. Je kunt de optie uitzetten onder Instellingen → Account en privacy. De wijziging geldt voor campagnes die we daarna voorbereiden. E-mails die nodig zijn om je account te beheren, blijf je ontvangen.",
+      "s3Body": "Je moet minimaal 16 jaar oud zijn om een account aan te maken en Ohlala te gebruiken. Door je te registreren, bevestig je dat je aan deze leeftijdseis voldoet. Als we ontdekken dat een account toebehoort aan een persoon jonger dan 16 jaar, verwijderen we het account en alle bijbehorende gegevens zonder kennisgeving. Je bent verantwoordelijk voor het vertrouwelijk houden van je inloggegevens en voor alle activiteit op je account.",
+      "marketingEmails": "Bij het aanmaken van je account kun je kiezen of je aanbiedingen en belangrijk nieuws van Ohlala per e-mail wilt ontvangen. Die keuze is vrijwillig en staat los van het accepteren van deze voorwaarden. Bij de invoering hebben we deze optie aangezet voor accounts die toen al bestonden. Je kunt de optie uitzetten onder Instellingen → Account en privacy. De wijziging geldt voor campagnes die we daarna voorbereiden. E-mails die nodig zijn om je account te beheren, blijf je ontvangen.",
       "s4Title": "4. Inhoud en AI-interacties",
-      "s4Body": "Gesprekken met de AI-tutor worden opgeslagen in de database voor leercontinuïteit. In de gehoste service worden AI-chat en spraakfuncties verwerkt via de API van OpenAI en is je inhoud onderworpen aan het gebruiksbeleid van OpenAI. De AI kan onjuiste antwoorden geven — gebruik altijd je eigen oordeel. FreeLingo is niet verantwoordelijk voor inhoud gegenereerd door onderliggende taalmodellen. De door de AI-tutor gegenereerde inhoud (oefeningen, correcties, uitleg en ander materiaal) is van jou voor persoonlijk gebruik. FreeLingo maakt geen aanspraak op eigendom van je gesprekken of de daaruit gegenereerde inhoud.",
+      "s4Body": "Gesprekken met de AI-tutor worden opgeslagen in de database voor leercontinuïteit. In de gehoste service worden AI-chat en spraakfuncties verwerkt via de API van OpenAI en is je inhoud onderworpen aan het gebruiksbeleid van OpenAI. De AI kan onjuiste antwoorden geven — gebruik altijd je eigen oordeel. Ohlala is niet verantwoordelijk voor inhoud gegenereerd door onderliggende taalmodellen. De door de AI-tutor gegenereerde inhoud (oefeningen, correcties, uitleg en ander materiaal) is van jou voor persoonlijk gebruik. Ohlala maakt geen aanspraak op eigendom van je gesprekken of de daaruit gegenereerde inhoud.",
       "s5Title": "5. Servicemodi",
-      "s5Body": "Zelf gehoste implementaties zijn gratis en de operator behoudt volledige controle over zijn gegevens en infrastructuur. De gehoste service die wordt beheerd door het FreeLingo-team biedt een gratis abonnement met gebruikslimieten en betaalde abonnementen voor Premium-toegang, beschikbaar op maandelijkse of jaarlijkse basis. Het gratis abonnement heeft beperkte dagelijkse quota voor lessen en AI-chat, plus wekelijkse quota voor luisteroefeningen, leesoefeningen en spraakgesprekken. Als deze wordt aangeboden, geeft de eerste proefperiode Premium-toegang zonder betaalmethode voor de periode die in je account wordt vermeld. Betaalde abonnementen en de proefperiode heffen de quota van het gratis abonnement op, maar algemene accountlimieten, waaronder die voor AI-gebruik en spraakgesprekken, blijven gelden. In de gehoste service worden je gegevens opgeslagen op servers beheerd door het FreeLingo-team. Je vindt de huidige gebruikslimieten voor je account onder Instellingen → Studie → Huidig gebruik.",
+      "s5Body": "Zelf gehoste implementaties zijn gratis en de operator behoudt volledige controle over zijn gegevens en infrastructuur. De gehoste service die wordt beheerd door het Ohlala-team biedt een gratis abonnement met gebruikslimieten en betaalde abonnementen voor Premium-toegang, beschikbaar op maandelijkse of jaarlijkse basis. Het gratis abonnement heeft beperkte dagelijkse quota voor lessen en AI-chat, plus wekelijkse quota voor luisteroefeningen, leesoefeningen en spraakgesprekken. Als deze wordt aangeboden, geeft de eerste proefperiode Premium-toegang zonder betaalmethode voor de periode die in je account wordt vermeld. Betaalde abonnementen en de proefperiode heffen de quota van het gratis abonnement op, maar algemene accountlimieten, waaronder die voor AI-gebruik en spraakgesprekken, blijven gelden. In de gehoste service worden je gegevens opgeslagen op servers beheerd door het Ohlala-team. Je vindt de huidige gebruikslimieten voor je account onder Instellingen → Studie → Huidig gebruik.",
       "s6Title": "6. Abonnement en facturering",
       "s6Body": "Het gratis abonnement biedt beperkte toegang tot AI-functies en, indien aangeboden, een eerste Premium-proefperiode voor nieuwe gebruikers zonder betaalmethode, voor de periode die in je account wordt vermeld. Premium heft de quota van het gratis abonnement op; algemene accountlimieten blijven gelden, ook tijdens de proefperiode. Betaalde abonnementen zijn maandelijks of jaarlijks en worden automatisch verlengd tenzij ze vooraf worden opgezegd. Je kunt via Instellingen opzeggen aan het einde van de lopende periode. De operator kan verlengingen of abonnementen ook beëindigen als de service wordt gewijzigd of gesloten. Eindigt de service vóór een betaalde periode, dan geldt de terugbetaling die het consumentenrecht vereist.",
       "s7Title": "7. Beschikbaarheid",
-      "s7Body": "De gehoste service wordt zonder garanties voor continuïteit of beschikbaarheid aangeboden. De operator kan deze op elk moment om technische, financiële of andere redenen wijzigen, opschorten of sluiten. Geplande sluitingen worden waar redelijk mogelijk via de applicatie of e-mail aangekondigd. Daarna kunnen accounts en operationele gegevens zonder herstel worden verwijderd. Via Instellingen in de webversie kun je je account- en leergegevens als ZIP-bestand downloaden. FreeLingo biedt geen back-upservice.",
+      "s7Body": "De gehoste service wordt zonder garanties voor continuïteit of beschikbaarheid aangeboden. De operator kan deze op elk moment om technische, financiële of andere redenen wijzigen, opschorten of sluiten. Geplande sluitingen worden waar redelijk mogelijk via de applicatie of e-mail aangekondigd. Daarna kunnen accounts en operationele gegevens zonder herstel worden verwijderd. Via Instellingen in de webversie kun je je account- en leergegevens als ZIP-bestand downloaden. Ohlala biedt geen back-upservice.",
       "s8Title": "8. Beperking van aansprakelijkheid",
-      "s8Body": "FreeLingo en zijn bijdragers zijn niet aansprakelijk voor directe, indirecte, incidentele of gevolgschade die voortvloeit uit je gebruik van of onvermogen om deze service te gebruiken. Je vrijwaart FreeLingo en zijn bijdragers van alle aanspraken, schade of kosten van derden die voortvloeien uit jouw gebruik van de dienst in strijd met deze voorwaarden.",
+      "s8Body": "Ohlala en zijn bijdragers zijn niet aansprakelijk voor directe, indirecte, incidentele of gevolgschade die voortvloeit uit je gebruik van of onvermogen om deze service te gebruiken. Je vrijwaart Ohlala en zijn bijdragers van alle aanspraken, schade of kosten van derden die voortvloeien uit jouw gebruik van de dienst in strijd met deze voorwaarden.",
       "s9Title": "9. Toepasselijk recht",
       "s9Body": "Deze voorwaarden worden beheerst door het recht van Spanje. Eventuele geschillen die voortvloeien uit deze voorwaarden zijn onderworpen aan de exclusieve jurisdictie van de rechtbanken van Spanje.",
       "s10Title": "10. Wijzigingen in deze voorwaarden",
@@ -949,16 +949,16 @@
       "linkPrivacy": "Privacybeleid",
       "linkBack": "Terug naar registratie",
       "linkBackSettings": "Terug naar instellingen",
-      "linkContact": "Gebruik voor vragen het formulier op freelingo.app zolang dit beschikbaar is, of het contactkanaal in de GitHub-repository van FreeLingo."
+      "linkContact": "Gebruik voor vragen het formulier op freelingo.app zolang dit beschikbaar is, of het contactkanaal in de GitHub-repository van Ohlala."
     },
     "privacy": {
       "pageTitle": "Privacybeleid",
-      "seoDescription": "Lees hoe FreeLingo omgaat met persoonsgegevens, browseropslag en anonieme statistieken en hoe je je privacyrechten kunt uitoefenen.",
+      "seoDescription": "Lees hoe Ohlala omgaat met persoonsgegevens, browseropslag en anonieme statistieken en hoe je je privacyrechten kunt uitoefenen.",
       "updated": "Laatst bijgewerkt: 30 december 2026",
       "s1Title": "1. Overzicht",
-      "s1Body": "FreeLingo is beschikbaar als zelf gehoste applicatie en als gehoste service. Voor zelf gehoste implementaties worden alle gegevens uitsluitend opgeslagen op de server van de operator en hebben de auteurs van het FreeLingo-project er geen toegang toe.",
+      "s1Body": "Ohlala is beschikbaar als zelf gehoste applicatie en als gehoste service. Voor zelf gehoste implementaties worden alle gegevens uitsluitend opgeslagen op de server van de operator en hebben de auteurs van het Ohlala-project er geen toegang toe.",
       "s2Title": "2. Gegevens die we verzamelen",
-      "s2Intro": "FreeLingo is niet gericht op kinderen onder de 16 jaar. Wanneer je een account aanmaakt en FreeLingo gebruikt, worden de volgende gegevens opgeslagen:",
+      "s2Intro": "Ohlala is niet gericht op kinderen onder de 16 jaar. Wanneer je een account aanmaakt en Ohlala gebruikt, worden de volgende gegevens opgeslagen:",
       "s2i1": "Gebruikersnaam, weergavenaam en e-mailadres.",
       "s2i2": "Gehasht wachtwoord (bcrypt — je wachtwoord in platte tekst wordt nooit opgeslagen).",
       "s2i3": "Taalvoorkeur en leerinstellingen.",
@@ -981,19 +981,19 @@
       "s3Footer": "Je gegevens worden nooit verkocht, verhuurd of gedeeld met marketingdiensten van derden.",
       "s4Title": "4. AI, betalingen en abonnementen",
       "s4Body": "In de gehoste service worden AI-chat, spraaksynthese (TTS) en spraaktranscriptie (STT) aangeboden via de API van OpenAI. Je gespreksinhoud en audio worden naar OpenAI gestuurd voor verwerking, conform het privacybeleid van OpenAI (openai.com/privacy). Betalingen op de website worden verwerkt door Stripe, Inc. (VS); Stripe verwerkt betalingsgegevens rechtstreeks en wij slaan geen betaalkaartnummers op onze servers op — je transactiegegevens vallen onder het privacybeleid van Stripe (stripe.com/privacy). Voor zelf gehoste implementaties kiest de operator de AI-provider; standaard wordt een lokale Ollama-instantie gebruikt en verlaat er geen data de server.",
-      "s4Profile": "Wanneer je je abonnement synchroniseert of je profiel bijwerkt, ook via de website en zonder aankoop, kan FreeLingo je weergavenaam, e-mailadres en moedertaal naar RevenueCat sturen om je account te identificeren. Voor statistieken kan FreeLingo ook een schatting van het land op basis van die taal doorgeven.",
+      "s4Profile": "Wanneer je je abonnement synchroniseert of je profiel bijwerkt, ook via de website en zonder aankoop, kan Ohlala je weergavenaam, e-mailadres en moedertaal naar RevenueCat sturen om je account te identificeren. Voor statistieken kan Ohlala ook een schatting van het land op basis van die taal doorgeven.",
       "s5Title": "5. Cookies, opslag en statistieken op de website",
-      "s5Body": "FreeLingo gebruikt technische cookies en voorkeurscookies: refresh_token (httpOnly, standaard 30 dagen) om je sessie te behouden, en NEXT_LOCALE en LOCALE_DETECTED (maximaal één jaar) om de interfacetaal te onthouden en te beheren. Lokale browseropslag bewaart ook interface- en stemvoorkeuren en de status van meldingen en rondleidingen; sessieopslag zorgt voor tijdelijke continuïteit van functies. Lokale waarden blijven bewaard totdat de applicatie of jij ze verwijdert; sessiewaarden worden na gebruik of bij het sluiten van het tabblad verwijderd. In de gehoste service gebruiken we Umami, een open-source analysetool die we zelf op dezelfde infrastructuur als FreeLingo hosten, voor anonieme, geaggregeerde statistieken over het gebruik en de werking van de service en om de leerervaring te verbeteren. Deze analyse gebruikt technische gebruiksgegevens, gebruikt geen cookies, is niet aan accounts gekoppeld en dient niet om individuele profielen te maken of voor reclame. Analysegegevens worden niet verkocht, overgedragen of gedeeld met derden. Umami-statistieken worden niet automatisch verwijderd en blijven bewaard totdat ze handmatig worden verwijderd. Bij zelf gehoste installaties is de beheerder van de instantie verantwoordelijk voor de analyseconfiguratie. De cookiemelding is informatief; sluiten slaat alleen op dat de melding is gesloten.",
+      "s5Body": "Ohlala gebruikt technische cookies en voorkeurscookies: refresh_token (httpOnly, standaard 30 dagen) om je sessie te behouden, en NEXT_LOCALE en LOCALE_DETECTED (maximaal één jaar) om de interfacetaal te onthouden en te beheren. Lokale browseropslag bewaart ook interface- en stemvoorkeuren en de status van meldingen en rondleidingen; sessieopslag zorgt voor tijdelijke continuïteit van functies. Lokale waarden blijven bewaard totdat de applicatie of jij ze verwijdert; sessiewaarden worden na gebruik of bij het sluiten van het tabblad verwijderd. In de gehoste service gebruiken we Umami, een open-source analysetool die we zelf op dezelfde infrastructuur als Ohlala hosten, voor anonieme, geaggregeerde statistieken over het gebruik en de werking van de service en om de leerervaring te verbeteren. Deze analyse gebruikt technische gebruiksgegevens, gebruikt geen cookies, is niet aan accounts gekoppeld en dient niet om individuele profielen te maken of voor reclame. Analysegegevens worden niet verkocht, overgedragen of gedeeld met derden. Umami-statistieken worden niet automatisch verwijderd en blijven bewaard totdat ze handmatig worden verwijderd. Bij zelf gehoste installaties is de beheerder van de instantie verantwoordelijk voor de analyseconfiguratie. De cookiemelding is informatief; sluiten slaat alleen op dat de melding is gesloten.",
       "s6Title": "6. Lingu voor iOS en iPadOS",
-      "s6Body": "Lingu bewaart een token in de sleutelhanger van je apparaat zodat je ingelogd blijft. Als je de AI-tutor gebruikt, stuurt FreeLingo je berichten en bij gebruik van spraakfuncties ook je audio naar OpenAI voor verwerking zoals beschreven in sectie 4.",
+      "s6Body": "Lingu bewaart een token in de sleutelhanger van je apparaat zodat je ingelogd blijft. Als je de AI-tutor gebruikt, stuurt Ohlala je berichten en bij gebruik van spraakfuncties ook je audio naar OpenAI voor verwerking zoals beschreven in sectie 4.",
       "s6Firebase": "We gebruiken Firebase van Google. Firebase Analytics registreert gebeurtenissen om inzicht te krijgen in het gebruik van de app. Crashlytics verzamelt crashrapporten en diagnostische gegevens om fouten te verhelpen. Remote Config werkt meldingen en appinstellingen bij. Deze diensten kunnen installatie-ID’s, het apparaatmodel en versies van de app en het besturingssysteem verwerken.",
-      "s6Purchases": "Apple verwerkt betalingen in de App Store. RevenueCat verwerkt je FreeLingo-account-ID, transactiegegevens en abonnementsstatus om aankopen te verifiëren en te herstellen en je toegang tot Premium te behouden. FreeLingo ontvangt geen betaalkaartgegevens.",
+      "s6Purchases": "Apple verwerkt betalingen in de App Store. RevenueCat verwerkt je Ohlala-account-ID, transactiegegevens en abonnementsstatus om aankopen te verifiëren en te herstellen en je toegang tot Premium te behouden. Ohlala ontvangt geen betaalkaartgegevens.",
       "s7Title": "7. Jouw rechten (AVG)",
       "s7Body": "In de Europese Economische Ruimte heb je AVG-rechten op inzage, correctie, verwijdering, bezwaar en overdraagbaarheid. Je kunt je account verwijderen via Instellingen. Via Instellingen in de webversie kun je ook je account- en leergegevens als ZIP-bestand downloaden. Andere verzoeken worden handmatig afgehandeld via het contact in sectie 9. Gegevens worden verwerkt om de service te leveren (Art. 6(1)(b) AVG). Apple, Google, RevenueCat, OpenAI en Stripe kunnen gegevens in de VS verwerken onder de toepasselijke waarborgen voor internationale doorgiften. Je kunt een klacht indienen bij de bevoegde toezichthouder.",
       "s8Title": "8. Bewaring en verwijdering van gegevens",
-      "s8Body": "Operationele gegevens worden bewaard zolang je account bestaat en de gehoste service actief is. Je kunt herinneringen, talen of je volledige account via Instellingen verwijderen. Bij sluiting kan de operator na een redelijk mogelijke kennisgeving alle accounts en gegevens verwijderen. Verwijdering is onomkeerbaar. Na verwijdering van de systemen en kopieën onder beheer van de operator bewaart FreeLingo geen persoonsgegevens. Stripe kan betalings- en transactiegegevens bewaren volgens het eigen beleid en wettelijke verplichtingen.",
+      "s8Body": "Operationele gegevens worden bewaard zolang je account bestaat en de gehoste service actief is. Je kunt herinneringen, talen of je volledige account via Instellingen verwijderen. Bij sluiting kan de operator na een redelijk mogelijke kennisgeving alle accounts en gegevens verwijderen. Verwijdering is onomkeerbaar. Na verwijdering van de systemen en kopieën onder beheer van de operator bewaart Ohlala geen persoonsgegevens. Stripe kan betalings- en transactiegegevens bewaren volgens het eigen beleid en wettelijke verplichtingen.",
       "s9Title": "9. Contact",
-      "s9Body": "Gebruik voor privacyvragen over de gehoste service het formulier op freelingo.app zolang dit beschikbaar is. Gebruik na sluiting het contactkanaal in de GitHub-repository van FreeLingo en plaats geen persoonsgegevens in openbare issues. Neem bij zelfhosting contact op met de beheerder van die instantie.",
+      "s9Body": "Gebruik voor privacyvragen over de gehoste service het formulier op freelingo.app zolang dit beschikbaar is. Gebruik na sluiting het contactkanaal in de GitHub-repository van Ohlala en plaats geen persoonsgegevens in openbare issues. Neem bij zelfhosting contact op met de beheerder van die instantie.",
       "s10Title": "10. Scheidbaarheid",
       "s10Body": "Indien een bepaling van dit beleid ongeldig of niet-afdwingbaar wordt verklaard, wordt die bepaling in de minimaal noodzakelijke mate beperkt en blijven de overige bepalingen van kracht.",
       "linkTerms": "Gebruiksvoorwaarden",
@@ -1855,7 +1855,7 @@
     "workflowStep5": "Gebruik flashcards om woordenschat parallel te trainen",
     "workflowStep6": "Oefen vrije gesprekken met Lingu",
     "q_language": "Welke taal leer ik?",
-    "a_language": "FreeLingo ondersteunt momenteel meerdere talen ({languages}) en we zullen er in de loop van de tijd meer toevoegen. Wanneer een nieuwe taal beschikbaar is, vind je deze in <languagesLink>Instellingen → Studie → Mijn talen</languagesLink> — voeg hem toe en begin meteen met leren.",
+    "a_language": "Ohlala ondersteunt momenteel meerdere talen ({languages}) en we zullen er in de loop van de tijd meer toevoegen. Wanneer een nieuwe taal beschikbaar is, vind je deze in <languagesLink>Instellingen → Studie → Mijn talen</languagesLink> — voeg hem toe en begin meteen met leren.",
     "q_assessment": "Wat is de Beoordeling?",
     "a_assessment": "Een adaptieve quiz met maximaal 15 vragen uit een vragenbank voor je leertaal. De quiz behandelt grammatica, woordenschat en leesbegrip van A1 tot C2. Het resultaat schat je CEFR-niveau in en toont sterke punten en oefenpunten; je kunt het voorgestelde niveau aanpassen voordat je het plan maakt.",
     "q_studyPlan": "Wat is het Studieplan en hoe genereer ik er een?",
@@ -1874,7 +1874,7 @@
     "a_listening": "In <strong>Luisteren</strong> maakt Lingu luisteroefeningen die passen bij je CEFR-niveau. Luister naar de audio en beantwoord daarna 5 begripsvragen. Na het versturen kun je je score (0–5), de verdiende XP, de juiste antwoorden en de volledige transcriptie bekijken. Selecteer <strong>Waarom dit antwoord</strong> om uitleg in je moedertaal aan te vragen, met een onderbouwend fragment uit de transcriptie. Je kunt nieuwe oefeningen aanvragen binnen de gebruikslimieten van je account.",
     "q_reading": "Hoe werken de leesoefeningen?",
     "a_reading": "In <strong>Lezen</strong> maakt Lingu teksten op je CEFR-niveau, zoals mededelingen, e-mails en artikelen. Lees de tekst en beantwoord 5 meerkeuzevragen. Na het versturen kun je je score (0–5), de verdiende XP en de juiste antwoorden bekijken. Selecteer <strong>Waarom dit antwoord</strong> om uitleg in je moedertaal aan te vragen, met een onderbouwend fragment uit de tekst. Je kunt nieuwe oefeningen aanvragen binnen de gebruikslimieten van je account.",
-    "q_providers": "Welke AI-providers ondersteunt FreeLingo?",
+    "q_providers": "Welke AI-providers ondersteunt Ohlala?",
     "a_providers_intro": "Configureerbaar in <code>.env</code> via <code>LLM_PROVIDER</code>:",
     "provider_ollama": "Lokaal, gratis. Vereist Ollama op de host. Aanbevolen model: gemma4:e4b.",
     "provider_openai": "OpenAI-dienst met het door de beheerder ingestelde model. Vereist OPENAI_API_KEY en kan gebruikskosten met zich meebrengen.",
@@ -2175,7 +2175,7 @@
     "trialHeadline": "Gratis proberen",
     "trialHeadlineTrialUsed": "Premium",
     "trialTitle": "Begin met {days} dagen gratis",
-    "trialTitleTrialUsed": "Activeer FreeLingo Premium",
+    "trialTitleTrialUsed": "Activeer Ohlala Premium",
     "trialDesc": "Probeer Premium-toegang voor oefening met Lingu, spreken, luisteren en lezen vóór je eerste betaling.",
     "trialDescTrialUsed": "Kies een abonnement voor meer oefening met Lingu, spreken, luisteren en lezen.",
     "trialCtaMonthly": "Gratis proberen, daarna €{price}/maand",
@@ -2206,7 +2206,7 @@
     "audioError": "De audio kon niet worden afgespeeld. Probeer het opnieuw.",
     "step1": {
       "label": "Welkom",
-      "title": "Welkom bij FreeLingo",
+      "title": "Welkom bij Ohlala",
       "desc": "Hoi! Ik ben Lingu, je maatje bij het leren van talen. Ik laat je zien hoe we samen kunnen leren."
     },
     "step2": {
@@ -2249,7 +2249,7 @@
     "paywallGamesTitle": "Blijf oefenen met spellen",
     "paywallGamesDesc": "Je gratis speltegoed is op of spellen vereisen Premium. Bestaande spellen kun je hervatten.",
     "paywallLabel": "Premium vereist",
-    "paywallTitle": "Ontgrendel FreeLingo Premium",
+    "paywallTitle": "Ontgrendel Ohlala Premium",
     "paywallDesc": "Start je gratis proefperiode van {days} dagen en oefen meer met Premium vóór je eerste betaling.",
     "paywallDescTrialUsed": "Oefen meer met Premium en controleer het bedrag voordat je bevestigt.",
     "paywallChatTitle": "Meer oefenen met Lingu",
@@ -2271,7 +2271,7 @@
     "planYearlyStandard": "Jaarlijks · €{price}/jaar →",
     "checkoutError": "Betaling kon niet worden gestart. Probeer opnieuw.",
     "pricingTitle": "Plannen en prijzen",
-    "pricingContext": "Deze plannen gelden voor deze installatie. Zelf hosten vereist geen FreeLingo Cloud-abonnement; de beheerder stelt toegang en limieten in.",
+    "pricingContext": "Deze plannen gelden voor deze installatie. Zelf hosten vereist geen Ohlala Cloud-abonnement; de beheerder stelt toegang en limieten in.",
     "pricingDesc": "Extra proefperiode bij afsluiten: {days} dagen · betaalkaart vereist · daarna geldt de prijs van het plan",
     "pricingDescTrialUsed": "Maandelijks of jaarlijks betaald abonnement vanaf afsluiten. Altijd opzegbaar.",
     "planMonthlyName": "Maandelijks",
@@ -2304,7 +2304,7 @@
       "l5": "7 dagen volledige toegang"
     },
     "successLabel": "Abonnement bevestigd",
-    "successTitle": "Welkom bij FreeLingo Premium!",
+    "successTitle": "Welkom bij Ohlala Premium!",
     "successDesc": "Je abonnement is nu actief. Geniet van Premium-toegang binnen de algemene limieten van je account.",
     "successCheckingLabel": "Abonnement bevestigen",
     "successCheckingTitle": "Je abonnement controleren",
@@ -2470,7 +2470,7 @@
     "cta": "Begrepen",
     "entry1": {
       "label": "Lingu is er nu voor iPhone en iPad!",
-      "desc": "Je kunt FreeLingo nu gebruiken op je iPhone en iPad. Ga verder met je lessen, oefen gesprekken en herhaal woordjes, waar je ook bent. FreeLingo Cloud houdt je voortgang op al je apparaten synchroon. Zoek in de App Store naar <bold>Lingu by FreeLingo</bold> of download de app via de startpagina van onze website."
+      "desc": "Je kunt Ohlala nu gebruiken op je iPhone en iPad. Ga verder met je lessen, oefen gesprekken en herhaal woordjes, waar je ook bent. Ohlala Cloud houdt je voortgang op al je apparaten synchroon. Zoek in de App Store naar <bold>Lingu by Ohlala</bold> of download de app via de startpagina van onze website."
     },
     "entry2": {
       "label": "Je kunt nu 25 talen leren!",
@@ -2478,7 +2478,7 @@
     },
     "entry3": {
       "label": "Je gegevens, altijd bij de hand",
-      "desc": "Je kunt je FreeLingo-gegevens nu in één ZIP-bestand downloaden. Het bevat je profiel, studieplannen, voortgang, flashcards, gesprekken met Lingu en nog veel meer voor alle talen die je leert. Je vindt deze optie onder <bold>Instellingen → Account en privacy</bold>."
+      "desc": "Je kunt je Ohlala-gegevens nu in één ZIP-bestand downloaden. Het bevat je profiel, studieplannen, voortgang, flashcards, gesprekken met Lingu en nog veel meer voor alle talen die je leert. Je vindt deze optie onder <bold>Instellingen → Account en privacy</bold>."
     },
     "entry4": {
       "label": "Gebruiksvoorwaarden en privacy",
@@ -2486,7 +2486,7 @@
     },
     "entry5": {
       "label": "Een soepelere ervaring",
-      "desc": "We hebben ook kleine fouten opgelost en een paar details verbeterd, zodat je elke dag met nog meer plezier leert met FreeLingo."
+      "desc": "We hebben ook kleine fouten opgelost en een paar details verbeterd, zodat je elke dag met nog meer plezier leert met Ohlala."
     }
   },
   "contact": {
@@ -2626,7 +2626,7 @@
     "statusError": "We konden je beoordelingsstatus niet controleren. Probeer het later opnieuw.",
     "ratingRequiredError": "Kies een beoordeling voordat je verzendt.",
     "saveError": "We konden je beoordeling niet opslaan. Probeer het opnieuw.",
-    "eyebrow": "Beoordeel FreeLingo",
+    "eyebrow": "Beoordeel Ohlala",
     "title": "Hoe was je ervaring?",
     "closeLabel": "Beoordelingsprompt sluiten",
     "checking": "Beoordelingsstatus controleren...",
@@ -2642,7 +2642,7 @@
   "landingReviews": {
     "eyebrow": "Verhalen van cursisten",
     "title": "Leren voelt echter wanneer je het zelf vertelt",
-    "subtitle": "Beoordelingen van studenten die al met Lingu oefenen op FreeLingo.",
+    "subtitle": "Beoordelingen van studenten die al met Lingu oefenen op Ohlala.",
     "averageLabel": "{average}/5 · {count, plural, one {# beoordeling} other {# beoordelingen}}",
     "ratingCount": "{count, plural, one {# beoordeling} other {# beoordelingen}}",
     "carouselLabel": "Beoordelingen van studenten",
@@ -2654,7 +2654,7 @@
     "readLess": "Minder lezen",
     "learningLanguage": "Leert {language}",
     "starsLabel": "{rating} van 5 sterren",
-    "ratingOnly": "Geverifieerde FreeLingo-beoordeling."
+    "ratingOnly": "Geverifieerde Ohlala-beoordeling."
   },
   "adminReviews": {
     "title": "Beoordelingen",

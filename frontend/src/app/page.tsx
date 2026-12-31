@@ -50,7 +50,7 @@ export async function generateMetadata(): Promise<Metadata> {
 const jsonLd = {
   '@type': 'WebApplication',
   '@id': `${SITE_URL}/#application`,
-  name: 'FreeLingo',
+  name: 'Ohlala',
   applicationCategory: 'EducationalApplication',
   operatingSystem: 'Any',
   browserRequirements: 'Requires a modern web browser with JavaScript enabled.',
@@ -145,7 +145,7 @@ export default async function Home() {
               {
                 '@type': 'WebSite',
                 '@id': `${SITE_URL}/#website`,
-                name: 'FreeLingo',
+                name: 'Ohlala',
                 url: `${SITE_URL}/`,
                 inLanguage: locale,
                 about: { '@id': jsonLd['@id'] },
@@ -545,7 +545,7 @@ export default async function Home() {
         <div className="mx-auto grid max-w-6xl grid-cols-2 justify-items-start gap-8 px-6 text-left md:grid-cols-[repeat(4,auto)] md:justify-center md:gap-x-16">
           <div>
             <span className="text-fl-hint text-fl-muted-3 font-code block tracking-widest uppercase">
-              FreeLingo
+              Ohlala
             </span>
             <span className="text-fl-hint text-fl-muted-4 mt-2 block font-mono leading-relaxed">
               © {new Date().getFullYear()}

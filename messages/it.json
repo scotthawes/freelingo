@@ -296,19 +296,19 @@
     "modes": {
       "intro": "Disponibile nel cloud, senza installazione, oppure sul tuo server.",
       "compare": "Confronta le modalità",
-      "accounts": "Ogni installazione ha account e progressi propri. Il pulsante principale apre questa installazione; il link FreeLingo Cloud apre il servizio ufficiale.",
-      "title": "Due modi per usare FreeLingo",
+      "accounts": "Ogni installazione ha account e progressi propri. Il pulsante principale apre questa installazione; il link Ohlala Cloud apre il servizio ufficiale.",
+      "title": "Due modi per usare Ohlala",
       "cloud": {
         "title": "Cloud · Lo gestiamo noi",
-        "description": "Impara dal browser con il servizio gestito di FreeLingo.",
+        "description": "Impara dal browser con il servizio gestito di Ohlala.",
         "setup": "Hosting, manutenzione e aggiornamenti inclusi.",
         "access": "IA e voce incluse nei limiti del tuo piano.",
         "cost": "Inizia con il piano gratuito e passa a Premium per esercitarti di più.",
-        "cta": "Accedi a FreeLingo Cloud"
+        "cta": "Accedi a Ohlala Cloud"
       },
       "selfHosted": {
         "title": "Self-hosted · Lo gestisci tu",
-        "description": "Installa FreeLingo sulla tua infrastruttura e scegli i fornitori di IA e voce.",
+        "description": "Installa Ohlala sulla tua infrastruttura e scegli i fornitori di IA e voce.",
         "setup": "Controlla installazione, configurazione e archiviazione dei dati.",
         "access": "Software libero e gratuito con licenza AGPL-3.0.",
         "cost": "Infrastruttura, manutenzione ed eventuali costi dei fornitori sono a tuo carico.",
@@ -318,19 +318,19 @@
     "faq": {
       "modes": {
         "question": "Qual è la differenza tra cloud e self-hosted?",
-        "answer": "FreeLingo Cloud è il servizio gestito su freelingo.app: crea un account e impara senza gestire un server. Con il self-hosting installi e mantieni FreeLingo sulla tua infrastruttura e configuri i servizi di IA e voce. Le funzionalità disponibili dipendono dalla configurazione."
+        "answer": "Ohlala Cloud è il servizio gestito su freelingo.app: crea un account e impara senza gestire un server. Con il self-hosting installi e mantieni Ohlala sulla tua infrastruttura e configuri i servizi di IA e voce. Le funzionalità disponibili dipendono dalla configurazione."
       },
       "free": {
         "question": "Posso iniziare gratis? Serve una carta?",
         "answer": "La registrazione non richiede una carta. Se l'installazione offre un accesso Premium iniziale, si attiva alla registrazione; poi resti gratis con limiti se non ti abboni. L'abbonamento a pagamento inizia alla sottoscrizione, salvo giorni di prova aggiuntivi espressamente offerti dal piano. Questa prova è distinta dal periodo iniziale e richiede un metodo di pagamento."
       },
       "hosting": {
-        "question": "Cosa serve per ospitare FreeLingo sul mio server?",
+        "question": "Cosa serve per ospitare Ohlala sul mio server?",
         "answer": "Servono un server, Docker Compose e servizi di IA e voce configurati. Gestisci installazione, aggiornamenti e backup. Il software AGPL-3.0 è gratuito; infrastruttura e fornitori esterni possono avere costi. Requisiti hardware e lingue vocali supportate dipendono dai fornitori scelti."
       },
       "data": {
         "question": "Dove vengono archiviati ed elaborati i miei dati?",
-        "answer": "Nel cloud, il team FreeLingo gestisce l'archiviazione e invia i contenuti di IA e voce ai fornitori del servizio per elaborarli. Nel self-hosting controlli archiviazione e fornitori: usando servizi esterni di IA o voce, invii loro i contenuti interessati. Il self-hosting non implica che tutta l'elaborazione sia locale."
+        "answer": "Nel cloud, il team Ohlala gestisce l'archiviazione e invia i contenuti di IA e voce ai fornitori del servizio per elaborarli. Nel self-hosting controlli archiviazione e fornitori: usando servizi esterni di IA o voce, invii loro i contenuti interessati. Il self-hosting non implica che tutta l'elaborazione sia locale."
       },
       "languages": {
         "question": "Quali lingue posso imparare?",
@@ -353,10 +353,10 @@
     "heroSub": "Un percorso per imparare le lingue: lezioni al tuo livello, esercizi e giochi per consolidare le conoscenze e conversazioni vocali con il tuo compagno di apprendimento IA.",
     "startFree": "Inizia a imparare gratis",
     "freeNote": "Nessuna carta richiesta. L’accesso gratuito ha limiti di utilizzo; puoi ampliarlo con Premium.",
-    "seoTitle": "FreeLingo: impara le lingue con un piano e Lingu",
+    "seoTitle": "Ohlala: impara le lingue con un piano e Lingu",
     "seoDescription": "Impara le lingue da A1 a C2 con un piano personalizzato, esercizi e giochi. Metti in pratica ciò che impari conversando con Lingu, il tuo tutor IA.",
     "journey": {
-      "title": "Come funziona FreeLingo",
+      "title": "Come funziona Ohlala",
       "learnTitle": "Impara al tuo ritmo",
       "learnDesc": "Scopri il tuo livello con una valutazione e inizia un piano su misura per te. Avanza lezione dopo lezione con un programma strutturato da A1 a C2.",
       "practiceTitle": "Esercitati e consolida",
@@ -374,7 +374,7 @@
     "navApps": "App",
     "apps": {
       "title": "Porta Lingu con te.",
-      "description": "Impara, esercitati e conversa sul tuo iPhone o iPad. FreeLingo Cloud sincronizza i tuoi progressi. Presto anche su Android™.",
+      "description": "Impara, esercitati e conversa sul tuo iPhone o iPad. Ohlala Cloud sincronizza i tuoi progressi. Presto anche su Android™.",
       "download": "Scarica Lingu sull’App Store",
       "compatibility": "Al momento l’app non è compatibile con le installazioni self-hosted.",
       "credits": "Apple, il logo Apple, iPhone e iPad sono marchi di Apple Inc. registrati negli Stati Uniti e in altri Paesi. App Store è un marchio di servizio di Apple Inc. Android è un marchio di Google LLC."
@@ -436,7 +436,7 @@
     "start": "Inizia",
     "retry": "Riprova",
     "or": "o",
-    "appName": "FreeLingo",
+    "appName": "Ohlala",
     "days": "giorni",
     "logout": "Disconnetti",
     "logoutConfirmTitle": "Disconnetti",
@@ -725,7 +725,7 @@
       "andWord": "e l'informatica sulla",
       "privacyLink": "Privacy",
       "termsRequired": "Devi accettare i termini per continuare",
-      "marketingEmailOptIn": "Voglio ricevere via e-mail le offerte e le novità più importanti di FreeLingo. Niente spam.",
+      "marketingEmailOptIn": "Voglio ricevere via e-mail le offerte e le novità più importanti di Ohlala. Niente spam.",
       "invalidPassword": "La password deve avere tra 10 e 25 caratteri e includere almeno una maiuscola, un numero e un simbolo",
       "invalidUsernameChars": "Il nome utente può contenere solo lettere, numeri, trattini, underscore e punti"
     },
@@ -786,7 +786,7 @@
     "nativeLanguage": "Lingua madre",
     "nativeLanguageHint": "Lingu usa questa lingua per darti spiegazioni e traduzioni. La lingua che studi non cambia.",
     "uiLocale": "Lingua dell'interfaccia",
-    "uiLocaleHint": "Scegli la lingua dei menu, dei pulsanti e delle impostazioni di FreeLingo.",
+    "uiLocaleHint": "Scegli la lingua dei menu, dei pulsanti e delle impostazioni di Ohlala.",
     "newPassword": "Nuova password",
     "newPasswordPlaceholder": "Lascia vuoto per mantenere",
     "confirmPassword": "Conferma password",
@@ -903,7 +903,7 @@
     "marketingEmailHint": "Puoi cambiare questa preferenza in qualsiasi momento. La tua scelta non influisce sulle e-mail necessarie per gestire il tuo account.",
     "marketingEmailUnknown": "Non siamo riusciti a confermare la tua preferenza per le e-mail. Riprova per vedere quale opzione è stata salvata.",
     "sectionReview": "Recensione",
-    "reviewDescription": "Condividi la tua esperienza con FreeLingo. Se modifichi una recensione già approvata, tornerà in revisione prima di apparire pubblicamente.",
+    "reviewDescription": "Condividi la tua esperienza con Ohlala. Se modifichi una recensione già approvata, tornerà in revisione prima di apparire pubblicamente.",
     "reviewPending": "In attesa di approvazione",
     "reviewUpdate": "Aggiorna",
     "reviewSaved": "Recensione salvata.",
@@ -917,29 +917,29 @@
   "legal": {
     "terms": {
       "pageTitle": "Termini di servizio",
-      "seoDescription": "Consulta i termini di FreeLingo su account, uso consentito, accesso gratuito e abbonamenti alla piattaforma per l'apprendimento delle lingue.",
+      "seoDescription": "Consulta i termini di Ohlala su account, uso consentito, accesso gratuito e abbonamenti alla piattaforma per l'apprendimento delle lingue.",
       "updated": "Ultimo aggiornamento: 30 dicembre 2026",
-      "s1Title": "1. Informazioni su FreeLingo",
-      "s1Body": "FreeLingo è una piattaforma open source per l'apprendimento delle lingue con IA, disponibile in due modalità: (1) self-hosted, dove la esegui sulla tua infrastruttura senza costi, e (2) come servizio ospitato gestito dal team FreeLingo, con un piano gratuito e abbonamenti a pagamento. Utilizzando il servizio in entrambe le modalità, accetti questi Termini di servizio.",
+      "s1Title": "1. Informazioni su Ohlala",
+      "s1Body": "Ohlala è una piattaforma open source per l'apprendimento delle lingue con IA, disponibile in due modalità: (1) self-hosted, dove la esegui sulla tua infrastruttura senza costi, e (2) come servizio ospitato gestito dal team Ohlala, con un piano gratuito e abbonamenti a pagamento. Utilizzando il servizio in entrambe le modalità, accetti questi Termini di servizio.",
       "s2Title": "2. Utilizzo accettabile",
-      "s2Intro": "Puoi utilizzare FreeLingo esclusivamente per scopi personali di apprendimento delle lingue. Accetti di non:",
+      "s2Intro": "Puoi utilizzare Ohlala esclusivamente per scopi personali di apprendimento delle lingue. Accetti di non:",
       "s2i1": "Tentare di ottenere accesso non autorizzato a qualsiasi parte del sistema.",
       "s2i2": "Caricare contenuti dannosi o tentare di interrompere il servizio.",
       "s2i3": "Condividere le credenziali del tuo account con terze parti.",
       "s2i4": "Utilizzare script automatizzati o bot per abusare delle funzioni di tutoraggio IA.",
       "s3Title": "3. Account utente",
-      "s3Body": "Devi avere almeno 16 anni per creare un account e utilizzare FreeLingo. Registrandoti, confermi di soddisfare questo requisito di età. Se venissimo a conoscenza che un account appartiene a una persona di età inferiore a 16 anni, lo elimineremo insieme a tutti i dati associati senza preavviso. Sei responsabile della riservatezza delle tue credenziali e di tutte le attività svolte con il tuo account. L'operatore dell'istanza — tu stesso per le installazioni self-hosted, o il team FreeLingo per il servizio ospitato — può sospendere o terminare gli account che violano questi termini.",
-      "marketingEmails": "Quando ti registri, puoi scegliere di ricevere via e-mail le offerte e le novità più importanti di FreeLingo. La scelta è facoltativa e separata dall'accettazione di questi termini. Abbiamo attivato l'opzione per gli account già esistenti quando l'abbiamo introdotta. Puoi disattivarla in Impostazioni → Account e privacy. La modifica si applica alle campagne preparate da quel momento in poi e non riguarda le e-mail necessarie per gestire il tuo account.",
+      "s3Body": "Devi avere almeno 16 anni per creare un account e utilizzare Ohlala. Registrandoti, confermi di soddisfare questo requisito di età. Se venissimo a conoscenza che un account appartiene a una persona di età inferiore a 16 anni, lo elimineremo insieme a tutti i dati associati senza preavviso. Sei responsabile della riservatezza delle tue credenziali e di tutte le attività svolte con il tuo account. L'operatore dell'istanza — tu stesso per le installazioni self-hosted, o il team Ohlala per il servizio ospitato — può sospendere o terminare gli account che violano questi termini.",
+      "marketingEmails": "Quando ti registri, puoi scegliere di ricevere via e-mail le offerte e le novità più importanti di Ohlala. La scelta è facoltativa e separata dall'accettazione di questi termini. Abbiamo attivato l'opzione per gli account già esistenti quando l'abbiamo introdotta. Puoi disattivarla in Impostazioni → Account e privacy. La modifica si applica alle campagne preparate da quel momento in poi e non riguarda le e-mail necessarie per gestire il tuo account.",
       "s4Title": "4. Contenuti e interazioni con l'IA",
-      "s4Body": "Le conversazioni con il tutor IA vengono archiviate nel database per la continuità dell'apprendimento. Nel servizio ospitato, la chat e le funzionalità vocali vengono elaborate tramite le API di OpenAI e il tuo contenuto è soggetto alle politiche d'uso di OpenAI. L'IA può produrre risposte imprecise — usa sempre il tuo giudizio. FreeLingo non è responsabile per i contenuti generati dai modelli linguistici sottostanti. I contenuti generati dal tutor IA (esercizi, correzioni, spiegazioni e altri materiali) ti appartengono per uso personale. FreeLingo non rivendica alcun diritto di proprietà sulle tue conversazioni né sui contenuti generati a partire da esse.",
+      "s4Body": "Le conversazioni con il tutor IA vengono archiviate nel database per la continuità dell'apprendimento. Nel servizio ospitato, la chat e le funzionalità vocali vengono elaborate tramite le API di OpenAI e il tuo contenuto è soggetto alle politiche d'uso di OpenAI. L'IA può produrre risposte imprecise — usa sempre il tuo giudizio. Ohlala non è responsabile per i contenuti generati dai modelli linguistici sottostanti. I contenuti generati dal tutor IA (esercizi, correzioni, spiegazioni e altri materiali) ti appartengono per uso personale. Ohlala non rivendica alcun diritto di proprietà sulle tue conversazioni né sui contenuti generati a partire da esse.",
       "s5Title": "5. Modalità del servizio",
-      "s5Body": "Le installazioni self-hosted sono gratuite e l'operatore mantiene il pieno controllo sui propri dati e infrastruttura. Il servizio ospitato gestito dal team FreeLingo offre un piano gratuito con limiti di utilizzo e abbonamenti a pagamento per accesso Premium, con ciclo di fatturazione mensile o annuale. Il piano gratuito prevede quote giornaliere limitate per lezioni e chat IA, più quote settimanali per esercizi di ascolto, lettura e conversazioni vocali. Quando viene offerta, la prova iniziale dà accesso a Premium senza metodo di pagamento per il periodo indicato nel tuo account. Gli abbonamenti a pagamento e la prova rimuovono le quote del piano gratuito, ma restano validi i limiti generali dell'account, inclusi quelli per l'uso dell'IA e le conversazioni vocali. Nel servizio ospitato, i tuoi dati sono memorizzati su server gestiti dal team FreeLingo. Puoi consultare i limiti di utilizzo attuali del tuo account in Impostazioni → Studio → Uso attuale.",
+      "s5Body": "Le installazioni self-hosted sono gratuite e l'operatore mantiene il pieno controllo sui propri dati e infrastruttura. Il servizio ospitato gestito dal team Ohlala offre un piano gratuito con limiti di utilizzo e abbonamenti a pagamento per accesso Premium, con ciclo di fatturazione mensile o annuale. Il piano gratuito prevede quote giornaliere limitate per lezioni e chat IA, più quote settimanali per esercizi di ascolto, lettura e conversazioni vocali. Quando viene offerta, la prova iniziale dà accesso a Premium senza metodo di pagamento per il periodo indicato nel tuo account. Gli abbonamenti a pagamento e la prova rimuovono le quote del piano gratuito, ma restano validi i limiti generali dell'account, inclusi quelli per l'uso dell'IA e le conversazioni vocali. Nel servizio ospitato, i tuoi dati sono memorizzati su server gestiti dal team Ohlala. Puoi consultare i limiti di utilizzo attuali del tuo account in Impostazioni → Studio → Uso attuale.",
       "s6Title": "6. Abbonamento e fatturazione",
       "s6Body": "Il piano gratuito offre accesso limitato alle funzioni IA e, quando viene offerta, una prova iniziale di Premium per i nuovi utenti senza metodo di pagamento, per il periodo indicato nel tuo account. Premium rimuove le quote del piano gratuito; i limiti generali dell'account restano validi, anche durante la prova. Gli abbonamenti a pagamento sono mensili o annuali e si rinnovano automaticamente salvo disdetta preventiva. Puoi annullare dalle Impostazioni con effetto alla fine del periodo corrente. L'operatore può inoltre annullare rinnovi o abbonamenti se il servizio viene modificato o chiuso. Se il servizio termina prima della fine di un periodo già pagato, si applica il rimborso richiesto dalla normativa sui consumatori.",
       "s7Title": "7. Disponibilità",
-      "s7Body": "Il servizio ospitato è fornito senza garanzie di continuità o disponibilità. L'operatore può modificarlo, sospenderlo o chiuderlo in qualsiasi momento per motivi tecnici, economici o di altra natura. Ove ragionevolmente possibile, le chiusure pianificate saranno comunicate nell'applicazione o via e-mail. Dopo la data annunciata, account e dati operativi potranno essere eliminati senza recupero. Dalle Impostazioni della versione web puoi scaricare un archivio ZIP con i dati del tuo account e del tuo apprendimento. FreeLingo non offre un servizio di backup.",
+      "s7Body": "Il servizio ospitato è fornito senza garanzie di continuità o disponibilità. L'operatore può modificarlo, sospenderlo o chiuderlo in qualsiasi momento per motivi tecnici, economici o di altra natura. Ove ragionevolmente possibile, le chiusure pianificate saranno comunicate nell'applicazione o via e-mail. Dopo la data annunciata, account e dati operativi potranno essere eliminati senza recupero. Dalle Impostazioni della versione web puoi scaricare un archivio ZIP con i dati del tuo account e del tuo apprendimento. Ohlala non offre un servizio di backup.",
       "s8Title": "8. Limitazione di responsabilità",
-      "s8Body": "FreeLingo e i suoi collaboratori non sono responsabili per danni diretti, indiretti, incidentali o consequenziali derivanti dall'uso o dall'impossibilità di utilizzo di questo servizio. Nella misura massima consentita dalla legge applicabile, la responsabilità totale non supererà l'importo pagato nei tre mesi precedenti alla richiesta. Accetti di manlevare e tenere indenne FreeLingo e i suoi collaboratori da qualsiasi reclamo, danno o spesa di terzi derivante dall'uso del servizio in violazione dei presenti termini.",
+      "s8Body": "Ohlala e i suoi collaboratori non sono responsabili per danni diretti, indiretti, incidentali o consequenziali derivanti dall'uso o dall'impossibilità di utilizzo di questo servizio. Nella misura massima consentita dalla legge applicabile, la responsabilità totale non supererà l'importo pagato nei tre mesi precedenti alla richiesta. Accetti di manlevare e tenere indenne Ohlala e i suoi collaboratori da qualsiasi reclamo, danno o spesa di terzi derivante dall'uso del servizio in violazione dei presenti termini.",
       "s9Title": "9. Legge applicabile",
       "s9Body": "Questi termini sono regolati dalla legge spagnola. Qualsiasi controversia derivante da questi termini sarà soggetta alla giurisdizione esclusiva dei tribunali spagnoli, salvo che la normativa di protezione dei consumatori del tuo paese di residenza disponga diversamente.",
       "s10Title": "10. Modifiche a questi termini",
@@ -949,16 +949,16 @@
       "linkPrivacy": "Informativa sulla privacy",
       "linkBack": "Torna alla registrazione",
       "linkBackSettings": "Torna alle impostazioni",
-      "linkContact": "Per domande, usa il modulo di freelingo.app finché disponibile o il canale di contatto pubblicato nel repository GitHub di FreeLingo."
+      "linkContact": "Per domande, usa il modulo di freelingo.app finché disponibile o il canale di contatto pubblicato nel repository GitHub di Ohlala."
     },
     "privacy": {
       "pageTitle": "Informativa sulla privacy",
-      "seoDescription": "Scopri come FreeLingo tratta dati personali, archiviazione del browser e statistiche anonime e come esercitare i tuoi diritti sulla privacy.",
+      "seoDescription": "Scopri come Ohlala tratta dati personali, archiviazione del browser e statistiche anonime e come esercitare i tuoi diritti sulla privacy.",
       "updated": "Ultimo aggiornamento: 30 dicembre 2026",
       "s1Title": "1. Panoramica",
-      "s1Body": "FreeLingo è disponibile come applicazione self-hosted e come servizio ospitato. Per le installazioni self-hosted, tutti i dati sono memorizzati esclusivamente sul server dell'operatore e gli autori del progetto FreeLingo non vi hanno accesso. Per il servizio ospitato, il team FreeLingo agisce come titolare del trattamento dei dati e questa informativa descrive come i tuoi dati personali vengono raccolti, utilizzati e protetti.",
+      "s1Body": "Ohlala è disponibile come applicazione self-hosted e come servizio ospitato. Per le installazioni self-hosted, tutti i dati sono memorizzati esclusivamente sul server dell'operatore e gli autori del progetto Ohlala non vi hanno accesso. Per il servizio ospitato, il team Ohlala agisce come titolare del trattamento dei dati e questa informativa descrive come i tuoi dati personali vengono raccolti, utilizzati e protetti.",
       "s2Title": "2. Dati raccolti",
-      "s2Intro": "FreeLingo non è rivolto a minori di 16 anni. Non raccogliamo consapevolmente dati personali di persone di età inferiore a 16 anni. Se hai meno di 16 anni, non creare un account né fornire alcun dato personale. Quando crei un account e utilizzi FreeLingo, vengono memorizzati i seguenti dati:",
+      "s2Intro": "Ohlala non è rivolto a minori di 16 anni. Non raccogliamo consapevolmente dati personali di persone di età inferiore a 16 anni. Se hai meno di 16 anni, non creare un account né fornire alcun dato personale. Quando crei un account e utilizzi Ohlala, vengono memorizzati i seguenti dati:",
       "s2i1": "Nome utente, nome visualizzato e indirizzo e-mail.",
       "s2i2": "Password con hash (bcrypt — la password in chiaro non viene mai memorizzata).",
       "s2i3": "Preferenza della lingua madre e impostazioni di apprendimento.",
@@ -981,19 +981,19 @@
       "s3Footer": "I tuoi dati non vengono mai venduti, affittati o condivisi con servizi di marketing di terze parti.",
       "s4Title": "4. IA, pagamenti e abbonamenti",
       "s4Body": "Nel servizio ospitato, la chat IA, la sintesi vocale (TTS) e la trascrizione vocale (STT) sono fornite tramite le API di OpenAI. Il contenuto delle tue conversazioni e l'audio vengono inviati a OpenAI per l'elaborazione, soggetti all'Informativa sulla privacy di OpenAI (openai.com/privacy). I pagamenti sul sito web sono gestiti da Stripe, Inc. (USA); Stripe elabora i dati di pagamento direttamente e non memorizziamo i dati della tua carta di pagamento sui nostri server — i tuoi dati di transazione sono soggetti all'Informativa sulla privacy di Stripe (stripe.com/privacy). Per le installazioni self-hosted, l'operatore sceglie il provider IA; per impostazione predefinita si utilizza un'istanza Ollama locale e nessun dato lascia il server.",
-      "s4Profile": "Quando sincronizzi l’abbonamento o aggiorni il profilo, anche sul web e senza aver effettuato acquisti, FreeLingo può inviare a RevenueCat il nome visualizzato, l’indirizzo email e la lingua madre per identificare il tuo account. A fini statistici può anche inviare una stima del paese basata su tale lingua.",
+      "s4Profile": "Quando sincronizzi l’abbonamento o aggiorni il profilo, anche sul web e senza aver effettuato acquisti, Ohlala può inviare a RevenueCat il nome visualizzato, l’indirizzo email e la lingua madre per identificare il tuo account. A fini statistici può anche inviare una stima del paese basata su tale lingua.",
       "s5Title": "5. Cookie, archiviazione e statistiche sul sito web",
-      "s5Body": "FreeLingo utilizza cookie tecnici e di preferenza: refresh_token (httpOnly, 30 giorni per impostazione predefinita) per mantenere la sessione, e NEXT_LOCALE e LOCALE_DETECTED (fino a un anno) per ricordare e gestire la lingua dell'interfaccia. Utilizza inoltre l'archiviazione locale del browser per le preferenze di interfaccia e voce e lo stato di avvisi e guide, e l'archiviazione di sessione per la continuità temporanea delle funzionalità. I valori locali rimangono fino alla loro eliminazione da parte tua o dell'applicazione; quelli di sessione vengono rimossi dopo l'utilizzo o alla chiusura della scheda. Nel servizio ospitato utilizziamo Umami, uno strumento di analisi open source ospitato autonomamente sulla stessa infrastruttura di FreeLingo, per ottenere statistiche anonime e aggregate sull'utilizzo e sul funzionamento del servizio e migliorare l'esperienza di apprendimento. Questa analisi utilizza dati tecnici di utilizzo, non usa cookie, non è collegata agli account e non serve a creare profili individuali o a scopi pubblicitari. I dati analitici non vengono venduti, ceduti o condivisi con terze parti. Le statistiche di Umami non vengono eliminate automaticamente e sono conservate fino alla rimozione manuale. Nelle installazioni self-hosted, la configurazione delle analisi è responsabilità dell'operatore dell'istanza. L'avviso sui cookie è informativo; chiuderlo registra soltanto che è stato chiuso.",
+      "s5Body": "Ohlala utilizza cookie tecnici e di preferenza: refresh_token (httpOnly, 30 giorni per impostazione predefinita) per mantenere la sessione, e NEXT_LOCALE e LOCALE_DETECTED (fino a un anno) per ricordare e gestire la lingua dell'interfaccia. Utilizza inoltre l'archiviazione locale del browser per le preferenze di interfaccia e voce e lo stato di avvisi e guide, e l'archiviazione di sessione per la continuità temporanea delle funzionalità. I valori locali rimangono fino alla loro eliminazione da parte tua o dell'applicazione; quelli di sessione vengono rimossi dopo l'utilizzo o alla chiusura della scheda. Nel servizio ospitato utilizziamo Umami, uno strumento di analisi open source ospitato autonomamente sulla stessa infrastruttura di Ohlala, per ottenere statistiche anonime e aggregate sull'utilizzo e sul funzionamento del servizio e migliorare l'esperienza di apprendimento. Questa analisi utilizza dati tecnici di utilizzo, non usa cookie, non è collegata agli account e non serve a creare profili individuali o a scopi pubblicitari. I dati analitici non vengono venduti, ceduti o condivisi con terze parti. Le statistiche di Umami non vengono eliminate automaticamente e sono conservate fino alla rimozione manuale. Nelle installazioni self-hosted, la configurazione delle analisi è responsabilità dell'operatore dell'istanza. L'avviso sui cookie è informativo; chiuderlo registra soltanto che è stato chiuso.",
       "s6Title": "6. Lingu per iOS e iPadOS",
-      "s6Body": "Lingu salva un token nel portachiavi del dispositivo per mantenere attiva la sessione. Quando usi il tutor IA, FreeLingo invia a OpenAI i tuoi messaggi e, se usi le funzioni vocali, il tuo audio per elaborarli come descritto nella sezione 4.",
+      "s6Body": "Lingu salva un token nel portachiavi del dispositivo per mantenere attiva la sessione. Quando usi il tutor IA, Ohlala invia a OpenAI i tuoi messaggi e, se usi le funzioni vocali, il tuo audio per elaborarli come descritto nella sezione 4.",
       "s6Firebase": "Usiamo Firebase di Google. Firebase Analytics registra eventi per capire come viene usata l’app. Crashlytics raccoglie segnalazioni di arresti anomali e dati diagnostici per correggere gli errori. Remote Config aggiorna avvisi e impostazioni dell’app. Questi servizi possono trattare identificativi di installazione, modello del dispositivo e versioni dell’app e del sistema operativo.",
-      "s6Purchases": "Apple gestisce i pagamenti sull’App Store. RevenueCat tratta l’ID del tuo account FreeLingo, i dati delle transazioni e lo stato dell’abbonamento per verificare e ripristinare gli acquisti e mantenere il tuo accesso a Premium. FreeLingo non riceve i dati della tua carta.",
+      "s6Purchases": "Apple gestisce i pagamenti sull’App Store. RevenueCat tratta l’ID del tuo account Ohlala, i dati delle transazioni e lo stato dell’abbonamento per verificare e ripristinare gli acquisti e mantenere il tuo accesso a Premium. Ohlala non riceve i dati della tua carta.",
       "s7Title": "7. I tuoi diritti (GDPR)",
       "s7Body": "Nello Spazio Economico Europeo hai i diritti GDPR di accesso, rettifica, cancellazione, opposizione e portabilità. Puoi eliminare l'account dalle Impostazioni. Dalle Impostazioni della versione web puoi anche scaricare un archivio ZIP con i dati del tuo account e del tuo apprendimento. Le altre richieste vengono gestite manualmente tramite il contatto della sezione 9. I dati sono trattati per fornire il servizio (Art. 6(1)(b) GDPR). Apple, Google, RevenueCat, OpenAI e Stripe possono trattare dati negli USA con le garanzie applicabili ai trasferimenti internazionali. Puoi presentare reclamo all'autorità di controllo competente.",
       "s8Title": "8. Conservazione ed eliminazione dei dati",
-      "s8Body": "I dati operativi sono conservati finché esiste l'account e il servizio ospitato rimane attivo. Puoi eliminare ricordi, lingue o l'intero account dalle Impostazioni. Alla chiusura del servizio, l'operatore può eliminare tutti gli account e i dati dopo il ragionevole preavviso possibile. L'eliminazione è irreversibile. Dopo l'eliminazione dei sistemi e delle copie sotto il controllo dell'operatore, FreeLingo non conserverà dati personali. Stripe potrà conservare informazioni su pagamenti e transazioni secondo la propria informativa e gli obblighi di legge.",
+      "s8Body": "I dati operativi sono conservati finché esiste l'account e il servizio ospitato rimane attivo. Puoi eliminare ricordi, lingue o l'intero account dalle Impostazioni. Alla chiusura del servizio, l'operatore può eliminare tutti gli account e i dati dopo il ragionevole preavviso possibile. L'eliminazione è irreversibile. Dopo l'eliminazione dei sistemi e delle copie sotto il controllo dell'operatore, Ohlala non conserverà dati personali. Stripe potrà conservare informazioni su pagamenti e transazioni secondo la propria informativa e gli obblighi di legge.",
       "s9Title": "9. Contatti",
-      "s9Body": "Per domande sulla privacy del servizio ospitato, usa il modulo di freelingo.app finché disponibile. Dopo la chiusura, usa il canale di contatto pubblicato nel repository GitHub di FreeLingo e non pubblicare dati personali in issue pubbliche. Per installazioni self-hosted, contatta il relativo amministratore.",
+      "s9Body": "Per domande sulla privacy del servizio ospitato, usa il modulo di freelingo.app finché disponibile. Dopo la chiusura, usa il canale di contatto pubblicato nel repository GitHub di Ohlala e non pubblicare dati personali in issue pubbliche. Per installazioni self-hosted, contatta il relativo amministratore.",
       "s10Title": "10. Divisibilità",
       "s10Body": "Se una disposizione di questa policy viene ritenuta invalida o inapplicabile, tale disposizione sarà limitata nella misura minima necessaria e le restanti rimarranno in pieno vigore.",
       "linkTerms": "Termini di servizio",
@@ -1855,7 +1855,7 @@
     "workflowStep5": "Usa le Flashcard per allenare il vocabolario in parallelo",
     "workflowStep6": "Pratica la conversazione libera con Lingu",
     "q_language": "Che lingua imparerò?",
-    "a_language": "FreeLingo include attualmente diverse lingue ({languages}) e ne aggiungeremo altre nel tempo. Quando una nuova lingua sarà disponibile, la troverai in <languagesLink>Impostazioni → Studio → Le mie lingue</languagesLink> — aggiungila e inizia subito a imparare.",
+    "a_language": "Ohlala include attualmente diverse lingue ({languages}) e ne aggiungeremo altre nel tempo. Quando una nuova lingua sarà disponibile, la troverai in <languagesLink>Impostazioni → Studio → Le mie lingue</languagesLink> — aggiungila e inizia subito a imparare.",
     "q_assessment": "Cos'è la Valutazione?",
     "a_assessment": "Un test adattivo con un massimo di 15 domande da una banca specifica della lingua studiata. Copre grammatica, vocabolario e comprensione scritta da A1 a C2. Il risultato stima il tuo livello QCER e indica punti di forza e aspetti da migliorare; puoi modificare il livello suggerito prima di creare il piano.",
     "q_studyPlan": "Cos'è il Piano di Studio e come ne genero uno?",
@@ -1874,7 +1874,7 @@
     "a_listening": "In <strong>Comprensione orale</strong>, Lingu prepara esercizi di ascolto adatti al tuo livello QCER. Ascolta l'audio e rispondi a 5 domande di comprensione. Dopo l'invio, puoi consultare il tuo punteggio (0–5), gli XP ottenuti, le risposte corrette e la trascrizione completa. Seleziona <strong>Perché questa risposta</strong> per richiedere una spiegazione nella tua lingua madre con un estratto della trascrizione che la giustifica. Puoi richiedere nuovi esercizi nel rispetto dei limiti di utilizzo del tuo account.",
     "q_reading": "Come funzionano gli esercizi di lettura?",
     "a_reading": "In <strong>Lettura</strong>, Lingu prepara testi adatti al tuo livello QCER, come avvisi, email e articoli. Leggi il testo e rispondi a 5 domande a scelta multipla. Dopo l'invio, puoi consultare il tuo punteggio (0–5), gli XP ottenuti e le risposte corrette. Seleziona <strong>Perché questa risposta</strong> per richiedere una spiegazione nella tua lingua madre con un estratto del testo che la giustifica. Puoi richiedere nuovi esercizi nel rispetto dei limiti di utilizzo del tuo account.",
-    "q_providers": "Quali provider di IA supporta FreeLingo?",
+    "q_providers": "Quali provider di IA supporta Ohlala?",
     "a_providers_intro": "Configurabile in <code>.env</code> tramite <code>LLM_PROVIDER</code>:",
     "provider_ollama": "Locale, gratuito. Richiede Ollama in esecuzione sull'host. Modello consigliato: gemma4:e4b. Può essere lento senza GPU.",
     "provider_openai": "Servizio OpenAI con il modello configurato dall'amministratore. Richiede OPENAI_API_KEY e può comportare costi di utilizzo.",
@@ -2175,7 +2175,7 @@
     "trialHeadline": "Prova gratuita",
     "trialHeadlineTrialUsed": "Premium",
     "trialTitle": "Inizia con {days} giorni gratis",
-    "trialTitleTrialUsed": "Attiva FreeLingo Premium",
+    "trialTitleTrialUsed": "Attiva Ohlala Premium",
     "trialDesc": "Prova l'accesso Premium per esercitarti con Lingu, a voce e con esercizi di ascolto e lettura prima del primo pagamento.",
     "trialDescTrialUsed": "Scegli un piano per fare più pratica con Lingu, a voce e con esercizi di ascolto e lettura.",
     "trialCtaMonthly": "Prova gratis, poi {price}€/mese",
@@ -2206,7 +2206,7 @@
     "audioError": "Impossibile riprodurre l'audio. Puoi riprovare.",
     "step1": {
       "label": "Benvenuto",
-      "title": "Benvenuto su FreeLingo",
+      "title": "Benvenuto su Ohlala",
       "desc": "Ciao! Sono Lingu, il tuo compagno per imparare le lingue. Ti mostro come possiamo imparare insieme."
     },
     "step2": {
@@ -2249,7 +2249,7 @@
     "paywallGamesTitle": "Continua a esercitarti con i giochi",
     "paywallGamesDesc": "Hai esaurito le partite gratuite oppure i giochi richiedono Premium. Puoi riprendere le partite esistenti.",
     "paywallLabel": "Premium richiesto",
-    "paywallTitle": "Sblocca FreeLingo Premium",
+    "paywallTitle": "Sblocca Ohlala Premium",
     "paywallDesc": "Inizia la prova gratuita di {days} giorni e fai più pratica con Premium prima del primo pagamento.",
     "paywallDescTrialUsed": "Fai più pratica con Premium e controlla l'importo prima di confermare.",
     "paywallChatTitle": "Più pratica con Lingu",
@@ -2271,7 +2271,7 @@
     "planYearlyStandard": "Annuale · {price}€/anno →",
     "checkoutError": "Impossibile avviare il pagamento. Riprova.",
     "pricingTitle": "Piani e prezzi",
-    "pricingContext": "Questi piani si applicano a questa installazione. Il self-hosting non richiede un abbonamento a FreeLingo Cloud; l'amministratore configura accesso e limiti.",
+    "pricingContext": "Questi piani si applicano a questa installazione. Il self-hosting non richiede un abbonamento a Ohlala Cloud; l'amministratore configura accesso e limiti.",
     "pricingDesc": "Prova aggiuntiva con l'abbonamento: {days} giorni · carta richiesta · poi si applica il prezzo del piano",
     "pricingDescTrialUsed": "Abbonamento mensile o annuale a pagamento dalla sottoscrizione. Annulla quando vuoi.",
     "planMonthlyName": "Mensile",
@@ -2304,7 +2304,7 @@
       "l5": "Prova completa di 7 giorni"
     },
     "successLabel": "Abbonamento confermato",
-    "successTitle": "Benvenuto in FreeLingo Premium!",
+    "successTitle": "Benvenuto in Ohlala Premium!",
     "successDesc": "Il tuo abbonamento è ora attivo. Approfitta dell'accesso Premium entro i limiti generali del tuo account.",
     "successCheckingLabel": "Conferma abbonamento",
     "successCheckingTitle": "Verifica dell'abbonamento",
@@ -2470,7 +2470,7 @@
     "cta": "Capito",
     "entry1": {
       "label": "Lingu arriva su iPhone e iPad!",
-      "desc": "Ora puoi usare FreeLingo sul tuo iPhone e sul tuo iPad. Riprendi le lezioni, fai pratica di conversazione e ripassa i vocaboli ovunque tu sia. FreeLingo Cloud mantiene sincronizzati tutti i tuoi progressi. Cerca <bold>Lingu by FreeLingo</bold> sull’App Store o scarica l’app dalla pagina iniziale del nostro sito."
+      "desc": "Ora puoi usare Ohlala sul tuo iPhone e sul tuo iPad. Riprendi le lezioni, fai pratica di conversazione e ripassa i vocaboli ovunque tu sia. Ohlala Cloud mantiene sincronizzati tutti i tuoi progressi. Cerca <bold>Lingu by Ohlala</bold> sull’App Store o scarica l’app dalla pagina iniziale del nostro sito."
     },
     "entry2": {
       "label": "Ora puoi imparare 25 lingue!",
@@ -2478,7 +2478,7 @@
     },
     "entry3": {
       "label": "I tuoi dati, sempre con te",
-      "desc": "Ora puoi scaricare i tuoi dati di FreeLingo in un unico file ZIP. Include il tuo profilo, i piani di studio, i progressi, le schede, le conversazioni con Lingu e molto altro per tutte le lingue che studi. Trovi questa opzione in <bold>Impostazioni → Account e privacy</bold>."
+      "desc": "Ora puoi scaricare i tuoi dati di Ohlala in un unico file ZIP. Include il tuo profilo, i piani di studio, i progressi, le schede, le conversazioni con Lingu e molto altro per tutte le lingue che studi. Trovi questa opzione in <bold>Impostazioni → Account e privacy</bold>."
     },
     "entry4": {
       "label": "Termini di servizio e privacy",
@@ -2486,7 +2486,7 @@
     },
     "entry5": {
       "label": "Un'esperienza più fluida",
-      "desc": "Abbiamo anche corretto piccoli errori e curato alcuni dettagli per rendere ancora più piacevole imparare ogni giorno con FreeLingo."
+      "desc": "Abbiamo anche corretto piccoli errori e curato alcuni dettagli per rendere ancora più piacevole imparare ogni giorno con Ohlala."
     }
   },
   "contact": {
@@ -2626,7 +2626,7 @@
     "statusError": "Non siamo riusciti a verificare lo stato della tua recensione. Riprova più tardi.",
     "ratingRequiredError": "Scegli una valutazione prima di inviare.",
     "saveError": "Non siamo riusciti a salvare la tua recensione. Riprova.",
-    "eyebrow": "Recensisci FreeLingo",
+    "eyebrow": "Recensisci Ohlala",
     "title": "Com'è stata la tua esperienza?",
     "closeLabel": "Chiudi richiesta di recensione",
     "checking": "Verifica dello stato della recensione...",
@@ -2642,7 +2642,7 @@
   "landingReviews": {
     "eyebrow": "Storie di studenti",
     "title": "Imparare si nota di più quando lo racconti tu",
-    "subtitle": "Recensioni di studenti che si esercitano già con Lingu su FreeLingo.",
+    "subtitle": "Recensioni di studenti che si esercitano già con Lingu su Ohlala.",
     "averageLabel": "{average}/5 · {count, plural, one {# valutazione} other {# valutazioni}}",
     "ratingCount": "{count, plural, one {# valutazione} other {# valutazioni}}",
     "carouselLabel": "Recensioni degli studenti",
@@ -2654,7 +2654,7 @@
     "readLess": "Leggi di meno",
     "learningLanguage": "Studia {language}",
     "starsLabel": "{rating} stelle su 5",
-    "ratingOnly": "Valutazione FreeLingo verificata."
+    "ratingOnly": "Valutazione Ohlala verificata."
   },
   "adminReviews": {
     "title": "Recensioni",

@@ -61,7 +61,7 @@ export function createPublicMetadata({
     url: new URL('/og-image-v2.png', SITE_URL).href,
     width: 1200,
     height: 630,
-    alt: 'FreeLingo',
+    alt: 'Ohlala',
   }
 
   return {
@@ -71,7 +71,7 @@ export function createPublicMetadata({
     robots: { index: true, follow: true },
     openGraph: {
       type: 'website',
-      siteName: 'FreeLingo',
+      siteName: 'Ohlala',
       locale: OPEN_GRAPH_LOCALES[locale],
       url,
       title,

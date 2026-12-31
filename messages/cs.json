@@ -294,21 +294,21 @@
   "landing": {
     "freeTrialNote": "Při registraci získáte na zkoušku přístup k tarifu Premium bez platební karty. Pokud si poté nesjednáte předplatné, můžete pokračovat zdarma s limity využití.",
     "modes": {
-      "intro": "FreeLingo můžete používat v cloudu bez instalace nebo si ho nainstalovat na vlastní server.",
+      "intro": "Ohlala můžete používat v cloudu bez instalace nebo si ho nainstalovat na vlastní server.",
       "compare": "Porovnat možnosti",
-      "accounts": "Každá instalace má vlastní účty a samostatně ukládá studijní pokrok. Hlavním tlačítkem vstoupíte do této instalace, odkaz FreeLingo Cloud vás zavede do oficiální služby.",
-      "title": "Dva způsoby, jak používat FreeLingo",
+      "accounts": "Každá instalace má vlastní účty a samostatně ukládá studijní pokrok. Hlavním tlačítkem vstoupíte do této instalace, odkaz Ohlala Cloud vás zavede do oficiální služby.",
+      "title": "Dva způsoby, jak používat Ohlala",
       "cloud": {
         "title": "Cloud · Správu zajistíme my",
-        "description": "Učte se v prohlížeči se službou, kterou provozuje FreeLingo.",
+        "description": "Učte se v prohlížeči se službou, kterou provozuje Ohlala.",
         "setup": "Hosting, údržba i aktualizace jsou součástí služby.",
         "access": "AI a hlasové funkce můžete využívat v rámci limitů svého tarifu.",
         "cost": "Začněte s bezplatným tarifem. Pro více procvičování můžete přejít na Premium.",
-        "cta": "Otevřít FreeLingo Cloud"
+        "cta": "Otevřít Ohlala Cloud"
       },
       "selfHosted": {
         "title": "Vlastní server · Správu zajišťujete vy",
-        "description": "Provozujte FreeLingo na vlastní infrastruktuře a vyberte si poskytovatele AI a hlasových služeb.",
+        "description": "Provozujte Ohlala na vlastní infrastruktuře a vyberte si poskytovatele AI a hlasových služeb.",
         "setup": "Instalaci, nastavení i ukládání dat máte pod kontrolou.",
         "access": "Bezplatný software s otevřeným zdrojovým kódem pod licencí AGPL-3.0.",
         "cost": "Hradíte provoz infrastruktury, údržbu a případné poplatky externím poskytovatelům.",
@@ -318,19 +318,19 @@
     "faq": {
       "modes": {
         "question": "Jaký je rozdíl mezi cloudem a vlastním serverem?",
-        "answer": "FreeLingo Cloud je služba na adrese freelingo.app. Stačí si vytvořit účet a můžete se učit. O server se stará tým FreeLingo. Při provozu na vlastní infrastruktuře máte instalaci, údržbu i nastavení AI a hlasových služeb na starosti vy. Dostupné funkce závisí na vašem nastavení."
+        "answer": "Ohlala Cloud je služba na adrese freelingo.app. Stačí si vytvořit účet a můžete se učit. O server se stará tým Ohlala. Při provozu na vlastní infrastruktuře máte instalaci, údržbu i nastavení AI a hlasových služeb na starosti vy. Dostupné funkce závisí na vašem nastavení."
       },
       "free": {
         "question": "Mohu začít zdarma? Potřebuji platební kartu?",
         "answer": "K registraci kartu nepotřebujete. Pokud daná instalace nabízí úvodní přístup k tarifu Premium, začne vám běžet při registraci. Po jeho skončení můžete pokračovat zdarma s limity využití, pokud si nesjednáte předplatné. Placené období začíná sjednáním předplatného, ledaže tarif výslovně nabízí další dny na zkoušku. Tato zkušební doba je oddělená od úvodního přístupu při registraci a vyžaduje zadání platební metody."
       },
       "hosting": {
-        "question": "Co potřebuji k provozu FreeLingo na vlastním serveru?",
+        "question": "Co potřebuji k provozu Ohlala na vlastním serveru?",
         "answer": "Potřebujete server, Docker Compose a nastavené AI a hlasové služby. Instalaci, aktualizace a zálohování zajišťujete vy. Software pod licencí AGPL-3.0 je zdarma, infrastruktura a služby externích poskytovatelů však mohou být zpoplatněné. Hardwarové nároky a nabídka jazyků pro hlasové funkce závisí na zvolených poskytovatelích."
       },
       "data": {
         "question": "Kde se moje data ukládají a zpracovávají?",
-        "answer": "Ve FreeLingo Cloud spravuje úložiště tým FreeLingo. Obsah, se kterým pracují AI a hlasové funkce, se odesílá ke zpracování příslušným poskytovatelům. Na vlastním serveru rozhodujete o úložišti i poskytovatelích vy. Zvolíte-li externí AI nebo hlasové služby, příslušný obsah se jim odešle. Vlastní server tedy automaticky neznamená, že veškeré zpracování probíhá místně."
+        "answer": "Ve Ohlala Cloud spravuje úložiště tým Ohlala. Obsah, se kterým pracují AI a hlasové funkce, se odesílá ke zpracování příslušným poskytovatelům. Na vlastním serveru rozhodujete o úložišti i poskytovatelích vy. Zvolíte-li externí AI nebo hlasové služby, příslušný obsah se jim odešle. Vlastní server tedy automaticky neznamená, že veškeré zpracování probíhá místně."
       },
       "languages": {
         "question": "Které jazyky se mohu učit?",
@@ -353,10 +353,10 @@
     "heroSub": "Učte se v lekcích, které odpovídají vaší úrovni. Upevněte si znalosti pomocí cvičení a her a rozmluvte se při hlasových rozhovorech s AI lektorem Lingu.",
     "startFree": "Začít se učit zdarma",
     "freeNote": "Platební kartu nepotřebujete. Bezplatný tarif má limity využití. Můžete přejít na Premium.",
-    "seoTitle": "FreeLingo: učte se jazyky podle plánu s lektorem Lingu",
+    "seoTitle": "Ohlala: učte se jazyky podle plánu s lektorem Lingu",
     "seoDescription": "Učte se jazyky od A1 do C2 se studijním plánem na míru, cvičeními a hrami. Vyzkoušejte si, co už umíte, v rozhovoru se svým AI lektorem Lingu.",
     "journey": {
-      "title": "Jak FreeLingo funguje",
+      "title": "Jak Ohlala funguje",
       "learnTitle": "Učte se vlastním tempem",
       "learnDesc": "Zjistěte svou úroveň pomocí rozřazovacího testu a začněte se učit podle plánu na míru. Postupujte lekci za lekcí podle osnov pro úrovně A1 až C2.",
       "practiceTitle": "Upevněte si, co už umíte",
@@ -369,12 +369,12 @@
     },
     "signIn": "Přihlásit se",
     "dashboard": "Pokračovat v učení",
-    "footer": "Otevřený zdrojový kód · Nainstalujte si FreeLingo zdarma nebo si předplaťte cloudovou službu",
+    "footer": "Otevřený zdrojový kód · Nainstalujte si Ohlala zdarma nebo si předplaťte cloudovou službu",
     "navFeatures": "Jak to funguje",
     "navApps": "Aplikace",
     "apps": {
       "title": "Vezměte si Lingu s sebou.",
-      "description": "Učte se, procvičujte a konverzujte na iPhonu nebo iPadu. FreeLingo Cloud průběžně synchronizuje váš pokrok. Již brzy i pro Android™.",
+      "description": "Učte se, procvičujte a konverzujte na iPhonu nebo iPadu. Ohlala Cloud průběžně synchronizuje váš pokrok. Již brzy i pro Android™.",
       "download": "Stáhnout Lingu z App Store",
       "compatibility": "Aplikace zatím nepodporuje instalace na vlastním serveru.",
       "credits": "Apple, logo Apple, iPhone a iPad jsou ochranné známky společnosti Apple Inc. registrované v USA a dalších zemích. App Store je známka služeb společnosti Apple Inc. Android je ochranná známka společnosti Google LLC."
@@ -436,7 +436,7 @@
     "start": "Začít",
     "retry": "Zkusit znovu",
     "or": "nebo",
-    "appName": "FreeLingo",
+    "appName": "Ohlala",
     "days": "dny",
     "logout": "Odhlásit se",
     "logoutConfirmTitle": "Odhlášení",
@@ -725,7 +725,7 @@
       "andWord": "a",
       "privacyLink": "zásady ochrany osobních údajů",
       "termsRequired": "Chcete-li pokračovat, musíte přijmout podmínky používání.",
-      "marketingEmailOptIn": "Chci e-mailem dostávat nabídky a důležité novinky od FreeLingo. Žádný spam.",
+      "marketingEmailOptIn": "Chci e-mailem dostávat nabídky a důležité novinky od Ohlala. Žádný spam.",
       "invalidPassword": "Heslo musí mít 10–25 znaků a obsahovat alespoň jedno velké písmeno, jednu číslici a jeden speciální znak.",
       "invalidUsernameChars": "Použijte písmena A–Z bez diakritiky, číslice, spojovníky, podtržítka nebo tečky. Mezery se nahradí podtržítky."
     },
@@ -897,13 +897,13 @@
     "cardConversationTiming": "Časové nastavení konverzací",
     "cardTutorVoice": "Hlas tutora Lingu",
     "cardCurrentUsage": "Aktuální využití",
-    "cardProductReview": "Recenze FreeLingo",
+    "cardProductReview": "Recenze Ohlala",
     "cardLegalDocuments": "Právní dokumenty",
     "marketingEmailTitle": "E-mailová komunikace",
     "marketingEmailHint": "Toto nastavení můžete kdykoli změnit. Nemá vliv na e-maily nezbytné pro správu vašeho účtu.",
     "marketingEmailUnknown": "Nepodařilo se nám ověřit vaše nastavení e-mailů. Zkuste to znovu a zjistěte, jaké nastavení je uložené.",
     "sectionReview": "Recenze",
-    "reviewDescription": "Podělte se o své zkušenosti s FreeLingo. Pokud již schválenou recenzi upravíte, před opětovným zveřejněním znovu projde schválením.",
+    "reviewDescription": "Podělte se o své zkušenosti s Ohlala. Pokud již schválenou recenzi upravíte, před opětovným zveřejněním znovu projde schválením.",
     "reviewPending": "Čeká na schválení",
     "reviewUpdate": "Aktualizovat",
     "reviewSaved": "Recenze byla uložena.",
@@ -917,29 +917,29 @@
   "legal": {
     "terms": {
       "pageTitle": "Podmínky používání",
-      "seoDescription": "Seznamte se s podmínkami používání jazykové platformy FreeLingo. Najdete zde pravidla pro účty, používání služby, bezplatný přístup i placené předplatné.",
+      "seoDescription": "Seznamte se s podmínkami používání jazykové platformy Ohlala. Najdete zde pravidla pro účty, používání služby, bezplatný přístup i placené předplatné.",
       "updated": "Poslední aktualizace: 30. prosince 2026",
-      "s1Title": "1. O platformě FreeLingo",
-      "s1Body": "FreeLingo je platforma s otevřeným zdrojovým kódem pro výuku jazyků s pomocí umělé inteligence. Je k dispozici ve dvou podobách: (1) jako bezplatný software, který provozujete na vlastní infrastruktuře, a (2) jako hostovaná služba, kterou provozuje tým FreeLingo a která nabízí bezplatný tarif i placené předplatné. Používáním služby v kterékoli z těchto podob vyjadřujete souhlas s těmito podmínkami používání.",
+      "s1Title": "1. O platformě Ohlala",
+      "s1Body": "Ohlala je platforma s otevřeným zdrojovým kódem pro výuku jazyků s pomocí umělé inteligence. Je k dispozici ve dvou podobách: (1) jako bezplatný software, který provozujete na vlastní infrastruktuře, a (2) jako hostovaná služba, kterou provozuje tým Ohlala a která nabízí bezplatný tarif i placené předplatné. Používáním služby v kterékoli z těchto podob vyjadřujete souhlas s těmito podmínkami používání.",
       "s2Title": "2. Pravidla používání",
-      "s2Intro": "FreeLingo smíte používat výhradně pro vlastní studium jazyků. Zavazujete se, že nebudete:",
+      "s2Intro": "Ohlala smíte používat výhradně pro vlastní studium jazyků. Zavazujete se, že nebudete:",
       "s2i1": "usilovat o neoprávněný přístup k žádné části systému;",
       "s2i2": "nahrávat škodlivý obsah ani se pokoušet narušit provoz služby;",
       "s2i3": "sdílet své přihlašovací údaje s třetími stranami;",
       "s2i4": "používat automatizované skripty nebo boty ke zneužívání funkcí AI tutora.",
       "s3Title": "3. Uživatelské účty",
-      "s3Body": "Abyste si mohli vytvořit účet a používat FreeLingo, musí vám být alespoň 16 let. Registrací potvrzujete, že tuto věkovou podmínku splňujete. Pokud zjistíme, že účet patří osobě mladší 16 let, smažeme jej spolu se všemi souvisejícími údaji bez předchozího upozornění. Odpovídáte za utajení svých přihlašovacích údajů a za veškerou činnost uskutečněnou prostřednictvím vašeho účtu. Provozovatelem jste při provozu na vlastní infrastruktuře vy, u hostované služby je jím tým FreeLingo. Provozovatel může pozastavit nebo zrušit účty uživatelů, kteří tyto podmínky porušují.",
-      "marketingEmails": "Při registraci si můžete zvolit, zda chcete e-mailem dostávat nabídky a důležité novinky od FreeLingo. Tato volba je dobrovolná a nezávislá na přijetí podmínek používání. Při zavedení této možnosti jsme ji zapnuli u již existujících účtů. Vypnout ji můžete v části Nastavení → Účet a soukromí. Změna se vztahuje na kampaně, které připravíme poté, a nemá vliv na e-maily nezbytné pro správu účtu.",
+      "s3Body": "Abyste si mohli vytvořit účet a používat Ohlala, musí vám být alespoň 16 let. Registrací potvrzujete, že tuto věkovou podmínku splňujete. Pokud zjistíme, že účet patří osobě mladší 16 let, smažeme jej spolu se všemi souvisejícími údaji bez předchozího upozornění. Odpovídáte za utajení svých přihlašovacích údajů a za veškerou činnost uskutečněnou prostřednictvím vašeho účtu. Provozovatelem jste při provozu na vlastní infrastruktuře vy, u hostované služby je jím tým Ohlala. Provozovatel může pozastavit nebo zrušit účty uživatelů, kteří tyto podmínky porušují.",
+      "marketingEmails": "Při registraci si můžete zvolit, zda chcete e-mailem dostávat nabídky a důležité novinky od Ohlala. Tato volba je dobrovolná a nezávislá na přijetí podmínek používání. Při zavedení této možnosti jsme ji zapnuli u již existujících účtů. Vypnout ji můžete v části Nastavení → Účet a soukromí. Změna se vztahuje na kampaně, které připravíme poté, a nemá vliv na e-maily nezbytné pro správu účtu.",
       "s4Title": "4. Obsah a komunikace s umělou inteligencí",
-      "s4Body": "Konverzace s AI tutorem se ukládají do databáze, abyste mohli ve studiu navázat tam, kde jste skončili. V hostované službě využívají AI chat a hlasové funkce rozhraní API společnosti OpenAI. Na váš obsah se vztahují pravidla používání OpenAI. Odpovědi umělé inteligence mohou být nepřesné, proto vždy používejte vlastní úsudek. FreeLingo neodpovídá za obsah vytvořený použitými jazykovými modely. Obsah, který AI tutor vytvoří (cvičení, opravy, vysvětlení a další materiály), patří vám pro vaše osobní použití. FreeLingo si nečiní nárok na vlastnictví vašich konverzací ani obsahu, který z nich vznikne.",
+      "s4Body": "Konverzace s AI tutorem se ukládají do databáze, abyste mohli ve studiu navázat tam, kde jste skončili. V hostované službě využívají AI chat a hlasové funkce rozhraní API společnosti OpenAI. Na váš obsah se vztahují pravidla používání OpenAI. Odpovědi umělé inteligence mohou být nepřesné, proto vždy používejte vlastní úsudek. Ohlala neodpovídá za obsah vytvořený použitými jazykovými modely. Obsah, který AI tutor vytvoří (cvičení, opravy, vysvětlení a další materiály), patří vám pro vaše osobní použití. Ohlala si nečiní nárok na vlastnictví vašich konverzací ani obsahu, který z nich vznikne.",
       "s5Title": "5. Způsoby poskytování služby",
-      "s5Body": "Software pro provoz na vlastní infrastruktuře je zdarma. Náklady na infrastrukturu a externí služby hradí provozovatel, který má svá data i infrastrukturu plně pod kontrolou. Hostovaná služba týmu FreeLingo nabízí bezplatný tarif s limity využití a měsíční nebo roční placené předplatné Premium. V bezplatném tarifu platí denní limity pro lekce a AI chat a týdenní limity pro poslechová cvičení, čtení a hlasové konverzace. Je-li novým uživatelům nabídnuto zkušební období, mohou Premium využívat bez zadání platební metody po dobu uvedenou v účtu. Při placeném předplatném a během zkušebního období se limity bezplatného tarifu neuplatňují. Obecné limity účtu, včetně limitů pro využití AI a hlasové konverzace, platí i nadále. V hostované službě se vaše data ukládají na servery provozované týmem FreeLingo. Aktuální limity svého účtu najdete v části Nastavení → Studium → Aktuální využití.",
+      "s5Body": "Software pro provoz na vlastní infrastruktuře je zdarma. Náklady na infrastrukturu a externí služby hradí provozovatel, který má svá data i infrastrukturu plně pod kontrolou. Hostovaná služba týmu Ohlala nabízí bezplatný tarif s limity využití a měsíční nebo roční placené předplatné Premium. V bezplatném tarifu platí denní limity pro lekce a AI chat a týdenní limity pro poslechová cvičení, čtení a hlasové konverzace. Je-li novým uživatelům nabídnuto zkušební období, mohou Premium využívat bez zadání platební metody po dobu uvedenou v účtu. Při placeném předplatném a během zkušebního období se limity bezplatného tarifu neuplatňují. Obecné limity účtu, včetně limitů pro využití AI a hlasové konverzace, platí i nadále. V hostované službě se vaše data ukládají na servery provozované týmem Ohlala. Aktuální limity svého účtu najdete v části Nastavení → Studium → Aktuální využití.",
       "s6Title": "6. Předplatné a platby",
       "s6Body": "Bezplatný tarif poskytuje omezený přístup k funkcím AI. Pokud je novým uživatelům nabídnuto zkušební období Premium, mohou jej využít bez zadání platební metody po dobu uvedenou v účtu. V tarifu Premium se limity bezplatného tarifu neuplatňují, obecné limity účtu však nadále platí, a to i během zkušebního období. Placené předplatné se sjednává na měsíc nebo na rok a automaticky se obnovuje, pokud je předem nezrušíte. Předplatné můžete kdykoli zrušit v nastavení s účinností ke konci aktuálního období. Při změně nebo ukončení služby může obnovování nebo samotné předplatné zrušit také provozovatel. Skončí-li služba před koncem zaplaceného období, bude vám vrácena částka, na kterou máte nárok podle právních předpisů na ochranu spotřebitele. O právu na odstoupení od smlouvy a o platných cenách vás informujeme v souladu s platnými právními předpisy a podle nich také postupujeme.",
       "s7Title": "7. Dostupnost",
-      "s7Body": "U hostované služby nezaručujeme nepřetržitý provoz ani dostupnost. Provozovatel může službu z technických, finančních či jiných důvodů kdykoli změnit, pozastavit nebo ukončit. Pokud je to za daných okolností rozumně možné, oznámíme plánované ukončení předem v aplikaci nebo e-mailem. Po oznámeném datu mohou být účty a provozní údaje smazány bez možnosti obnovení. V nastavení webové verze si můžete stáhnout archiv ZIP s údaji o svém účtu a studiu. FreeLingo neposkytuje službu zálohování.",
+      "s7Body": "U hostované služby nezaručujeme nepřetržitý provoz ani dostupnost. Provozovatel může službu z technických, finančních či jiných důvodů kdykoli změnit, pozastavit nebo ukončit. Pokud je to za daných okolností rozumně možné, oznámíme plánované ukončení předem v aplikaci nebo e-mailem. Po oznámeném datu mohou být účty a provozní údaje smazány bez možnosti obnovení. V nastavení webové verze si můžete stáhnout archiv ZIP s údaji o svém účtu a studiu. Ohlala neposkytuje službu zálohování.",
       "s8Title": "8. Omezení odpovědnosti",
-      "s8Body": "FreeLingo ani přispěvatelé projektu neodpovídají za přímé, nepřímé, vedlejší ani následné škody vzniklé v důsledku toho, že službu používáte nebo ji nemůžete používat. V nejširším rozsahu povoleném příslušnými právními předpisy nepřesáhne celková výše náhrady škody částku, kterou jste zaplatili za tři měsíce před uplatněním nároku. Zavazujete se odškodnit FreeLingo a přispěvatele projektu a zbavit je odpovědnosti za nároky třetích stran, škody nebo náklady vzniklé v důsledku toho, že službu používáte v rozporu s těmito podmínkami.",
+      "s8Body": "Ohlala ani přispěvatelé projektu neodpovídají za přímé, nepřímé, vedlejší ani následné škody vzniklé v důsledku toho, že službu používáte nebo ji nemůžete používat. V nejširším rozsahu povoleném příslušnými právními předpisy nepřesáhne celková výše náhrady škody částku, kterou jste zaplatili za tři měsíce před uplatněním nároku. Zavazujete se odškodnit Ohlala a přispěvatele projektu a zbavit je odpovědnosti za nároky třetích stran, škody nebo náklady vzniklé v důsledku toho, že službu používáte v rozporu s těmito podmínkami.",
       "s9Title": "9. Rozhodné právo",
       "s9Body": "Tyto podmínky se řídí právem Španělska. K rozhodování o veškerých sporech vyplývajících z těchto podmínek jsou výlučně příslušné španělské soudy, nestanoví-li kogentní právní předpisy na ochranu spotřebitele v zemi vašeho bydliště jinak.",
       "s10Title": "10. Změny podmínek",
@@ -949,16 +949,16 @@
       "linkPrivacy": "Zásady ochrany osobních údajů",
       "linkBack": "Zpět k registraci",
       "linkBackSettings": "Zpět do nastavení",
-      "linkContact": "S dotazy k těmto podmínkám se na nás obraťte prostřednictvím kontaktního formuláře na freelingo.app, dokud je dostupný, nebo využijte kontakt uvedený v repozitáři FreeLingo na GitHubu."
+      "linkContact": "S dotazy k těmto podmínkám se na nás obraťte prostřednictvím kontaktního formuláře na freelingo.app, dokud je dostupný, nebo využijte kontakt uvedený v repozitáři Ohlala na GitHubu."
     },
     "privacy": {
       "pageTitle": "Zásady ochrany osobních údajů",
-      "seoDescription": "Zjistěte, jak FreeLingo nakládá s osobními údaji, jak využívá úložiště prohlížeče a anonymní statistiky a jak můžete uplatnit svá práva v oblasti ochrany osobních údajů.",
+      "seoDescription": "Zjistěte, jak Ohlala nakládá s osobními údaji, jak využívá úložiště prohlížeče a anonymní statistiky a jak můžete uplatnit svá práva v oblasti ochrany osobních údajů.",
       "updated": "Poslední aktualizace: 30. prosince 2026",
       "s1Title": "1. Přehled",
-      "s1Body": "FreeLingo je k dispozici jako aplikace pro provoz na vlastní infrastruktuře i jako hostovaná služba. Při provozu na vlastní infrastruktuře spravuje úložiště aplikace provozovatel. Autoři projektu FreeLingo nemají k údajům této instalace automaticky přístup. U hostované služby je správcem osobních údajů tým FreeLingo. Tyto zásady popisují, jak vaše osobní údaje shromažďujeme, používáme a chráníme.",
+      "s1Body": "Ohlala je k dispozici jako aplikace pro provoz na vlastní infrastruktuře i jako hostovaná služba. Při provozu na vlastní infrastruktuře spravuje úložiště aplikace provozovatel. Autoři projektu Ohlala nemají k údajům této instalace automaticky přístup. U hostované služby je správcem osobních údajů tým Ohlala. Tyto zásady popisují, jak vaše osobní údaje shromažďujeme, používáme a chráníme.",
       "s2Title": "2. Jaké údaje shromažďujeme",
-      "s2Intro": "FreeLingo není určeno dětem mladším 16 let. Osobní údaje osob mladších 16 let vědomě neshromažďujeme. Pokud vám ještě nebylo 16 let, nevytvářejte si účet ani neposkytujte žádné osobní údaje. Při vytvoření účtu a používání FreeLingo se ukládají tyto údaje:",
+      "s2Intro": "Ohlala není určeno dětem mladším 16 let. Osobní údaje osob mladších 16 let vědomě neshromažďujeme. Pokud vám ještě nebylo 16 let, nevytvářejte si účet ani neposkytujte žádné osobní údaje. Při vytvoření účtu a používání Ohlala se ukládají tyto údaje:",
       "s2i1": "Uživatelské jméno, zobrazované jméno a e-mailová adresa.",
       "s2i2": "Otisk hesla vytvořený algoritmem bcrypt (samotné heslo se v čitelné podobě nikdy neukládá).",
       "s2i3": "Zvolený mateřský jazyk a nastavení výuky.",
@@ -981,19 +981,19 @@
       "s3Footer": "Vaše údaje nikdy neprodáváme, nepronajímáme ani nesdílíme s marketingovými službami třetích stran.",
       "s4Title": "4. Umělá inteligence, platby a předplatné",
       "s4Body": "V hostované službě využíváme pro AI chat, syntézu řeči (TTS) a přepis řeči na text (STT) rozhraní API společnosti OpenAI. Obsah vašich konverzací a zvukové nahrávky odesíláme ke zpracování společnosti OpenAI v souladu s jejími zásadami ochrany osobních údajů (openai.com/privacy). Platby na webu zajišťuje společnost Stripe, Inc. (USA). Platební údaje zpracovává přímo Stripe a údaje o platebních kartách na našich serverech neukládáme. Na údaje o vašich transakcích se vztahují zásady ochrany osobních údajů Stripe (stripe.com/privacy). Při provozu na vlastní infrastruktuře vybírá poskytovatele AI provozovatel. Ve výchozím nastavení požadavky na jazykový model zpracovává místní instance Ollama a data z těchto požadavků neopouštějí server.",
-      "s4Profile": "Při synchronizaci předplatného nebo aktualizaci profilu, a to i na webu a bez nákupu, může FreeLingo za účelem identifikace účtu odeslat službě RevenueCat vaše zobrazované jméno, e-mailovou adresu a mateřský jazyk. Pro statistické účely může odeslat také odhad země na základě tohoto jazyka.",
+      "s4Profile": "Při synchronizaci předplatného nebo aktualizaci profilu, a to i na webu a bez nákupu, může Ohlala za účelem identifikace účtu odeslat službě RevenueCat vaše zobrazované jméno, e-mailovou adresu a mateřský jazyk. Pro statistické účely může odeslat také odhad země na základě tohoto jazyka.",
       "s5Title": "5. Soubory cookie, úložiště a statistiky na webu",
-      "s5Body": "FreeLingo používá technické a preferenční soubory cookie: refresh_token (httpOnly, ve výchozím nastavení na 30 dní) udržuje vaše přihlášení; NEXT_LOCALE a LOCALE_DETECTED (nejvýše na jeden rok) slouží k zapamatování a správě jazyka rozhraní. V místním úložišti prohlížeče uchováváme předvolby rozhraní a hlasu i stav oznámení a průvodců. Úložiště relace umožňuje dočasně navázat na rozpracované úkony. Hodnoty v místním úložišti zůstávají, dokud je neodstraníte vy nebo aplikace. Hodnoty v úložišti relace se odstraňují po použití nebo po zavření karty. V hostované službě používáme analytický nástroj s otevřeným zdrojovým kódem Umami, který provozujeme na stejné infrastruktuře jako FreeLingo. Získáváme tak anonymní souhrnné statistiky o používání a provozu služby, které nám pomáhají zlepšovat výuku. K analýze využíváme technické údaje o používání služby, nepoužíváme při ní soubory cookie ani údaje nepropojujeme s účty. Neslouží k vytváření individuálních profilů ani k reklamě. Analytické údaje neprodáváme, nepředáváme ani nesdílíme s třetími stranami. Statistiky Umami se nemažou automaticky a uchovávají se až do ručního odstranění. Při provozu na vlastní infrastruktuře odpovídá za nastavení analytiky provozovatel dané instance. Upozornění na soubory cookie má informativní povahu. Jeho zavřením se zaznamená pouze skutečnost, že jste je zavřeli.",
+      "s5Body": "Ohlala používá technické a preferenční soubory cookie: refresh_token (httpOnly, ve výchozím nastavení na 30 dní) udržuje vaše přihlášení; NEXT_LOCALE a LOCALE_DETECTED (nejvýše na jeden rok) slouží k zapamatování a správě jazyka rozhraní. V místním úložišti prohlížeče uchováváme předvolby rozhraní a hlasu i stav oznámení a průvodců. Úložiště relace umožňuje dočasně navázat na rozpracované úkony. Hodnoty v místním úložišti zůstávají, dokud je neodstraníte vy nebo aplikace. Hodnoty v úložišti relace se odstraňují po použití nebo po zavření karty. V hostované službě používáme analytický nástroj s otevřeným zdrojovým kódem Umami, který provozujeme na stejné infrastruktuře jako Ohlala. Získáváme tak anonymní souhrnné statistiky o používání a provozu služby, které nám pomáhají zlepšovat výuku. K analýze využíváme technické údaje o používání služby, nepoužíváme při ní soubory cookie ani údaje nepropojujeme s účty. Neslouží k vytváření individuálních profilů ani k reklamě. Analytické údaje neprodáváme, nepředáváme ani nesdílíme s třetími stranami. Statistiky Umami se nemažou automaticky a uchovávají se až do ručního odstranění. Při provozu na vlastní infrastruktuře odpovídá za nastavení analytiky provozovatel dané instance. Upozornění na soubory cookie má informativní povahu. Jeho zavřením se zaznamená pouze skutečnost, že jste je zavřeli.",
       "s6Title": "6. Lingu pro iOS a iPadOS",
-      "s6Body": "Lingu ukládá do klíčenky zařízení token, abyste zůstali přihlášeni. Při používání lektora s umělou inteligencí odesílá FreeLingo vaše zprávy a při použití hlasových funkcí také zvuk společnosti OpenAI ke zpracování podle oddílu 4.",
+      "s6Body": "Lingu ukládá do klíčenky zařízení token, abyste zůstali přihlášeni. Při používání lektora s umělou inteligencí odesílá Ohlala vaše zprávy a při použití hlasových funkcí také zvuk společnosti OpenAI ke zpracování podle oddílu 4.",
       "s6Firebase": "Používáme služby Firebase od Googlu. Firebase Analytics zaznamenává události, abychom porozuměli používání aplikace. Crashlytics shromažďuje hlášení o pádech a diagnostické údaje pro opravu chyb. Remote Config aktualizuje oznámení a nastavení aplikace. Tyto služby mohou zpracovávat identifikátory instalace, model zařízení a verze aplikace a operačního systému.",
-      "s6Purchases": "Platby v App Store zpracovává Apple. RevenueCat zpracovává identifikátor vašeho účtu FreeLingo, údaje o transakcích a stav předplatného, aby mohl ověřovat a obnovovat nákupy a zachovat váš přístup k Premium. FreeLingo neobdrží údaje o vaší kartě.",
+      "s6Purchases": "Platby v App Store zpracovává Apple. RevenueCat zpracovává identifikátor vašeho účtu Ohlala, údaje o transakcích a stav předplatného, aby mohl ověřovat a obnovovat nákupy a zachovat váš přístup k Premium. Ohlala neobdrží údaje o vaší kartě.",
       "s7Title": "7. Vaše práva podle GDPR",
       "s7Body": "Pokud se nacházíte v Evropském hospodářském prostoru, máte podle GDPR právo na přístup k osobním údajům, jejich opravu, výmaz a přenositelnost a právo vznést námitku proti jejich zpracování. Účet můžete smazat přímo v nastavení. V nastavení webové verze si také můžete stáhnout archiv ZIP s údaji o svém účtu a studiu. Ostatní žádosti vyřizujeme individuálně prostřednictvím kontaktu uvedeného v oddílu 9. Údaje zpracováváme za účelem poskytování služby podle čl. 6 odst. 1 písm. b) GDPR. Apple, Google, RevenueCat, OpenAI a Stripe mohou údaje zpracovávat v USA při dodržení záruk vztahujících se na mezinárodní předávání údajů. Stížnost můžete podat u španělského úřadu pro ochranu osobních údajů (aepd.es) nebo u místního dozorového úřadu.",
       "s8Title": "8. Uchovávání a výmaz údajů",
-      "s8Body": "Provozní údaje uchováváme po dobu existence vašeho účtu a provozu hostované služby. V nastavení můžete smazat záznamy z paměti, studované jazyky nebo celý účet. Při ukončení služby může provozovatel smazat všechny účty i jejich údaje poté, co na to uživatele v rámci rozumných možností předem upozorní. Smazání nelze vrátit zpět. Po odstranění systémů a kopií pod kontrolou provozovatele nebude FreeLingo uchovávat osobní údaje. Stripe může uchovávat údaje o platbách a transakcích podle vlastních zásad a zákonných povinností.",
+      "s8Body": "Provozní údaje uchováváme po dobu existence vašeho účtu a provozu hostované služby. V nastavení můžete smazat záznamy z paměti, studované jazyky nebo celý účet. Při ukončení služby může provozovatel smazat všechny účty i jejich údaje poté, co na to uživatele v rámci rozumných možností předem upozorní. Smazání nelze vrátit zpět. Po odstranění systémů a kopií pod kontrolou provozovatele nebude Ohlala uchovávat osobní údaje. Stripe může uchovávat údaje o platbách a transakcích podle vlastních zásad a zákonných povinností.",
       "s9Title": "9. Kontakt",
-      "s9Body": "S dotazy k ochraně osobních údajů v hostované službě se na nás obraťte prostřednictvím kontaktního formuláře na freelingo.app, dokud je dostupný. Po ukončení služby využijte kontakt uvedený v repozitáři FreeLingo na GitHubu. Do veřejných hlášení osobní údaje nevkládejte. Pokud používáte instanci provozovanou na vlastní infrastruktuře, obraťte se na jejího správce.",
+      "s9Body": "S dotazy k ochraně osobních údajů v hostované službě se na nás obraťte prostřednictvím kontaktního formuláře na freelingo.app, dokud je dostupný. Po ukončení služby využijte kontakt uvedený v repozitáři Ohlala na GitHubu. Do veřejných hlášení osobní údaje nevkládejte. Pokud používáte instanci provozovanou na vlastní infrastruktuře, obraťte se na jejího správce.",
       "s10Title": "10. Oddělitelnost ustanovení",
       "s10Body": "Pokud bude některé ustanovení těchto zásad shledáno neplatným nebo nevymahatelným, bude omezeno pouze v nezbytném rozsahu. Ostatní ustanovení zůstanou v plné platnosti a účinnosti.",
       "linkTerms": "Podmínky používání",
@@ -1855,7 +1855,7 @@
     "workflowStep5": "Souběžně si procvičujte slovní zásobu pomocí kartiček",
     "workflowStep6": "Vyzkoušejte si volnou konverzaci s lektorem Lingu",
     "q_language": "Které jazyky se můžu učit?",
-    "a_language": "FreeLingo už nabízí několik jazyků ({languages}) a další budou postupně přibývat. Každý nový jazyk najdete v části <languagesLink>Nastavení → Studium → Moje jazyky</languagesLink>. Stačí si ho přidat a můžete se hned začít učit.",
+    "a_language": "Ohlala už nabízí několik jazyků ({languages}) a další budou postupně přibývat. Každý nový jazyk najdete v části <languagesLink>Nastavení → Studium → Moje jazyky</languagesLink>. Stačí si ho přidat a můžete se hned začít učit.",
     "q_assessment": "Co je rozřazovací test?",
     "a_assessment": "Test vybírá podle vašich odpovědí až 15 otázek ze sady pro jazyk, který studujete. Prověřuje gramatiku, slovní zásobu a porozumění čtenému textu na úrovních A1 až C2. Z výsledku zjistíte svou přibližnou úroveň podle CEFR, co vám jde a co ještě procvičit. Před vytvořením plánu si doporučenou úroveň můžete upravit.",
     "q_studyPlan": "Co je studijní plán a jak si ho vytvořím?",
@@ -1874,7 +1874,7 @@
     "a_listening": "V části <strong>Poslech</strong> vám Lingu připraví cvičení pro vaši úroveň podle CEFR. Poslechněte si nahrávku a odpovězte na 5 otázek ověřujících porozumění. Po odeslání uvidíte výsledek (0–5 bodů), získané XP, správné odpovědi i celý přepis. Volbou <strong>Proč je tato odpověď správná?</strong> si vyžádáte vysvětlení v mateřském jazyce s příslušným úryvkem z přepisu. O nová cvičení můžete žádat v mezích limitů svého účtu.",
     "q_reading": "Jak fungují cvičení na čtení?",
     "a_reading": "V části <strong>Čtení</strong> vám Lingu připraví texty pro vaši úroveň podle CEFR, například oznámení, e-maily nebo články. Přečtěte si text a odpovězte na 5 otázek s výběrem z možností. Po odeslání uvidíte výsledek (0–5 bodů), získané XP a správné odpovědi. Volbou <strong>Proč je tato odpověď správná?</strong> si vyžádáte vysvětlení v mateřském jazyce s příslušným úryvkem z textu. O nová cvičení můžete žádat v mezích limitů svého účtu.",
-    "q_providers": "Které poskytovatele AI FreeLingo podporuje?",
+    "q_providers": "Které poskytovatele AI Ohlala podporuje?",
     "a_providers_intro": "Poskytovatele lze nastavit v souboru <code>.env</code> pomocí proměnné <code>LLM_PROVIDER</code>:",
     "provider_ollama": "Místní provoz zdarma. Na hostitelském počítači musí běžet Ollama. Doporučený model: gemma4:e4b. Bez GPU může být pomalý.",
     "provider_openai": "Služba OpenAI používá model nastavený správcem. Vyžaduje OPENAI_API_KEY a používání může být zpoplatněno.",
@@ -2175,7 +2175,7 @@
     "trialHeadline": "Vyzkoušejte zdarma",
     "trialHeadlineTrialUsed": "Premium",
     "trialTitle": "Začněte zdarma na {days, plural, one {# den} few {# dny} many {# dne} other {# dní}}",
-    "trialTitleTrialUsed": "Aktivujte FreeLingo Premium",
+    "trialTitleTrialUsed": "Aktivujte Ohlala Premium",
     "trialDesc": "Ještě před první platbou si s tarifem Premium vyzkoušejte chat a hlasové rozhovory s Lingu i cvičení na poslech a čtení.",
     "trialDescTrialUsed": "Vyberte si tarif a získejte více prostoru pro chat a hlasové rozhovory s Lingu i procvičování poslechu a čtení.",
     "trialCtaMonthly": "Vyzkoušet zdarma, poté {price} €/měsíc",
@@ -2206,7 +2206,7 @@
     "audioError": "Nahrávku se nepodařilo přehrát. Můžete to zkusit znovu.",
     "step1": {
       "label": "Úvod",
-      "title": "Vítejte ve FreeLingo",
+      "title": "Vítejte ve Ohlala",
       "desc": "Dobrý den! Jsem Lingu, váš průvodce učením jazyků. Ukážu vám, jak se můžeme společně učit."
     },
     "step2": {
@@ -2249,7 +2249,7 @@
     "paywallGamesTitle": "Pokračujte v procvičování pomocí her",
     "paywallGamesDesc": "Vyčerpali jste limit bezplatných her nebo je ke hraní potřeba tarif Premium. V rozehraných hrách můžete pokračovat.",
     "paywallLabel": "Vyžaduje Premium",
-    "paywallTitle": "Získejte FreeLingo Premium",
+    "paywallTitle": "Získejte Ohlala Premium",
     "paywallDesc": "Vyzkoušejte si Premium zdarma na {days, plural, one {# den} few {# dny} many {# dne} other {# dní}} a procvičujte více ještě před první platbou.",
     "paywallDescTrialUsed": "S tarifem Premium můžete procvičovat více. Před potvrzením si můžete zkontrolovat částku.",
     "paywallChatTitle": "Více procvičování s Lingu",
@@ -2271,7 +2271,7 @@
     "planYearlyStandard": "Roční tarif · {price} €/rok →",
     "checkoutError": "Platbu se nepodařilo zahájit. Zkuste to znovu.",
     "pricingTitle": "Tarify a ceny",
-    "pricingContext": "Tyto tarify platí pro tuto instalaci. Pokud FreeLingo provozujete na vlastním serveru, předplatné FreeLingo Cloud nepotřebujete. Přístup a limity nastavuje správce.",
+    "pricingContext": "Tyto tarify platí pro tuto instalaci. Pokud Ohlala provozujete na vlastním serveru, předplatné Ohlala Cloud nepotřebujete. Přístup a limity nastavuje správce.",
     "pricingDesc": "Při sjednání předplatného začne samostatné zkušební období na {days, plural, one {# den} few {# dny} many {# dne} other {# dní}}. Je třeba zadat kartu. Pokud předplatné předem nezrušíte, po skončení zkušebního období vám bude účtována cena tarifu.",
     "pricingDescTrialUsed": "Měsíční nebo roční placené předplatné začíná okamžikem nákupu. Můžete ho kdykoli zrušit.",
     "planMonthlyName": "Měsíční",
@@ -2304,7 +2304,7 @@
       "l5": "7 dní na vyzkoušení všech funkcí"
     },
     "successLabel": "Předplatné potvrzeno",
-    "successTitle": "Vítejte ve FreeLingo Premium!",
+    "successTitle": "Vítejte ve Ohlala Premium!",
     "successDesc": "Vaše předplatné je aktivní. Funkce Premium můžete využívat v rámci obecných limitů účtu.",
     "successCheckingLabel": "Potvrzování předplatného",
     "successCheckingTitle": "Ověřujeme vaše předplatné",
@@ -2470,7 +2470,7 @@
     "cta": "Rozumím",
     "entry1": {
       "label": "Lingu přichází na iPhone a iPad!",
-      "desc": "FreeLingo teď můžete používat i na iPhonu a iPadu. Pokračujte v lekcích, procvičujte konverzaci a opakujte si slovíčka, ať jste kdekoli. FreeLingo Cloud synchronizuje váš pokrok na všech zařízeních. Vyhledejte v App Storu <bold>Lingu by FreeLingo</bold> nebo si aplikaci stáhněte z úvodní stránky našeho webu."
+      "desc": "Ohlala teď můžete používat i na iPhonu a iPadu. Pokračujte v lekcích, procvičujte konverzaci a opakujte si slovíčka, ať jste kdekoli. Ohlala Cloud synchronizuje váš pokrok na všech zařízeních. Vyhledejte v App Storu <bold>Lingu by Ohlala</bold> nebo si aplikaci stáhněte z úvodní stránky našeho webu."
     },
     "entry2": {
       "label": "Teď se můžete učit 25 jazyků!",
@@ -2478,7 +2478,7 @@
     },
     "entry3": {
       "label": "Vaše data vždy po ruce",
-      "desc": "Teď si můžete stáhnout svá data z aplikace FreeLingo v jediném souboru ZIP. Najdete v něm svůj profil, studijní plány, pokrok, kartičky, konverzace s Lingu a spoustu dalšího pro všechny jazyky, které se učíte. Tuto možnost najdete v části <bold>Nastavení → Účet a soukromí</bold>."
+      "desc": "Teď si můžete stáhnout svá data z aplikace Ohlala v jediném souboru ZIP. Najdete v něm svůj profil, studijní plány, pokrok, kartičky, konverzace s Lingu a spoustu dalšího pro všechny jazyky, které se učíte. Tuto možnost najdete v části <bold>Nastavení → Účet a soukromí</bold>."
     },
     "entry4": {
       "label": "Podmínky a soukromí",
@@ -2486,7 +2486,7 @@
     },
     "entry5": {
       "label": "Příjemnější učení",
-      "desc": "Opravili jsme také drobné chyby a doladili několik detailů, aby se vám s FreeLingo každý den učilo příjemněji."
+      "desc": "Opravili jsme také drobné chyby a doladili několik detailů, aby se vám s Ohlala každý den učilo příjemněji."
     }
   },
   "contact": {
@@ -2626,8 +2626,8 @@
     "statusError": "Nepodařilo se zjistit stav vaší recenze. Zkuste to později.",
     "ratingRequiredError": "Před odesláním vyberte počet hvězdiček.",
     "saveError": "Vaši recenzi se nepodařilo uložit. Zkuste to znovu.",
-    "eyebrow": "Ohodnoťte FreeLingo",
-    "title": "Jak se vám s FreeLingo učí?",
+    "eyebrow": "Ohodnoťte Ohlala",
+    "title": "Jak se vám s Ohlala učí?",
     "closeLabel": "Zavřít výzvu k hodnocení",
     "checking": "Zjišťování stavu recenze...",
     "ratingLabel": "Hodnocení (povinné)",
@@ -2642,7 +2642,7 @@
   "landingReviews": {
     "eyebrow": "Příběhy studentů",
     "title": "Jak se vám učí? Nejlépe to řeknete sami",
-    "subtitle": "Recenze studentů, kteří už na FreeLingo procvičují s Lingu.",
+    "subtitle": "Recenze studentů, kteří už na Ohlala procvičují s Lingu.",
     "averageLabel": "{average}/5 · {count, plural, one {# hodnocení} few {# hodnocení} other {# hodnocení}}",
     "ratingCount": "{count, plural, one {# hodnocení} few {# hodnocení} other {# hodnocení}}",
     "carouselLabel": "Recenze studentů",
@@ -2654,7 +2654,7 @@
     "readLess": "Zobrazit méně",
     "learningLanguage": "Studovaný jazyk: {language}",
     "starsLabel": "Hodnocení: {rating} z 5 hvězdiček",
-    "ratingOnly": "Ověřené hodnocení na FreeLingo."
+    "ratingOnly": "Ověřené hodnocení na Ohlala."
   },
   "adminReviews": {
     "title": "Recenze",

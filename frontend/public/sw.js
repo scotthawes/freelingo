@@ -1,4 +1,4 @@
-/* FreeLingo app-shell service worker (hand-rolled, no build dependency).
+/* Ohlala app-shell service worker (hand-rolled, no build dependency).
  *
  * - Navigations: network-first, falling back to the cached shell ('/')
  *   when offline, so the installed web app opens without a connection.
@@ -8,8 +8,8 @@
  *   generated media always come from the server.
  */
 
-const CACHE_NAME = 'freelingo-shell-v2'
-const DATA_CACHE_NAME = 'freelingo-data-v1'
+const CACHE_NAME = 'ohlala-shell-v1'
+const DATA_CACHE_NAME = 'ohlala-data-v1'
 const DATA_CACHE_PREFIXES = ['/api/lessons', '/api/flashcards', '/api/study-plan', '/api/progress']
 const SHELL_URLS = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png']
 

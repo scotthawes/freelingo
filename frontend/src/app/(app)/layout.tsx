@@ -423,7 +423,7 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
         <div className="border-fl-border flex shrink-0 items-center gap-2 border-b px-5 py-5">
           <Image src="/logo.png" alt="" width={24} height={24} />
           <span className="text-fl-fg font-code text-sm font-bold tracking-widest uppercase">
-            FreeLingo
+            Ohlala
           </span>
         </div>
 
@@ -517,7 +517,7 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
       <div className="bg-fl-bg fixed top-0 right-0 left-0 z-50 flex max-h-svh flex-col md:hidden">
         <div className="border-fl-border flex min-h-14 shrink-0 items-center justify-between gap-3 border-b px-4 py-1">
           <span className="text-fl-fg font-code text-xs font-bold tracking-widest uppercase">
-            FreeLingo
+            Ohlala
           </span>
           {showPremiumAction && (
             <Link

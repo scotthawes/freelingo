@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "To je oblik — sada ga napiši.",
     "grammarLink": "Ponovi gramatiku",
     "tableLink": "Tablica konjugacije",
-    "backToDrill": "Natrag na vježbu"
+    "backToDrill": "Natrag na vježbu",
+    "tableIntro": "Jedna osnova, šest nastavaka — čitaj po stupcu, ne po obliku. Odaberi obitelj glagola i pogledaj zajedničke nastavke na svakoj osnovi.",
+    "familyLabel": "glagoli na {family}",
+    "stemFromNote": "Osnova glagola {verb} u vremenu {tense} — nastavci ostaju isti u obitelji.",
+    "irregularFormsNote": "Nema zajedničkog nastavka — nauči ove oblike kao cjeline."
   }
 }

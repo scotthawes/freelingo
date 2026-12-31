@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "Se on muoto — kirjoita se nyt.",
     "grammarLink": "Kertaa kielioppi",
     "tableLink": "Taivutustaulukko",
-    "backToDrill": "Takaisin harjoitukseen"
+    "backToDrill": "Takaisin harjoitukseen",
+    "tableIntro": "Yksi vartalo, kuusi päätettä — lue sarakkeittain, älä muoto muodolta. Valitse verbiperhe ja katso yhteiset päätet jokaisessa vartalossa.",
+    "familyLabel": "verbit {family}",
+    "stemFromNote": "Verbin {verb} vartalo muodossa {tense} — päätet pysyvät samoina perheessä.",
+    "irregularFormsNote": "Ei yhteistä päätettä — opettele nämä muodot paloina."
   }
 }

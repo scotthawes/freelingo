@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "Asta e forma — acum scrie-o.",
     "grammarLink": "Revedeți gramatica",
     "tableLink": "Tabel de conjugare",
-    "backToDrill": "Înapoi la exercițiu"
+    "backToDrill": "Înapoi la exercițiu",
+    "tableIntro": "Un radical, șase terminații — citește pe coloană, nu formă cu formă. Alege o familie de verbe și vezi terminațiile comune pe fiecare radical.",
+    "familyLabel": "verbe în {family}",
+    "stemFromNote": "Radicalul lui {verb} la {tense} — terminațiile rămân aceleași în familie.",
+    "irregularFormsNote": "Nicio terminație comună — învață aceste forme ca blocuri."
   }
 }

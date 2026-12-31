@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "그 형태입니다. 이제 입력하세요.",
     "grammarLink": "문법 복습",
     "tableLink": "활용표",
-    "backToDrill": "연습으로 돌아가기"
+    "backToDrill": "연습으로 돌아가기",
+    "tableIntro": "어간 하나, 어미 여섯 개 — 형태별로 읽지 말고 열 단위로 읽으세요. 동사 패밀리를 선택해 공통 어미가 각 어간에 붙는 모습을 확인하세요.",
+    "familyLabel": "{family} 동사",
+    "stemFromNote": "{tense}에서 {verb}의 어간 — 어미는 패밀리 안에서 동일합니다.",
+    "irregularFormsNote": "공통 어미가 없습니다 — 이 형태들은 덩어리로 배우세요."
   }
 }

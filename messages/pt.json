@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "É a forma certa — agora escreve-a.",
     "grammarLink": "Rever a gramática",
     "tableLink": "Tabela de conjugação",
-    "backToDrill": "Voltar ao exercício"
+    "backToDrill": "Voltar ao exercício",
+    "tableIntro": "Um radical, seis terminações — lê em coluna, não forma por forma. Escolhe uma família de verbos e vê as terminações partilhadas em cada radical.",
+    "familyLabel": "verbos em {family}",
+    "stemFromNote": "Radical de {verb} no {tense} — as terminações não mudan na família.",
+    "irregularFormsNote": "Sem terminação comum — aprende estas formas em blocos."
   }
 }

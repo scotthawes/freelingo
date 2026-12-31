@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "To jest forma — teraz ją wpisz.",
     "grammarLink": "Powtórz gramatykę",
     "tableLink": "Tabela koniugacji",
-    "backToDrill": "Wróć do ćwiczenia"
+    "backToDrill": "Wróć do ćwiczenia",
+    "tableIntro": "Jeden temat, sześć końcówek — czytaj kolumnowo, nie forma po formie. Wybierz rodzinę czasowników i zobacz wspólne końcówki przy każdym temacie.",
+    "familyLabel": "czasowniki na {family}",
+    "stemFromNote": "Temat czasownika {verb} w czasie {tense} — końcówki pozostają takie same w rodzinie.",
+    "irregularFormsNote": "Brak wspólnej końcówki — ucz się tych form w blokach."
   }
 }

@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "这就是正确形式——现在输入它。",
     "grammarLink": "复习语法",
     "tableLink": "动词变位表",
-    "backToDrill": "返回练习"
+    "backToDrill": "返回练习",
+    "tableIntro": "一个词干，六个结尾——按列阅读，而不是逐个形式。选择一个动词家族，查看共同结尾如何加在每个词干上。",
+    "familyLabel": "{family} 动词",
+    "stemFromNote": "{tense} 中 {verb} 的词干——结尾在家族内保持不变。",
+    "irregularFormsNote": "没有共同结尾——把这些形式当作整体来学。"
   }
 }

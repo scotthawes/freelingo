@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "その形です。次に入力してください。",
     "grammarLink": "文法を復習",
     "tableLink": "活用表",
-    "backToDrill": "練習に戻る"
+    "backToDrill": "練習に戻る",
+    "tableIntro": "一つの語幹、六つの語尾 — フォームごとではなく列ごとに読んでください。動詞ファミリーを選んで、共通の語尾が各語幹に付く様子を見てください。",
+    "familyLabel": "{family} 動詞",
+    "stemFromNote": "{tense} における {verb} の語幹 — 語尾はファミリー内で変わりません。",
+    "irregularFormsNote": "共通の語尾はありません — これらの形はまとまりとして覚えてください。"
   }
 }

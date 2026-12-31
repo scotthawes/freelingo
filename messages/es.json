@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "Esa es la forma: ahora escríbela.",
     "grammarLink": "Repasar la gramática",
     "tableLink": "Tabla de conjugación",
-    "backToDrill": "Volver al ejercicio"
+    "backToDrill": "Volver al ejercicio",
+    "tableIntro": "Un radical, seis terminaciones: léelo en columna, no forma por forma. Elige una familia de verbos y mira las terminaciones compartidas en cada radical.",
+    "familyLabel": "verbos en {family}",
+    "stemFromNote": "Radical de {verb} en {tense}: las terminaciones no cambian en la familia.",
+    "irregularFormsNote": "Sin terminación común: aprende estas formas como bloques."
   }
 }

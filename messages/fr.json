@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "C'est la forme — maintenant, écris-la.",
     "grammarLink": "Revoir la grammaire",
     "tableLink": "Table de conjugaison",
-    "backToDrill": "Retour à l'exercice"
+    "backToDrill": "Retour à l'exercice",
+    "tableIntro": "Un radical, six terminaisons — lis-le en colonne, pas forme par forme. Choisis une famille, vois les terminaisons communes sur chaque radical.",
+    "familyLabel": "verbes en {family}",
+    "stemFromNote": "Radical de {verb} au {tense} — les terminaisons restent les mêmes dans la famille.",
+    "irregularFormsNote": "Pas de terminaison commune — apprends ces formes comme des blocs."
   }
 }

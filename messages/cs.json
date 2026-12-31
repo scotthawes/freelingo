@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "To je tvar — teď ho napiš.",
     "grammarLink": "Zopakovat gramatiku",
     "tableLink": "Tabulka časování",
-    "backToDrill": "Zpět ke cvičení"
+    "backToDrill": "Zpět ke cvičení",
+    "tableIntro": "Jeden kmen, šest koncovek — čti po sloupcích, ne po tvarech. Vyber rodinu sloves a podívej se na společné koncovky u každého kmene.",
+    "familyLabel": "slovesa na {family}",
+    "stemFromNote": "Kmen slovesa {verb} v čase {tense} — koncovky zůstávají v rodině stejné.",
+    "irregularFormsNote": "Žádná společná koncovka — nauč se tyto tvary jako celky."
   }
 }

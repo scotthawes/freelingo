@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "Dat is de vorm — typ hem nu.",
     "grammarLink": "Grammatica herhalen",
     "tableLink": "Vervoegingstabel",
-    "backToDrill": "Terug naar de oefening"
+    "backToDrill": "Terug naar de oefening",
+    "tableIntro": "Eén stam, zes uitgangen — lees in kolommen, niet vorm voor vorm. Kies een werkwoordfamilie en zie de gedeelde uitgangen op elke stam.",
+    "familyLabel": "werkwoorden op {family}",
+    "stemFromNote": "Stam van {verb} in de {tense} — de uitgangen blijven gelijk in de familie.",
+    "irregularFormsNote": "Geen gedeelde uitgang — leer deze vormen als blokken."
   }
 }

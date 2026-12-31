@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "Det er formen — skriv den nu.",
     "grammarLink": "Genopfrisk grammatikken",
     "tableLink": "Bøjningstabel",
-    "backToDrill": "Tilbage til øvelsen"
+    "backToDrill": "Tilbage til øvelsen",
+    "tableIntro": "Én stamme, seks endelser — læs det kolonnevis, ikke form for form. Vælg en verbumfamilie og se de fælles endelser på hver stamme.",
+    "familyLabel": "verber på {family}",
+    "stemFromNote": "Stamme til {verb} i {tense} — endelserne forbliver de samme i familien.",
+    "irregularFormsNote": "Ingen fælles endelse — lær disse former som blokke."
   }
 }

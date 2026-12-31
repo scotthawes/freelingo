@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "İşte form — şimdi yaz.",
     "grammarLink": "Dil bilgisini tekrarla",
     "tableLink": "Çekim tablosu",
-    "backToDrill": "Alıştırmaya dön"
+    "backToDrill": "Alıştırmaya dön",
+    "tableIntro": "Bir kök, altı ek — sütun sütun oku, form form değil. Bir fiil ailesi seç ve ortak eklerin her köke nasıl oturduğuna bak.",
+    "familyLabel": "{family} fiilleri",
+    "stemFromNote": "{tense} hâlinde {verb} kökü — ekler ailede aynı kalır.",
+    "irregularFormsNote": "Ortak ek yok — bu formları blok hâlinde öğren."
   }
 }

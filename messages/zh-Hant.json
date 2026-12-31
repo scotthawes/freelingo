@@ -2806,6 +2806,10 @@
     "mcqTypedNow": "這就是正確形式——現在輸入它。",
     "grammarLink": "複習文法",
     "tableLink": "動詞變位表",
-    "backToDrill": "返回練習"
+    "backToDrill": "返回練習",
+    "tableIntro": "一個詞幹，六個結尾——按列閱讀，而不是逐個形式。選擇一個動詞家族，查看共同結尾如何加在每個詞幹上。",
+    "familyLabel": "{family} 動詞",
+    "stemFromNote": "{tense} 中 {verb} 的詞幹——結尾在家族內保持不變。",
+    "irregularFormsNote": "沒有共同結尾——把這些形式當作整體來學。"
   }
 }

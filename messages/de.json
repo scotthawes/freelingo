@@ -2808,6 +2808,10 @@
     "mcqTypedNow": "Das ist die Form — jetzt tippe sie.",
     "grammarLink": "Grammatik wiederholen",
     "tableLink": "Konjugationstabelle",
-    "backToDrill": "Zurück zur Übung"
+    "backToDrill": "Zurück zur Übung",
+    "tableIntro": "Ein Stamm, sechs Endungen — lies es spaltenweise, nicht Form für Form. Wähle eine Verbfamilie und sieh dir die gemeinsamen Endungen an jedem Stamm an.",
+    "familyLabel": "Verben auf {family}",
+    "stemFromNote": "Stamm von {verb} im {tense} — die Endungen bleiben in der Familie gleich.",
+    "irregularFormsNote": "Keine gemeinsame Endung — lerne diese Formen als Chunks."
   }
 }

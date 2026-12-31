@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Por qué esa elección",
     "twoTruthsGrammarNotes": "Notas de gramática",
     "twoTruthsPlayAgain": "Jugar otra vez",
-    "twoTruthsError": "El anfitrión no está disponible ahora. Inténtalo de nuevo."
+    "twoTruthsError": "El anfitrión no está disponible ahora. Inténtalo de nuevo.",
+    "placeTitle": "Coloca el objeto",
+    "placeDescription": "Sigue las instrucciones en francés y coloca cada objeto en su sitio.",
+    "placeHowTo": "Lee o escucha la instrucción y toca el cuadrado correcto.",
+    "placeCorrect": "¡Correcto!",
+    "placeWrong": "Ahí no — inténtalo de nuevo.",
+    "placeDone": "¡Habitación ordenada!",
+    "placeMistakes": "Errores:",
+    "placePlayAgain": "Habitación nueva"
   },
   "nav": {
     "situations": "Situaciones cotidianas",

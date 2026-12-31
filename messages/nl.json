@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Waarom die keuze",
     "twoTruthsGrammarNotes": "Grammaticanotities",
     "twoTruthsPlayAgain": "Opnieuw spelen",
-    "twoTruthsError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw."
+    "twoTruthsError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw.",
+    "placeTitle": "Plaats het voorwerp",
+    "placeDescription": "Volg de Franse plaatsinstructies en zet elk voorwerp op de juiste plek.",
+    "placeHowTo": "Lees of luister naar de instructie en tik op het juiste vakje.",
+    "placeCorrect": "Juist!",
+    "placeWrong": "Niet daar — probeer het opnieuw.",
+    "placeDone": "Kamer opgeruimd!",
+    "placeMistakes": "Fouten:",
+    "placePlayAgain": "Nieuwe kamer"
   },
   "nav": {
     "situations": "Alledaagse situaties",

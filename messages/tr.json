@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Neden bu seçim",
     "twoTruthsGrammarNotes": "Dil bilgisi notları",
     "twoTruthsPlayAgain": "Tekrar oyna",
-    "twoTruthsError": "Sunucu şu an müsait değil. Lütfen tekrar dene."
+    "twoTruthsError": "Sunucu şu an müsait değil. Lütfen tekrar dene.",
+    "placeTitle": "Nesneyi yerleştir",
+    "placeDescription": "Fransızca yerleştirme yönergelerini izle ve her nesneyi doğru yere koy.",
+    "placeHowTo": "Yönergeyi oku veya dinle, sonra doğru kareye dokun.",
+    "placeCorrect": "Doğru!",
+    "placeWrong": "Orada değil — tekrar dene.",
+    "placeDone": "Oda düzenlendi!",
+    "placeMistakes": "Hatalar:",
+    "placePlayAgain": "Yeni oda"
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

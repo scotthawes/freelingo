@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Miksi juuri se",
     "twoTruthsGrammarNotes": "Kielioppihuomautukset",
     "twoTruthsPlayAgain": "Pelaa uudelleen",
-    "twoTruthsError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen."
+    "twoTruthsError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen.",
+    "placeTitle": "Aseta esine paikalleen",
+    "placeDescription": "Noudata ranskalaisia sijoitusohjeita ja aseta jokainen esine oikeaan paikkaan.",
+    "placeHowTo": "Lue tai kuuntele ohje ja napauta oikeaa ruutua.",
+    "placeCorrect": "Oikein!",
+    "placeWrong": "Ei siellä — yritä uudelleen.",
+    "placeDone": "Huone järjestyksessä!",
+    "placeMistakes": "Virheet:",
+    "placePlayAgain": "Uusi huone"
   },
   "nav": {
     "situations": "Arjen tilanteet",

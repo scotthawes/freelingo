@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "为什么这样猜",
     "twoTruthsGrammarNotes": "语法说明",
     "twoTruthsPlayAgain": "再玩一次",
-    "twoTruthsError": "主持人暂时不可用。请重试。"
+    "twoTruthsError": "主持人暂时不可用。请重试。",
+    "placeTitle": "放好物品",
+    "placeDescription": "按照法语摆放指令，把每件物品放到正确的位置。",
+    "placeHowTo": "阅读或收听指令，然后点击正确的格子。",
+    "placeCorrect": "正确！",
+    "placeWrong": "不对——再试一次。",
+    "placeDone": "房间整理好了！",
+    "placeMistakes": "错误：",
+    "placePlayAgain": "新房间"
   },
   "nav": {
     "situations": "生活情景对话",

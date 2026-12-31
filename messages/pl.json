@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Dlaczego ten wybór",
     "twoTruthsGrammarNotes": "Notatki gramatyczne",
     "twoTruthsPlayAgain": "Graj ponownie",
-    "twoTruthsError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie."
+    "twoTruthsError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie.",
+    "placeTitle": "Umieść przedmiot",
+    "placeDescription": "Wykonaj francuskie instrukcje umieszczania i połóż każdy przedmiot we właściwym miejscu.",
+    "placeHowTo": "Przeczytaj lub posłuchaj instrukcji i stuknij właściwe pole.",
+    "placeCorrect": "Dobrze!",
+    "placeWrong": "Nie tam — spróbuj ponownie.",
+    "placeDone": "Pokój urządzony!",
+    "placeMistakes": "Błędy:",
+    "placePlayAgain": "Nowy pokój"
   },
   "nav": {
     "situations": "Codzienne sytuacje",

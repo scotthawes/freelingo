@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Zašto taj izbor",
     "twoTruthsGrammarNotes": "Gramatičke bilješke",
     "twoTruthsPlayAgain": "Igraj ponovno",
-    "twoTruthsError": "Domaćin trenutno nije dostupan. Pokušaj ponovno."
+    "twoTruthsError": "Domaćin trenutno nije dostupan. Pokušaj ponovno.",
+    "placeTitle": "Postavi predmet",
+    "placeDescription": "Slijedi francuske upute za postavljanje i stavi svaki predmet na pravo mjesto.",
+    "placeHowTo": "Pročitaj ili poslušaj uputu, zatim dodirni pravo polje.",
+    "placeCorrect": "Točno!",
+    "placeWrong": "Ne ondje — pokušaj ponovno.",
+    "placeDone": "Soba je sređena!",
+    "placeMistakes": "Pogreške:",
+    "placePlayAgain": "Nova soba"
   },
   "nav": {
     "situations": "Svakodnevne situacije",

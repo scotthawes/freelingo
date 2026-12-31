@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "왜 그 선택인지",
     "twoTruthsGrammarNotes": "문법 노트",
     "twoTruthsPlayAgain": "다시 플레이",
-    "twoTruthsError": "사회자가 지금 이용할 수 없습니다. 다시 시도해 주세요."
+    "twoTruthsError": "사회자가 지금 이용할 수 없습니다. 다시 시도해 주세요.",
+    "placeTitle": "물건 놓기",
+    "placeDescription": "프랑스어 배치 지침을 따라 각 물건을 올바른 자리에 놓으세요.",
+    "placeHowTo": "지침을 읽거나 듣고 올바른 칸을 탭하세요.",
+    "placeCorrect": "정답입니다!",
+    "placeWrong": "그곳이 아닙니다. 다시 시도해 보세요.",
+    "placeDone": "방 정리 완료!",
+    "placeMistakes": "실수:",
+    "placePlayAgain": "새 방"
   },
   "nav": {
     "situations": "상황별 회화",

@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "その選択の理由",
     "twoTruthsGrammarNotes": "文法メモ",
     "twoTruthsPlayAgain": "もう一度プレイ",
-    "twoTruthsError": "ホストは現在利用できません。もう一度お試しください。"
+    "twoTruthsError": "ホストは現在利用できません。もう一度お試しください。",
+    "placeTitle": "物を置く",
+    "placeDescription": "フランス語の配置の指示に従い、それぞれの物を正しい場所に置いてください。",
+    "placeHowTo": "指示を読んだり聞いたりして、正しいマスをタップしてください。",
+    "placeCorrect": "正解！",
+    "placeWrong": "そこではありません。もう一度どうぞ。",
+    "placeDone": "部屋が片付きました！",
+    "placeMistakes": "間違い：",
+    "placePlayAgain": "新しい部屋"
   },
   "nav": {
     "situations": "場面別会話",

@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Proč právě tahle",
     "twoTruthsGrammarNotes": "Poznámky ke gramatice",
     "twoTruthsPlayAgain": "Hrát znovu",
-    "twoTruthsError": "Hostitel je právě nedostupný. Zkuste to prosím znovu."
+    "twoTruthsError": "Hostitel je právě nedostupný. Zkuste to prosím znovu.",
+    "placeTitle": "Umístěte předmět",
+    "placeDescription": "Postupujte podle francouzských pokynů k umístění a dejte každý předmět na správné místo.",
+    "placeHowTo": "Přečtěte si pokyn nebo si ho poslechněte a klepněte na správné pole.",
+    "placeCorrect": "Správně!",
+    "placeWrong": "Ne tam — zkuste to znovu.",
+    "placeDone": "Pokoj je uklizený!",
+    "placeMistakes": "Chyby:",
+    "placePlayAgain": "Nový pokoj"
   },
   "nav": {
     "situations": "Každodenní situace",

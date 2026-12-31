@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Pourquoi ce choix",
     "twoTruthsGrammarNotes": "Notes de grammaire",
     "twoTruthsPlayAgain": "Rejouer",
-    "twoTruthsError": "L'hôte est indisponible pour le moment. Réessaie."
+    "twoTruthsError": "L'hôte est indisponible pour le moment. Réessaie.",
+    "placeTitle": "Place l'objet",
+    "placeDescription": "Suis les instructions françaises et place chaque objet au bon endroit.",
+    "placeHowTo": "Lis ou écoute l'instruction, puis touche la bonne case.",
+    "placeCorrect": "Correct !",
+    "placeWrong": "Pas là — essaie encore.",
+    "placeDone": "Pièce rangée !",
+    "placeMistakes": "Erreurs :",
+    "placePlayAgain": "Nouvelle pièce"
   },
   "nav": {
     "situations": "Situations du quotidien",

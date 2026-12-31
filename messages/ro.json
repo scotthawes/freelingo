@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "De ce acea alegere",
     "twoTruthsGrammarNotes": "Note de gramatică",
     "twoTruthsPlayAgain": "Joacă din nou",
-    "twoTruthsError": "Gazda nu este disponibilă acum. Încearcă din nou."
+    "twoTruthsError": "Gazda nu este disponibilă acum. Încearcă din nou.",
+    "placeTitle": "Pune obiectul la locul lui",
+    "placeDescription": "Urmează instrucțiunile în franceză și pune fiecare obiect la locul potrivit.",
+    "placeHowTo": "Citește sau ascultă instrucțiunea, apoi atinge pătratul corect.",
+    "placeCorrect": "Corect!",
+    "placeWrong": "Nu acolo — încearcă din nou.",
+    "placeDone": "Camera este aranjată!",
+    "placeMistakes": "Greșeli:",
+    "placePlayAgain": "Cameră nouă"
   },
   "nav": {
     "situations": "Situații cotidiene",

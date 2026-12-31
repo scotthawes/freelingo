@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Perché questa scelta",
     "twoTruthsGrammarNotes": "Note di grammatica",
     "twoTruthsPlayAgain": "Gioca ancora",
-    "twoTruthsError": "L'ospite non è disponibile al momento. Riprova."
+    "twoTruthsError": "L'ospite non è disponibile al momento. Riprova.",
+    "placeTitle": "Metti l'oggetto al suo posto",
+    "placeDescription": "Segui le istruzioni in francese e metti ogni oggetto al posto giusto.",
+    "placeHowTo": "Leggi o ascolta l'istruzione, poi tocca il quadratino giusto.",
+    "placeCorrect": "Corretto!",
+    "placeWrong": "Lì no — riprova.",
+    "placeDone": "Stanza in ordine!",
+    "placeMistakes": "Errori:",
+    "placePlayAgain": "Nuova stanza"
   },
   "nav": {
     "situations": "Situazioni quotidiane",

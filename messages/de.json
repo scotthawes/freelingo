@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Warum diese Wahl",
     "twoTruthsGrammarNotes": "Grammatikhinweise",
     "twoTruthsPlayAgain": "Nochmal spielen",
-    "twoTruthsError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen."
+    "twoTruthsError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen.",
+    "placeTitle": "Platziere den Gegenstand",
+    "placeDescription": "Befolge französische Platzierungsanweisungen und stelle jeden Gegenstand an die richtige Stelle.",
+    "placeHowTo": "Lies oder höre die Anweisung und tippe dann auf das richtige Feld.",
+    "placeCorrect": "Richtig!",
+    "placeWrong": "Nicht dort — versuch es noch einmal.",
+    "placeDone": "Zimmer aufgeräumt!",
+    "placeMistakes": "Fehler:",
+    "placePlayAgain": "Neues Zimmer"
   },
   "nav": {
     "situations": "Alltagssituationen",

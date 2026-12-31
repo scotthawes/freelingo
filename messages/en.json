@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Why the host guessed that",
     "twoTruthsGrammarNotes": "Grammar notes",
     "twoTruthsPlayAgain": "Play again",
-    "twoTruthsError": "The host is unavailable right now. Please try again."
+    "twoTruthsError": "The host is unavailable right now. Please try again.",
+    "placeTitle": "Place the object",
+    "placeDescription": "Follow French placement instructions and put each object in the right spot.",
+    "placeHowTo": "Read or listen to the instruction, then tap the right square.",
+    "placeCorrect": "Correct!",
+    "placeWrong": "Not there — try again.",
+    "placeDone": "Room arranged!",
+    "placeMistakes": "Mistakes:",
+    "placePlayAgain": "New room"
   },
   "nav": {
     "situations": "Everyday situations",

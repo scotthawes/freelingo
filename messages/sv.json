@@ -580,7 +580,15 @@
     "twoTruthsExplanation": "Varför det valet",
     "twoTruthsGrammarNotes": "Grammatikanteckningar",
     "twoTruthsPlayAgain": "Spela igen",
-    "twoTruthsError": "Värden är inte tillgänglig just nu. Försök igen."
+    "twoTruthsError": "Värden är inte tillgänglig just nu. Försök igen.",
+    "placeTitle": "Placera föremålet",
+    "placeDescription": "Följ de franska placeringsinstruktionerna och sätt varje föremål på rätt plats.",
+    "placeHowTo": "Läs eller lyssna på instruktionen och tryck på rätt ruta.",
+    "placeCorrect": "Rätt!",
+    "placeWrong": "Inte där — försök igen.",
+    "placeDone": "Rummet klart!",
+    "placeMistakes": "Misstag:",
+    "placePlayAgain": "Nytt rum"
   },
   "nav": {
     "situations": "Vardagssituationer",

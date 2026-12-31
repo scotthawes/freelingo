@@ -2817,6 +2817,8 @@
     "nextVerb": "Sonraki fiil",
     "verbSearchPlaceholder": "Bir fiil ara — ör. vendre",
     "swipeHint": "Fiilin üzerinde sola/sağa kaydır · masaüstünde ← → tuşları · ya da adını yaz",
-    "swipeTenseHint": "sonraki zaman için yana kaydır ›"
+    "swipeTenseHint": "sonraki zaman için yana kaydır ›",
+    "bandJustStarting": "Yeni başlandı",
+    "bandNeedsWork": "Çalışma gerekiyor"
   }
 }

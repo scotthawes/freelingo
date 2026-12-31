@@ -2817,6 +2817,8 @@
     "nextVerb": "Verbo siguiente",
     "verbSearchPlaceholder": "Busca un verbo (p. ej., vendre)",
     "swipeHint": "Desliza izquierda/derecha sobre el verbo · teclas ← → en escritorio · o escribe su nombre",
-    "swipeTenseHint": "desliza de lado para el tiempo siguiente ›"
+    "swipeTenseHint": "desliza de lado para el tiempo siguiente ›",
+    "bandJustStarting": "Empezando",
+    "bandNeedsWork": "Necesita atención"
   }
 }

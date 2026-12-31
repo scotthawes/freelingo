@@ -2817,6 +2817,8 @@
     "nextVerb": "Następny czasownik",
     "verbSearchPlaceholder": "Szukaj czasownika — np. vendre",
     "swipeHint": "Przesuń w lewo/prawo po czasowniku · klawisze ← → na komputerze · lub wpisz jego nazwę",
-    "swipeTenseHint": "przesuń w bok, aby zobaczyć następny czas ›"
+    "swipeTenseHint": "przesuń w bok, aby zobaczyć następny czas ›",
+    "bandJustStarting": "Dopiero zaczęte",
+    "bandNeedsWork": "Wymaga pracy"
   }
 }

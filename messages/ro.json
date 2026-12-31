@@ -2817,6 +2817,8 @@
     "nextVerb": "Verbul următor",
     "verbSearchPlaceholder": "Caută un verb — ex. vendre",
     "swipeHint": "Glisează la stânga/dreapta pe verb · tastele ← → pe desktop · sau tastează numele lui",
-    "swipeTenseHint": "glisează lateral pentru timpul următor ›"
+    "swipeTenseHint": "glisează lateral pentru timpul următor ›",
+    "bandJustStarting": "De-abia început",
+    "bandNeedsWork": "Are nevoie de exersare"
   }
 }

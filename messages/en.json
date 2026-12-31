@@ -2817,6 +2817,8 @@
     "nextVerb": "Next verb",
     "verbSearchPlaceholder": "Search a verb — e.g. vendre",
     "swipeHint": "Swipe left/right on the verb · ← → keys on desktop · or just type its name",
-    "swipeTenseHint": "swipe sideways for the next tense ›"
+    "swipeTenseHint": "swipe sideways for the next tense ›",
+    "bandJustStarting": "Just starting",
+    "bandNeedsWork": "Needs attention"
   }
 }

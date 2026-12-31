@@ -2817,6 +2817,8 @@
     "nextVerb": "Volgend werkwoord",
     "verbSearchPlaceholder": "Zoek een werkwoord — bijv. vendre",
     "swipeHint": "Veeg links/rechts over het werkwoord · ← →-toetsen op desktop · of typ de naam",
-    "swipeTenseHint": "veeg opzij voor de volgende tijd ›"
+    "swipeTenseHint": "veeg opzij voor de volgende tijd ›",
+    "bandJustStarting": "Net begonnen",
+    "bandNeedsWork": "Heeft aandacht nodig"
   }
 }

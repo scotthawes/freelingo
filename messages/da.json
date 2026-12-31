@@ -2817,6 +2817,8 @@
     "nextVerb": "Næste verbum",
     "verbSearchPlaceholder": "Søg et verbum — f.eks. vendre",
     "swipeHint": "Stryg til venstre/højre på verbet · ← →-taster på desktop · eller skriv dets navn",
-    "swipeTenseHint": "stryg sideways for næste tempus ›"
+    "swipeTenseHint": "stryg sideways for næste tempus ›",
+    "bandJustStarting": "Lige begyndt",
+    "bandNeedsWork": "Kræver opmærksomhed"
   }
 }

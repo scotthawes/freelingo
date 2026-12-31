@@ -2817,6 +2817,8 @@
     "nextVerb": "Seuraava verbi",
     "verbSearchPlaceholder": "Hae verbi — esim. vendre",
     "swipeHint": "Pyyhkäise vasemmalle/oikealle verbin yli · ← →-näppäimet työpöydällä · tai kirjoita sen nimi",
-    "swipeTenseHint": "pyyhkäise sivulle seuraava aikamuoto ›"
+    "swipeTenseHint": "pyyhkäise sivulle seuraava aikamuoto ›",
+    "bandJustStarting": "Vasta aloitettu",
+    "bandNeedsWork": "Tarvitsee harjoitusta"
   }
 }

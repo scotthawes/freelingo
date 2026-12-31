@@ -2817,6 +2817,8 @@
     "nextVerb": "Nästa verb",
     "verbSearchPlaceholder": "Sök ett verb — t.ex. vendre",
     "swipeHint": "Svep vänster/höger på verbet · ← →-tangenter på dator · eller skriv dess namn",
-    "swipeTenseHint": "svep i sidled för nästa tempus ›"
+    "swipeTenseHint": "svep i sidled för nästa tempus ›",
+    "bandJustStarting": "Just börjat",
+    "bandNeedsWork": "Behöver övning"
   }
 }

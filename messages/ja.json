@@ -2817,6 +2817,8 @@
     "nextVerb": "次の動詞",
     "verbSearchPlaceholder": "動詞を検索 — 例: vendre",
     "swipeHint": "動詞を左右にスワイプ · デスクトップでは ← → キー · または名前を入力",
-    "swipeTenseHint": "次の時制へ横にスワイプ ›"
+    "swipeTenseHint": "次の時制へ横にスワイプ ›",
+    "bandJustStarting": "始めたばかり",
+    "bandNeedsWork": "要練習"
   }
 }

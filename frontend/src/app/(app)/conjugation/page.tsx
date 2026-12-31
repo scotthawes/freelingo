@@ -511,7 +511,7 @@ export default function ConjugationPage() {
                       {t(`tense_${entry.tense}`)} · {PERSONS[entry.person]}
                     </span>
                     <span className="text-fl-error-fg text-sm font-semibold">
-                      {Math.round((entry.correct / entry.total) * 100)}%
+                      {entry.total <= 3 ? t('bandJustStarting') : t('bandNeedsWork')}
                     </span>
                     <span className="text-fl-muted-2 w-full text-xs">
                       {TENSE_RULES[entry.tense as Tense]}

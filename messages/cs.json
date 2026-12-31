@@ -2817,6 +2817,8 @@
     "nextVerb": "Další sloveso",
     "verbSearchPlaceholder": "Hledej sloveso — např. vendre",
     "swipeHint": "Přejeď prstem doleva/doprava po slovese · klávesy ← → na počítači · nebo napiš jeho název",
-    "swipeTenseHint": "přejeď do strany pro další čas ›"
+    "swipeTenseHint": "přejeď do strany pro další čas ›",
+    "bandJustStarting": "Právě začínáte",
+    "bandNeedsWork": "Potřebuje procvičit"
   }
 }

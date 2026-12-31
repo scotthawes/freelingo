@@ -2817,6 +2817,8 @@
     "nextVerb": "Sljedeći glagol",
     "verbSearchPlaceholder": "Pretraži glagol — npr. vendre",
     "swipeHint": "Prijeđi prstom lijevo/desno po glagolu · tipke ← → na računalu · ili upiši njegovo ime",
-    "swipeTenseHint": "prijeđi bočno za sljedeće vrijeme ›"
+    "swipeTenseHint": "prijeđi bočno za sljedeće vrijeme ›",
+    "bandJustStarting": "Tek započeto",
+    "bandNeedsWork": "Treba vježbu"
   }
 }

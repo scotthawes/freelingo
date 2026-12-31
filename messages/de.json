@@ -2817,6 +2817,8 @@
     "nextVerb": "Nächstes Verb",
     "verbSearchPlaceholder": "Verb suchen — z. B. vendre",
     "swipeHint": "Wische links/rechts über dem Verb · ← →-Tasten am Desktop · oder tippe seinen Namen",
-    "swipeTenseHint": "seitwärts wischen für die nächste Zeit ›"
+    "swipeTenseHint": "seitwärts wischen für die nächste Zeit ›",
+    "bandJustStarting": "Gerade erst begonnen",
+    "bandNeedsWork": "Braucht Aufmerksamkeit"
   }
 }

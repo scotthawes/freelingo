@@ -2817,6 +2817,8 @@
     "nextVerb": "다음 동사",
     "verbSearchPlaceholder": "동사 검색 — 예: vendre",
     "swipeHint": "동사를 좌우로 밀기 · 데스크톱에서는 ← → 키 · 또는 이름을 입력하세요",
-    "swipeTenseHint": "다음 시제로 옆으로 밀기 ›"
+    "swipeTenseHint": "다음 시제로 옆으로 밀기 ›",
+    "bandJustStarting": "이제 시작함",
+    "bandNeedsWork": "연습 필요"
   }
 }

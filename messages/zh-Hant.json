@@ -2815,6 +2815,8 @@
     "nextVerb": "下一個動詞",
     "verbSearchPlaceholder": "搜尋動詞——如 vendre",
     "swipeHint": "在動詞上左右滑動·桌面端用 ← → 鍵·或輸入名稱",
-    "swipeTenseHint": "向側面滑動查看下一個時態 ›"
+    "swipeTenseHint": "向側面滑動查看下一個時態 ›",
+    "bandJustStarting": "剛開始",
+    "bandNeedsWork": "需要練習"
   }
 }

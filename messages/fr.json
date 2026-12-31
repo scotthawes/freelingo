@@ -2817,6 +2817,8 @@
     "nextVerb": "Verbe suivant",
     "verbSearchPlaceholder": "Cherche un verbe — ex. vendre",
     "swipeHint": "Balaye à gauche/droite sur le verbe · touches ← → sur bureau · ou tape son nom",
-    "swipeTenseHint": "balaye sur le côté pour le temps suivant ›"
+    "swipeTenseHint": "balaye sur le côté pour le temps suivant ›",
+    "bandJustStarting": "Tout juste commencé",
+    "bandNeedsWork": "À retravailler"
   }
 }

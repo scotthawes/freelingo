@@ -451,13 +451,6 @@ export default function ConjugationPage() {
     infinitif_passe: 'passe-compose-avoir',
   }
 
-  const focusWeakness = (entry: MasteryEntry) => {
-    setFocusedVerb(entry.infinitive)
-    setFocusedTense(entry.tense as Tense)
-    setFocusedPerson(entry.person)
-    setDeepLinked(true)
-  }
-
   const goalLabel =
     focusedTense || focusedVerb
       ? `${focusedTense ? t(`tense_${focusedTense}`) : t('goalAutoTenses')}${
@@ -536,13 +529,6 @@ export default function ConjugationPage() {
                       >
                         {t('tableLink')}
                       </Link>
-                      <button
-                        type="button"
-                        onClick={() => focusWeakness(entry)}
-                        className="fl-btn-text text-sm"
-                      >
-                        {t('practiceThis')}
-                      </button>
                     </span>
                   </div>
                 ))}

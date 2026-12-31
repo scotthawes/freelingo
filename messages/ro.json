@@ -588,7 +588,19 @@
     "placeWrong": "Nu acolo — încearcă din nou.",
     "placeDone": "Camera este aranjată!",
     "placeMistakes": "Greșeli:",
-    "placePlayAgain": "Cameră nouă"
+    "placePlayAgain": "Cameră nouă",
+    "interrogationTitle": "Interogatoriu",
+    "interrogationDescription": "Interoghează trei suspecți în limba țintă și află cine a făcut-o.",
+    "interrogationHowTo": "S-a întâmplat ceva. Pune-le suspecților întrebări în limba țintă, ascultă-le răspunsurile și acuză vinovatul.",
+    "interrogationStart": "Începe interogatoriul",
+    "interrogationPlaceholder": "Pune o întrebare, ex. Unde erai ieri seară?",
+    "interrogationAsk": "Întreabă",
+    "interrogationAccuse": "Îl/o acuz pe această persoană!",
+    "interrogationSolved": "Rezolvat — interogatoriu perspicace!",
+    "interrogationNotSolved": "Nu chiar — vinovatul era:",
+    "interrogationCulprit": "Vinovatul era:",
+    "interrogationAgain": "Caz nou",
+    "interrogationError": "Gazda nu este disponibilă acum. Încearcă din nou."
   },
   "nav": {
     "situations": "Situații cotidiene",

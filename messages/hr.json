@@ -588,7 +588,19 @@
     "placeWrong": "Ne ondje — pokušaj ponovno.",
     "placeDone": "Soba je sređena!",
     "placeMistakes": "Pogreške:",
-    "placePlayAgain": "Nova soba"
+    "placePlayAgain": "Nova soba",
+    "interrogationTitle": "Ispitivanje",
+    "interrogationDescription": "Ispitaj tri osumnjičenika na ciljnom jeziku i otkrij tko je to učinio.",
+    "interrogationHowTo": "Nešto se dogodilo. Postavi osumnjičenicima pitanja na ciljnom jeziku, slušaj njihove odgovore i optuži krivca.",
+    "interrogationStart": "Započni ispitivanje",
+    "interrogationPlaceholder": "Postavi pitanje, npr. Gdje si bio sinoć?",
+    "interrogationAsk": "Pitaj",
+    "interrogationAccuse": "Optužujem ovu osobu!",
+    "interrogationSolved": "Riješeno — oštro ispitivanje!",
+    "interrogationNotSolved": "Nije baš — krivac je bio:",
+    "interrogationCulprit": "Krivac je bio:",
+    "interrogationAgain": "Novi slučaj",
+    "interrogationError": "Domaćin trenutno nije dostupan. Pokušaj ponovno."
   },
   "nav": {
     "situations": "Svakodnevne situacije",

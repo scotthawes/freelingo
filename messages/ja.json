@@ -588,7 +588,19 @@
     "placeWrong": "そこではありません。もう一度どうぞ。",
     "placeDone": "部屋が片付きました！",
     "placeMistakes": "間違い：",
-    "placePlayAgain": "新しい部屋"
+    "placePlayAgain": "新しい部屋",
+    "interrogationTitle": "尋問",
+    "interrogationDescription": "ターゲット言語で3人の容疑者に尋問し、犯人を特定してください。",
+    "interrogationHowTo": "何かが起こりました。ターゲット言語で容疑者に質問し、回答を聞いて犯人を告発してください。",
+    "interrogationStart": "尋問を開始",
+    "interrogationPlaceholder": "質問してください（例：昨夜どこにいましたか？）",
+    "interrogationAsk": "尋ねる",
+    "interrogationAccuse": "この人を告発します！",
+    "interrogationSolved": "解決しました！",
+    "interrogationNotSolved": "残念、正解は：",
+    "interrogationCulprit": "犯人は：",
+    "interrogationAgain": "新しい事件",
+    "interrogationError": "ホストは現在利用できません。もう一度お試しください。"
   },
   "nav": {
     "situations": "場面別会話",

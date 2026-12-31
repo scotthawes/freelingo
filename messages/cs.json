@@ -588,7 +588,19 @@
     "placeWrong": "Ne tam — zkuste to znovu.",
     "placeDone": "Pokoj je uklizený!",
     "placeMistakes": "Chyby:",
-    "placePlayAgain": "Nový pokoj"
+    "placePlayAgain": "Nový pokoj",
+    "interrogationTitle": "Výslech",
+    "interrogationDescription": "Vyslechněte tři podezřelé v cílovém jazyce a zjistěte, kdo to udělal.",
+    "interrogationHowTo": "Něco se stalo. Ptejte se podezřelých v cílovém jazyce, poslouchejte jejich odpovědi a obviňte viníka.",
+    "interrogationStart": "Zahájit výslech",
+    "interrogationPlaceholder": "Položte otázku, např. Kde jste byl včera večer?",
+    "interrogationAsk": "Zeptat se",
+    "interrogationAccuse": "Obviňuji tuto osobu!",
+    "interrogationSolved": "Vyřešeno — bystrý výslech!",
+    "interrogationNotSolved": "Ne tak docela — viník byl:",
+    "interrogationCulprit": "Viník byl:",
+    "interrogationAgain": "Nový případ",
+    "interrogationError": "Hostitel je právě nedostupný. Zkuste to prosím znovu."
   },
   "nav": {
     "situations": "Každodenní situace",

@@ -588,7 +588,19 @@
     "placeWrong": "Nicht dort — versuch es noch einmal.",
     "placeDone": "Zimmer aufgeräumt!",
     "placeMistakes": "Fehler:",
-    "placePlayAgain": "Neues Zimmer"
+    "placePlayAgain": "Neues Zimmer",
+    "interrogationTitle": "Verhör",
+    "interrogationDescription": "Befrage drei Verdächtige in der Zielsprache und finde heraus, wer es war.",
+    "interrogationHowTo": "Etwas ist passiert. Stelle den Verdächtigen Fragen in der Zielsprache, höre ihre Antworten und beschuldige dann den Täter.",
+    "interrogationStart": "Verhör beginnen",
+    "interrogationPlaceholder": "Stelle eine Frage, z. B. Wo warst du gestern Abend?",
+    "interrogationAsk": "Fragen",
+    "interrogationAccuse": "Ich beschuldige diese Person!",
+    "interrogationSolved": "Gelöst — scharfsinnig befragt!",
+    "interrogationNotSolved": "Nicht ganz — der Täter war:",
+    "interrogationCulprit": "Der Täter war:",
+    "interrogationAgain": "Neuer Fall",
+    "interrogationError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen."
   },
   "nav": {
     "situations": "Alltagssituationen",

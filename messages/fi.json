@@ -588,7 +588,19 @@
     "placeWrong": "Ei siellä — yritä uudelleen.",
     "placeDone": "Huone järjestyksessä!",
     "placeMistakes": "Virheet:",
-    "placePlayAgain": "Uusi huone"
+    "placePlayAgain": "Uusi huone",
+    "interrogationTitle": "Kuulustelu",
+    "interrogationDescription": "Kuulustele kolmea epäiltyä kohdekielellä ja selvitä, kuka sen teki.",
+    "interrogationHowTo": "Jotain tapahtui. Esitä epäillyille kysymyksiä kohdekielellä, kuuntele vastaukset ja syytä syyllistä.",
+    "interrogationStart": "Aloita kuulustelu",
+    "interrogationPlaceholder": "Esitä kysymys, esim. Missä olit eilen illalla?",
+    "interrogationAsk": "Kysy",
+    "interrogationAccuse": "Syytän tätä henkilöä!",
+    "interrogationSolved": "Selvitetty — tarkkanäköistä kuulustelua!",
+    "interrogationNotSolved": "Ei ihan — syyllinen oli:",
+    "interrogationCulprit": "Syyllinen oli:",
+    "interrogationAgain": "Uusi tapaus",
+    "interrogationError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen."
   },
   "nav": {
     "situations": "Arjen tilanteet",

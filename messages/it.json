@@ -588,7 +588,19 @@
     "placeWrong": "Lì no — riprova.",
     "placeDone": "Stanza in ordine!",
     "placeMistakes": "Errori:",
-    "placePlayAgain": "Nuova stanza"
+    "placePlayAgain": "Nuova stanza",
+    "interrogationTitle": "Interrogatorio",
+    "interrogationDescription": "Interroga tre sospettati nella lingua di destinazione e scopri chi è stato.",
+    "interrogationHowTo": "È successo qualcosa. Fai domande ai sospettati nella lingua di destinazione, ascolta le risposte e accusa il colpevole.",
+    "interrogationStart": "Inizia l'interrogatorio",
+    "interrogationPlaceholder": "Fai una domanda, ad es. Dove eri ieri sera?",
+    "interrogationAsk": "Chiedi",
+    "interrogationAccuse": "Accuso questa persona!",
+    "interrogationSolved": "Risolto — ottimo interrogatorio!",
+    "interrogationNotSolved": "Non proprio — il colpevole era:",
+    "interrogationCulprit": "Il colpevole era:",
+    "interrogationAgain": "Nuovo caso",
+    "interrogationError": "L'ospite non è disponibile al momento. Riprova."
   },
   "nav": {
     "situations": "Situazioni quotidiane",

@@ -588,7 +588,19 @@
     "placeWrong": "Inte där — försök igen.",
     "placeDone": "Rummet klart!",
     "placeMistakes": "Misstag:",
-    "placePlayAgain": "Nytt rum"
+    "placePlayAgain": "Nytt rum",
+    "interrogationTitle": "Förhör",
+    "interrogationDescription": "Förhör tre misstänkta på målspråket och lista ut vem som gjorde det.",
+    "interrogationHowTo": "Något har hänt. Ställ frågor till de misstänkta på målspråket, lyssna på deras svar och anklaga gärningsmannen.",
+    "interrogationStart": "Starta förhöret",
+    "interrogationPlaceholder": "Ställ en fråga, t.ex. Var var du igår kväll?",
+    "interrogationAsk": "Fråga",
+    "interrogationAccuse": "Jag anklagar den här personen!",
+    "interrogationSolved": "Löst — skarpt förhör!",
+    "interrogationNotSolved": "Inte riktigt — gärningsmannen var:",
+    "interrogationCulprit": "Gärningsmannen var:",
+    "interrogationAgain": "Nytt fall",
+    "interrogationError": "Värden är inte tillgänglig just nu. Försök igen."
   },
   "nav": {
     "situations": "Vardagssituationer",

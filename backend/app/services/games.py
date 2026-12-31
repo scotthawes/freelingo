@@ -461,6 +461,66 @@ async def two_truths_guess(
     )
 
 
+async def interrogation_scenario(
+    target_language: str, native_language: str, level: str
+) -> object:
+    """Generate a whodunit scenario for the Interrogation game."""
+    from app.services.language_helpers import get_language_name, get_native_language_name
+    from app.schemas.games import InterrogationScenario
+
+    target_name = get_language_name(target_language)
+    native_name = get_native_language_name(native_language)
+    prompt = (
+        f"Create a tiny whodunit for a {target_name} learner at CEFR {level}. "
+        f"A small thing happened (a cake disappeared, a window was opened at night, "
+        f"a bicycle moved...). Invent exactly 3 suspects with French names and a one-line "
+        f"description each in {native_name}. Choose culprit_index (0, 1 or 2). "
+        f"secret_facts: the full truth in {native_name} — who did it, when, how, and what "
+        f"each suspect will truthfully/evasively say if asked about times, places and objects. "
+        f"Keep every suspect's answers consistent with secret_facts. "
+        f"opening: one short line in {target_name}, spoken by the first suspect, "
+        f"e.g. denying everything. Title in {target_name}."
+    )
+    return await llm_adapter.structured_output(
+        [{"role": "system", "content": prompt}], InterrogationScenario
+    )
+
+
+async def interrogation_answer(
+    scenario: object,
+    history: list[dict],
+    question: str,
+    target_language: str,
+    native_language: str,
+    level: str,
+) -> object:
+    """Answer one interrogation question in character, in simple target language."""
+    from app.services.language_helpers import get_language_name, get_native_language_name
+    from app.schemas.games import InterrogationAskAnswer
+
+    target_name = get_language_name(target_language)
+    native_name = get_native_language_name(native_language)
+    transcript = "\n".join(
+        f"{entry.get('role', '?')}: {entry.get('text', '')}"
+        for entry in history[-20:]
+        if isinstance(entry, dict)
+    )
+    prompt = (
+        f"You are role-playing suspects in a {target_name} whodunit game for a CEFR {level} learner. "
+        f"Secret facts (never reveal them directly, stay consistent): {scenario.secret_facts}\n"
+        f"Suspects: {scenario.suspects}\n"
+        f"Culprit index: {scenario.culprit_index}\n\n"
+        f"Conversation so far:\n{transcript}\n\n"
+        f"The learner asks: {question}\n\n"
+        f"Reply in character as the most relevant suspect (or the culprit's evasive deflection), "
+        f"in simple {target_name} at CEFR {level}: 1-2 short sentences. "
+        f"Do not answer in {native_name}. Never break character or mention the game rules."
+    )
+    return await llm_adapter.structured_output(
+        [{"role": "system", "content": prompt}], InterrogationAskAnswer
+    )
+
+
 async def generate_game(session_id: str) -> None:
     """Durable deadline fences late workers; restarting the server leaves a recoverable failure."""
     async with db_session() as db:

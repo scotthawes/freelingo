@@ -588,7 +588,19 @@
     "placeWrong": "Orada değil — tekrar dene.",
     "placeDone": "Oda düzenlendi!",
     "placeMistakes": "Hatalar:",
-    "placePlayAgain": "Yeni oda"
+    "placePlayAgain": "Yeni oda",
+    "interrogationTitle": "Sorgu",
+    "interrogationDescription": "Hedef dilde üç şüpheliyi sorgula ve kimin yaptığını bul.",
+    "interrogationHowTo": "Bir şey oldu. Şüphelilere hedef dilde sorular sor, yanıtlarını dinle ve suçluyu suçla.",
+    "interrogationStart": "Sorguyu başlat",
+    "interrogationPlaceholder": "Bir soru sor, örn. Dün akşam neredeydin?",
+    "interrogationAsk": "Sor",
+    "interrogationAccuse": "Bu kişiyi suçluyorum!",
+    "interrogationSolved": "Çözüldü — keskin bir sorgu!",
+    "interrogationNotSolved": "Tam değil — suçlu şuydu:",
+    "interrogationCulprit": "Suçlu şuydu:",
+    "interrogationAgain": "Yeni dava",
+    "interrogationError": "Sunucu şu an müsait değil. Lütfen tekrar dene."
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

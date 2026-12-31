@@ -27,6 +27,12 @@ export const availableGames: readonly GameDefinition[] = [
     descriptionKey: 'vocabularyPairsDescription',
   },
   {
+    id: 'interrogation',
+    href: '/games/interrogation',
+    titleKey: 'interrogationTitle',
+    descriptionKey: 'interrogationDescription',
+  },
+  {
     id: 'place-objects',
     href: '/games/place-objects',
     titleKey: 'placeTitle',

@@ -20,6 +20,7 @@ from app.schemas.games import (
     GameAnswer,
     GameCreate,
     GameType,
+    InterrogationAskRequest,
     SentenceOrderAnswer,
     TwoTruthsRequest,
     VocabularyPairAnswer,
@@ -27,6 +28,8 @@ from app.schemas.games import (
 from app.services.games import (
     answer_game,
     create_game,
+    interrogation_answer,
+    interrogation_scenario,
     two_truths_guess,
     expire_generations,
     game_output,
@@ -86,6 +89,48 @@ async def game_catalog(
         "history": [game_output(s) for s in history],
         "total": await db.scalar(select(func.count()).select_from(GameSession).where(*filters)),
     }
+
+
+@router.post("/interrogation/start")
+@limiter.limit("10/minute")
+async def interrogation_start(
+    request: Request,
+    user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+) -> dict:
+    try:
+        scenario = await interrogation_scenario(
+            plan.target_language, user.native_language or "en", plan.cefr_level
+        )
+    except Exception:
+        raise HTTPException(
+            status_code=503, detail="The interrogation host is unavailable right now"
+        ) from None
+    return scenario.model_dump()
+
+
+@router.post("/interrogation/ask")
+@limiter.limit("20/minute")
+async def interrogation_ask(
+    request: Request,
+    body: InterrogationAskRequest,
+    user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+) -> dict:
+    try:
+        answer = await interrogation_answer(
+            body.scenario,
+            body.history,
+            body.question,
+            plan.target_language,
+            user.native_language or "en",
+            plan.cefr_level,
+        )
+    except Exception:
+        raise HTTPException(
+            status_code=503, detail="The interrogation host is unavailable right now"
+        ) from None
+    return {"answer": answer.answer}
 
 
 @router.post("/two-truths/guess")

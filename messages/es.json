@@ -588,7 +588,19 @@
     "placeWrong": "Ahí no — inténtalo de nuevo.",
     "placeDone": "¡Habitación ordenada!",
     "placeMistakes": "Errores:",
-    "placePlayAgain": "Habitación nueva"
+    "placePlayAgain": "Habitación nueva",
+    "interrogationTitle": "Interrogatorio",
+    "interrogationDescription": "Interroga a tres sospechosos en el idioma objetivo y descubre quién lo hizo.",
+    "interrogationHowTo": "Algo ha pasado. Haz preguntas a los sospechosos en el idioma objetivo, escucha sus respuestas y acusa al culpable.",
+    "interrogationStart": "Empezar el interrogatorio",
+    "interrogationPlaceholder": "Haz una pregunta, p. ej. ¿Dónde estabas ayer por la noche?",
+    "interrogationAsk": "Preguntar",
+    "interrogationAccuse": "¡Acuso a esta persona!",
+    "interrogationSolved": "¡Resuelto! Buen interrogatorio.",
+    "interrogationNotSolved": "No exactamente: el culpable era:",
+    "interrogationCulprit": "El culpable era:",
+    "interrogationAgain": "Caso nuevo",
+    "interrogationError": "El anfitrión no está disponible ahora. Inténtalo de nuevo."
   },
   "nav": {
     "situations": "Situaciones cotidianas",

@@ -588,7 +588,19 @@
     "placeWrong": "Nie tam — spróbuj ponownie.",
     "placeDone": "Pokój urządzony!",
     "placeMistakes": "Błędy:",
-    "placePlayAgain": "Nowy pokój"
+    "placePlayAgain": "Nowy pokój",
+    "interrogationTitle": "Przesłuchanie",
+    "interrogationDescription": "Przesłuchaj trzech podejrzanych w języku docelowym i ustal, kto to zrobił.",
+    "interrogationHowTo": "Coś się stało. Zadawaj podejrzanym pytania w języku docelowym, słuchaj odpowiedzi i oskarż sprawcę.",
+    "interrogationStart": "Rozpocznij przesłuchanie",
+    "interrogationPlaceholder": "Zadaj pytanie, np. Gdzie byłeś wczoraj wieczorem?",
+    "interrogationAsk": "Zapytaj",
+    "interrogationAccuse": "Oskarżam tę osobę!",
+    "interrogationSolved": "Rozwiązane — bystre przesłuchanie!",
+    "interrogationNotSolved": "Nie do końca — sprawcą był:",
+    "interrogationCulprit": "Sprawcą był:",
+    "interrogationAgain": "Nowa sprawa",
+    "interrogationError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie."
   },
   "nav": {
     "situations": "Codzienne sytuacje",

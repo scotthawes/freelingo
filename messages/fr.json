@@ -588,7 +588,19 @@
     "placeWrong": "Pas là — essaie encore.",
     "placeDone": "Pièce rangée !",
     "placeMistakes": "Erreurs :",
-    "placePlayAgain": "Nouvelle pièce"
+    "placePlayAgain": "Nouvelle pièce",
+    "interrogationTitle": "Interrogatoire",
+    "interrogationDescription": "Interroge trois suspects dans la langue cible et devine qui a fait le coup.",
+    "interrogationHowTo": "Quelque chose s'est passé. Pose tes questions aux suspects dans la langue cible, écoute leurs réponses, puis accuse le coupable.",
+    "interrogationStart": "Commencer l'interrogatoire",
+    "interrogationPlaceholder": "Pose une question, par ex. Où étais-tu hier soir ?",
+    "interrogationAsk": "Demander",
+    "interrogationAccuse": "J'accuse cette personne !",
+    "interrogationSolved": "Résolu — interrogatoire bien mené !",
+    "interrogationNotSolved": "Pas tout à fait — le coupable était :",
+    "interrogationCulprit": "Le coupable était :",
+    "interrogationAgain": "Nouvelle affaire",
+    "interrogationError": "L'hôte est indisponible pour le moment. Réessaie."
   },
   "nav": {
     "situations": "Situations du quotidien",

@@ -588,7 +588,19 @@
     "placeWrong": "그곳이 아닙니다. 다시 시도해 보세요.",
     "placeDone": "방 정리 완료!",
     "placeMistakes": "실수:",
-    "placePlayAgain": "새 방"
+    "placePlayAgain": "새 방",
+    "interrogationTitle": "심문",
+    "interrogationDescription": "목표 언어로 용의자 셋을 심문해 범인을 찾아내세요.",
+    "interrogationHowTo": "무언가 일어났습니다. 목표 언어로 용의자들에게 질문하고 답변을 들은 뒤 범인을 지목하세요.",
+    "interrogationStart": "심문 시작",
+    "interrogationPlaceholder": "질문하세요. 예: 어젯밤 어디에 있었어요?",
+    "interrogationAsk": "질문하기",
+    "interrogationAccuse": "이 사람을 고발합니다!",
+    "interrogationSolved": "해결했습니다!",
+    "interrogationNotSolved": "아닙니다 — 범인은:",
+    "interrogationCulprit": "범인은:",
+    "interrogationAgain": "새 사건",
+    "interrogationError": "사회자가 지금 이용할 수 없습니다. 다시 시도해 주세요."
   },
   "nav": {
     "situations": "상황별 회화",

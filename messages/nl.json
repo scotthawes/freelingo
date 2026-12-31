@@ -588,7 +588,19 @@
     "placeWrong": "Niet daar — probeer het opnieuw.",
     "placeDone": "Kamer opgeruimd!",
     "placeMistakes": "Fouten:",
-    "placePlayAgain": "Nieuwe kamer"
+    "placePlayAgain": "Nieuwe kamer",
+    "interrogationTitle": "Verhoor",
+    "interrogationDescription": "Ondervraag drie verdachten in de doeltaal en ontdek wie het was.",
+    "interrogationHowTo": "Er is iets gebeurd. Stel de verdachten vragen in de doeltaal, luister naar hun antwoorden en beschuldig de dader.",
+    "interrogationStart": "Start het verhoor",
+    "interrogationPlaceholder": "Stel een vraag, bijv. Waar was je gisteravond?",
+    "interrogationAsk": "Vragen",
+    "interrogationAccuse": "Ik beschuldig deze persoon!",
+    "interrogationSolved": "Opgelost — scherp verhoord!",
+    "interrogationNotSolved": "Niet helemaal — de dader was:",
+    "interrogationCulprit": "De dader was:",
+    "interrogationAgain": "Nieuwe zaak",
+    "interrogationError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw."
   },
   "nav": {
     "situations": "Alledaagse situaties",

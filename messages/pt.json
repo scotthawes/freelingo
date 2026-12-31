@@ -588,7 +588,19 @@
     "placeWrong": "Não aí — tenta outra vez.",
     "placeDone": "Quarto arrumado!",
     "placeMistakes": "Erros:",
-    "placePlayAgain": "Novo quarto"
+    "placePlayAgain": "Novo quarto",
+    "interrogationTitle": "Interrogatório",
+    "interrogationDescription": "Interroga três suspeitos na língua-alvo e descobre quem o fez.",
+    "interrogationHowTo": "Algo aconteceu. Faz perguntas aos suspeitos na língua-alvo, ouve as respostas e acusa o culpado.",
+    "interrogationStart": "Começar o interrogatório",
+    "interrogationPlaceholder": "Faz uma pergunta, ex.: Onde estavas ontem à noite?",
+    "interrogationAsk": "Perguntar",
+    "interrogationAccuse": "Acuso esta pessoa!",
+    "interrogationSolved": "Resolvido — bom interrogatório!",
+    "interrogationNotSolved": "Não exatamente — o culpado era:",
+    "interrogationCulprit": "O culpado era:",
+    "interrogationAgain": "Novo caso",
+    "interrogationError": "O anfitrião está indisponível de momento. Tenta novamente."
   },
   "nav": {
     "situations": "Situações do dia a dia",

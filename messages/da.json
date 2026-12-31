@@ -588,7 +588,19 @@
     "placeWrong": "Ikke der — prøv igen.",
     "placeDone": "Værelset er ryddet!",
     "placeMistakes": "Fejl:",
-    "placePlayAgain": "Nyt værelse"
+    "placePlayAgain": "Nyt værelse",
+    "interrogationTitle": "Afhøring",
+    "interrogationDescription": "Afhør tre mistænkte på målsproget og find ud af, hvem der gjorde det.",
+    "interrogationHowTo": "Noget er sket. Stil de mistænkte spørgsmål på målsproget, lyt til deres svar og anklag synderen.",
+    "interrogationStart": "Start afhøringen",
+    "interrogationPlaceholder": "Stil et spørgsmål, f.eks. Hvor var du i går aftes?",
+    "interrogationAsk": "Spørg",
+    "interrogationAccuse": "Jeg anklager denne person!",
+    "interrogationSolved": "Løst — skarpt afhørt!",
+    "interrogationNotSolved": "Ikke helt — synderen var:",
+    "interrogationCulprit": "Synderen var:",
+    "interrogationAgain": "Ny sag",
+    "interrogationError": "Værten er ikke tilgængelig lige nu. Prøv igen."
   },
   "nav": {
     "situations": "Hverdagssituationer",

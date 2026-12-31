@@ -27,6 +27,29 @@ class TwoTruthsGuess(BaseModel):
     grammar_notes: str = Field(min_length=1, max_length=1200)
 
 
+class InterrogationSuspect(BaseModel):
+    name: str = Field(min_length=1, max_length=60)
+    description: str = Field(min_length=1, max_length=300)
+
+
+class InterrogationScenario(BaseModel):
+    title: str = Field(min_length=1, max_length=200)
+    suspects: list[InterrogationSuspect] = Field(min_length=3, max_length=3)
+    culprit_index: int = Field(strict=True, ge=0, le=2)
+    secret_facts: str = Field(min_length=1, max_length=1500)
+    opening: str = Field(min_length=1, max_length=500)
+
+
+class InterrogationAskRequest(BaseModel):
+    scenario: InterrogationScenario
+    history: list[dict] = Field(default_factory=list, max_length=40)
+    question: str = Field(min_length=3, max_length=300)
+
+
+class InterrogationAskAnswer(BaseModel):
+    answer: str = Field(min_length=1, max_length=800)
+
+
 class TwoTruthsResponse(BaseModel):
     ai_guess: int
     player_lie_index: int

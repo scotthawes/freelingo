@@ -588,7 +588,19 @@
     "placeWrong": "不對——再試一次。",
     "placeDone": "房間整理好了！",
     "placeMistakes": "錯誤：",
-    "placePlayAgain": "新房間"
+    "placePlayAgain": "新房間",
+    "interrogationTitle": "審訊",
+    "interrogationDescription": "用目標語言審訊三名嫌疑人，找出是誰幹的。",
+    "interrogationHowTo": "出事了。用目標語言向嫌疑人提問、聽他們的回答，然後指控兇手。",
+    "interrogationStart": "開始審訊",
+    "interrogationPlaceholder": "提個問題，例如：昨晚你在哪裡？",
+    "interrogationAsk": "提問",
+    "interrogationAccuse": "我指控這個人！",
+    "interrogationSolved": "破案了——問得好！",
+    "interrogationNotSolved": "不太對——兇手是：",
+    "interrogationCulprit": "兇手是：",
+    "interrogationAgain": "新案件",
+    "interrogationError": "主持人暫時不可用。請重試。"
   },
   "nav": {
     "situations": "生活情境對話",

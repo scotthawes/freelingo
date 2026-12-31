@@ -588,7 +588,19 @@
     "placeWrong": "Не туда — попробуйте ещё раз.",
     "placeDone": "Комната готова!",
     "placeMistakes": "Ошибки:",
-    "placePlayAgain": "Новая комната"
+    "placePlayAgain": "Новая комната",
+    "interrogationTitle": "Допрос",
+    "interrogationDescription": "Допросите трёх подозреваемых на целевом языке и выясните, кто это сделал.",
+    "interrogationHowTo": "Что-то произошло. Задавайте подозреваемым вопросы на целевом языке, слушайте их ответы и обвиняйте виновного.",
+    "interrogationStart": "Начать допрос",
+    "interrogationPlaceholder": "Задайте вопрос, например: Где вы были вчера вечером?",
+    "interrogationAsk": "Спросить",
+    "interrogationAccuse": "Я обвиняю этого человека!",
+    "interrogationSolved": "Раскрыто — острый допрос!",
+    "interrogationNotSolved": "Не совсем — виновным был:",
+    "interrogationCulprit": "Виновным был:",
+    "interrogationAgain": "Новое дело",
+    "interrogationError": "Ведущий сейчас недоступен. Попробуйте ещё раз."
   },
   "nav": {
     "situations": "Повседневные ситуации",

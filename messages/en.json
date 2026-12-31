@@ -588,7 +588,19 @@
     "placeWrong": "Not there — try again.",
     "placeDone": "Room arranged!",
     "placeMistakes": "Mistakes:",
-    "placePlayAgain": "New room"
+    "placePlayAgain": "New room",
+    "interrogationTitle": "Interrogation",
+    "interrogationDescription": "Question three suspects in the target language and work out who did it.",
+    "interrogationHowTo": "Something happened. Ask the suspects questions in the target language, listen to their answers, then accuse the culprit.",
+    "interrogationStart": "Start the interrogation",
+    "interrogationPlaceholder": "Ask a question, e.g. Where were you yesterday evening?",
+    "interrogationAsk": "Ask",
+    "interrogationAccuse": "I accuse this person!",
+    "interrogationSolved": "Solved — sharp questioning!",
+    "interrogationNotSolved": "Not quite — the culprit was:",
+    "interrogationCulprit": "The culprit was:",
+    "interrogationAgain": "New case",
+    "interrogationError": "The host is unavailable right now. Please try again."
   },
   "nav": {
     "situations": "Everyday situations",

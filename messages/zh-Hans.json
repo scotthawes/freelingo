@@ -588,7 +588,19 @@
     "placeWrong": "不对——再试一次。",
     "placeDone": "房间整理好了！",
     "placeMistakes": "错误：",
-    "placePlayAgain": "新房间"
+    "placePlayAgain": "新房间",
+    "interrogationTitle": "审讯",
+    "interrogationDescription": "用目标语言审讯三名嫌疑人，找出是谁干的。",
+    "interrogationHowTo": "出事了。用目标语言向嫌疑人提问、听他们的回答，然后指控凶手。",
+    "interrogationStart": "开始审讯",
+    "interrogationPlaceholder": "提个问题，例如：昨晚你在哪里？",
+    "interrogationAsk": "提问",
+    "interrogationAccuse": "我指控这个人！",
+    "interrogationSolved": "破案了——问得好！",
+    "interrogationNotSolved": "不太对——凶手是：",
+    "interrogationCulprit": "凶手是：",
+    "interrogationAgain": "新案件",
+    "interrogationError": "主持人暂时不可用。请重试。"
   },
   "nav": {
     "situations": "生活情景对话",

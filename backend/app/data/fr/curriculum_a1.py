@@ -15,6 +15,9 @@ A1_UNITS: list[CurriculumUnit] = [
             "verbe-avoir",
             "pronoms-sujets",
             "articles-definis",
+            "voyelles-nasales",
+            "questions-intonation",
+            "registre-tu-vous",
         ],
         vocabulary_set_ids=[
             "alphabet_fr_a1",
@@ -39,7 +42,7 @@ A1_UNITS: list[CurriculumUnit] = [
         level="A1",
         unit_number=2,
         title="Nationalités et professions",
-        grammar_points=["genre-noms", "articles-indefinis", "cest-il-est"],
+        grammar_points=["genre-noms", "articles-indefinis", "cest-il-est", "questions-est-ce-que"],
         vocabulary_set_ids=["nationalites_fr_a1", "professions_fr_a1"],
         lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
@@ -92,6 +95,9 @@ A1_UNITS: list[CurriculumUnit] = [
             "heures",
             "passe-compose-avoir",
             "participes-passes",
+            "liaisons-enchainements",
+            "nombres-ordinaux",
+            "sons-y-u",
         ],
         vocabulary_set_ids=["routine_fr_a1", "heures_fr_a1"],
         lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
@@ -114,7 +120,7 @@ A1_UNITS: list[CurriculumUnit] = [
         level="A1",
         unit_number=5,
         title="Goûts et préférences",
-        grammar_points=["aimer-detester", "articles-partitifs", "negation-simple"],
+        grammar_points=["aimer-detester", "articles-partitifs", "negation-simple", "negation-plus-jamais", "negation-rien-personne"],
         vocabulary_set_ids=["nourriture_fr_a1", "loisirs_fr_a1"],
         lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
@@ -132,8 +138,8 @@ A1_UNITS: list[CurriculumUnit] = [
         level="A1",
         unit_number=6,
         title="Lieux et directions",
-        grammar_points=["il-y-a", "prepositions-lieu", "aller-a-chez"],
-        vocabulary_set_ids=["lieux_fr_a1", "directions_fr_a1", "maison_fr_a1"],
+        grammar_points=["il-y-a", "prepositions-lieu", "aller-a-chez", "questions-inversion"],
+        vocabulary_set_ids=["lieux_fr_a1", "directions_fr_a1", "maison_fr_a1", "numerique_fr_a1"],
         lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Utilise il y a pour exprimer l'existence : Il y a une boulangerie près d'ici",

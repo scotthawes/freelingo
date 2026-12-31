@@ -413,7 +413,7 @@ export default function ConjugationPage() {
       }
       const nextStage: AidStage = stage === 0 ? 1 : 2
       setStage(nextStage)
-      if (nextStage >= 1 && !stemHintText) void fetchAidMaterial(prompt)
+      if (nextStage === 2 && options.length === 0) void fetchAidMaterial(prompt)
       setAnswer('')
     } catch {
       setFailed(true)

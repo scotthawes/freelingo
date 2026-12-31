@@ -409,6 +409,79 @@ class TestBuildPreviousLessonsSummary:
         assert "common traps listed: haben instead of sein" in summary
         assert "Vocabulary already introduced in this unit: die Reise, buchen" in summary
 
+    def test_includes_performance_tally_and_failed_exercises(self):
+        from app.services.lesson_generator import build_previous_lessons_summary
+
+        summary = build_previous_lessons_summary(
+            [
+                {
+                    "title": "Past tenses — Lesson 1",
+                    "lesson_type": "grammar",
+                    "content": {
+                        "explanation": {"text": "Two past tenses.", "examples": []},
+                        "vocabulary": [],
+                    },
+                    "exercise_results": [
+                        {
+                            "exercise_type": "multiple_choice",
+                            "question": "Which sentence paints the background?",
+                            "user_answer": "It was raining.",
+                            "correct_answer": "It was raining.",
+                            "score": 1,
+                        },
+                        {
+                            "exercise_type": "fill_blank",
+                            "question": "nous ___ a la mer (aller)",
+                            "user_answer": "Somme alle",
+                            "correct_answer": "allions",
+                            "score": 0,
+                        },
+                        {
+                            "exercise_type": "free_write",
+                            "question": "Write about a trip",
+                            "user_answer": "I cant",
+                            "correct_answer": "model answer",
+                            "score": 0,
+                        },
+                    ],
+                }
+            ]
+        )
+
+        assert "student performance: 1/3 exercises fully correct" in summary
+        assert (
+            "recognition (multiple_choice/listening): 1/1 correct; "
+            "production (fill_blank/free_write/pronunciation): 0/2 correct" in summary
+        )
+        assert 'answered="Somme alle" correct="allions"' in summary
+        assert 'answered="I cant"' in summary
+
+    def test_performance_tally_all_correct_has_no_failures(self):
+        from app.services.lesson_generator import build_previous_lessons_summary
+
+        summary = build_previous_lessons_summary(
+            [
+                {
+                    "title": "Lesson 1",
+                    "lesson_type": "grammar",
+                    "content": {"explanation": {"text": "x", "examples": []}},
+                    "exercise_results": [
+                        {
+                            "exercise_type": "fill_blank",
+                            "question": "q",
+                            "user_answer": "a",
+                            "correct_answer": "a",
+                            "score": 1,
+                        }
+                    ],
+                }
+            ]
+        )
+
+        assert "student performance: 1/1 exercises fully correct" in summary
+        assert "production (fill_blank/free_write/pronunciation): 1/1 correct" in summary
+        assert "failed exercise" not in summary
+
     def test_caps_lessons_sentences_and_deduplicates_vocabulary(self):
         from app.services.lesson_generator import (
             PREVIOUS_LESSONS_LIMIT,

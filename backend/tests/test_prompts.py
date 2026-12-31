@@ -381,6 +381,36 @@ def test_lesson_generation_prompt_uses_target_language_and_schema() -> None:
     assert "partitive-articles, present-tense" in prompt
 
 
+def test_lesson_generation_prompt_encodes_adaptive_scaffolding_rules() -> None:
+    prompt = build_lesson_generation_prompt(
+        cefr_level="A2",
+        target_language_name="French",
+        lesson_type="grammar",
+        topic="past tenses",
+        unit_id="a2-past",
+        grammar_points="passe compose",
+        vocabulary_set_ids="travel",
+        week=1,
+        day=1,
+        valid_slugs="passe-compose",
+        native_language_name="English",
+    )
+
+    # Scaffolded explanation bounds (rule 13).
+    assert "at most 700 characters" in prompt
+    assert "at most 900 characters" in prompt
+    # Concept-first exercise sequence, not pattern matching (rule 14).
+    assert "EXERCISES TEACH, THEY DO NOT EXAMINE" in prompt
+    assert "CONCEPT CHECK" in prompt
+    assert "MEANING SORT" in prompt
+    assert "bare time-marker giveaway" in prompt
+    # Performance adaptation and aid fading (rules 15-16).
+    assert "ADAPT TO RECORDED STUDENT PERFORMANCE" in prompt
+    assert "AID FADING GATE" in prompt
+    assert "options = []" in prompt
+    assert "TAPPABLE SENTENCE STARTERS" in prompt
+
+
 @pytest.mark.parametrize("language", sorted(SUPPORTED_TARGET_LANGUAGES))
 def test_lesson_prompts_can_include_language_overlay(language) -> None:
     overlay = get_language_prompt_overlay(language)

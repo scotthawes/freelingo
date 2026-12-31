@@ -1834,7 +1834,8 @@
     "empty": "Ingen fejl registreret endnu — gennemfør en lektionsøvelse, så vises dine fejl her.",
     "yourAnswer": "Dit svar",
     "correctAnswer": "Korrekt svar",
-    "loadError": "Kunne ikke indlæse dine fejl. Prøv igen."
+    "loadError": "Kunne ikke indlæse dine fejl. Prøv igen.",
+    "retry": "Prøv igen"
   },
   "conversation": {
     "title": "Samtale",

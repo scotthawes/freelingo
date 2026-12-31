@@ -493,6 +493,18 @@ function LessonContent() {
   useEffect(() => {
     setLessonStep(0)
   }, [id])
+
+  // Deep-link from the error notebook's Retry button: open on Exercise step.
+  useEffect(() => {
+    try {
+      if (sessionStorage.getItem('freelingo-lesson-step') === '1') {
+        setLessonStep(1)
+        sessionStorage.removeItem('freelingo-lesson-step')
+      }
+    } catch {
+      // storage unavailable (private mode): fall through to the Learn step
+    }
+  }, [])
   const [
     loadingExerciseNativeExplanationId,
     setLoadingExerciseNativeExplanationId,

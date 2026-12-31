@@ -1834,7 +1834,8 @@
     "empty": "Nessun errore registrato — completa un esercizio di lezione e i tuoi errori appariranno qui.",
     "yourAnswer": "La tua risposta",
     "correctAnswer": "Risposta corretta",
-    "loadError": "Impossibile caricare i tuoi errori. Riprova."
+    "loadError": "Impossibile caricare i tuoi errori. Riprova.",
+    "retry": "Riprova"
   },
   "conversation": {
     "title": "Conversazione",

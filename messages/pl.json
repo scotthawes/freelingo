@@ -1834,7 +1834,8 @@
     "empty": "Nie zapisano jeszcze błędów — ukończ ćwiczenie z lekcji, a Twoje błędy pojawią się tutaj.",
     "yourAnswer": "Twoja odpowiedź",
     "correctAnswer": "Prawidłowa odpowiedź",
-    "loadError": "Nie udało się wczytać Twoich błędów. Spróbuj ponownie."
+    "loadError": "Nie udało się wczytać Twoich błędów. Spróbuj ponownie.",
+    "retry": "Spróbuj ponownie"
   },
   "conversation": {
     "title": "Rozmowa",

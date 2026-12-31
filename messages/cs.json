@@ -1834,7 +1834,8 @@
     "empty": "Zatím žádné zaznamenané chyby — dokonči cvičení v lekci a tvoje chyby se objeví zde.",
     "yourAnswer": "Tvoje odpověď",
     "correctAnswer": "Správná odpověď",
-    "loadError": "Vaše chyby se nepodařilo načíst. Zkuste to prosím znovu."
+    "loadError": "Vaše chyby se nepodařilo načíst. Zkuste to prosím znovu.",
+    "retry": "Zkusit znovu"
   },
   "conversation": {
     "title": "Konverzace",

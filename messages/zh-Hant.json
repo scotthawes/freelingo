@@ -1834,7 +1834,8 @@
     "empty": "尚未記錄錯誤 — 完成一節課的練習後，你的錯誤將顯示在這裡。",
     "yourAnswer": "你的答案",
     "correctAnswer": "正確答案",
-    "loadError": "無法載入你的錯誤。請重試。"
+    "loadError": "無法載入你的錯誤。請重試。",
+    "retry": "再試一次"
   },
   "conversation": {
     "title": "對話",

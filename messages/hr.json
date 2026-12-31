@@ -1834,7 +1834,8 @@
     "empty": "Još nema zabilježenih pogrešaka — završi vježbu lekcije i tvoje će se pogreške pojaviti ovdje.",
     "yourAnswer": "Tvoj odgovor",
     "correctAnswer": "Točan odgovor",
-    "loadError": "Nije moguće učitati tvoje pogreške. Pokušaj ponovno."
+    "loadError": "Nije moguće učitati tvoje pogreške. Pokušaj ponovno.",
+    "retry": "Pokušaj ponovno"
   },
   "conversation": {
     "title": "Razgovor",

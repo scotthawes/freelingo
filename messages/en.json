@@ -1834,7 +1834,8 @@
     "empty": "No mistakes recorded yet — complete a lesson exercise and anything you miss will appear here.",
     "yourAnswer": "Your answer",
     "correctAnswer": "Correct answer",
-    "loadError": "Could not load your errors. Please try again."
+    "loadError": "Could not load your errors. Please try again.",
+    "retry": "Try again"
   },
   "conversation": {
     "title": "Conversation",

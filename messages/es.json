@@ -1834,7 +1834,8 @@
     "empty": "Aún no hay errores guardados: completa un ejercicio de lección y tus errores aparecerán aquí.",
     "yourAnswer": "Tu respuesta",
     "correctAnswer": "Respuesta correcta",
-    "loadError": "No se pudieron cargar tus errores. Inténtalo de nuevo."
+    "loadError": "No se pudieron cargar tus errores. Inténtalo de nuevo.",
+    "retry": "Intentar de nuevo"
   },
   "conversation": {
     "title": "Conversación",

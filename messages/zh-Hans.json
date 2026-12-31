@@ -1834,7 +1834,8 @@
     "empty": "尚未记录错误 — 完成一节课的练习后，你的错误将显示在这里。",
     "yourAnswer": "你的答案",
     "correctAnswer": "正确答案",
-    "loadError": "无法加载你的错误。请重试。"
+    "loadError": "无法加载你的错误。请重试。",
+    "retry": "再试一次"
   },
   "conversation": {
     "title": "对话",

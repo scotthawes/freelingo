@@ -1834,7 +1834,8 @@
     "empty": "Henüz kaydedilmiş hata yok — bir ders alıştırmasını tamamla, hataların burada görünsün.",
     "yourAnswer": "Cevabın",
     "correctAnswer": "Doğru cevap",
-    "loadError": "Hataların yüklenemedi. Lütfen tekrar dene."
+    "loadError": "Hataların yüklenemedi. Lütfen tekrar dene.",
+    "retry": "Tekrar dene"
   },
   "conversation": {
     "title": "Konuşma",

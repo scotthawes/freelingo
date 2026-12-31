@@ -1834,7 +1834,8 @@
     "empty": "Ei vielä tallennettuja virheitä — suorita oppitunnin harjoitus, niin virheesi näkyvät täällä.",
     "yourAnswer": "Vastauksesi",
     "correctAnswer": "Oikea vastaus",
-    "loadError": "Virheitäsi ei voitu ladata. Yritä uudelleen."
+    "loadError": "Virheitäsi ei voitu ladata. Yritä uudelleen.",
+    "retry": "Yritä uudelleen"
   },
   "conversation": {
     "title": "Keskustelu",

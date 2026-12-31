@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/navigation'
 import { useTranslations } from 'next-intl'
 import { apiFetch } from '@/lib/api'
 import { TargetLanguageText } from '@/components/TargetLanguageText'
@@ -23,6 +24,22 @@ interface ErrorEntry {
 
 export default function ErrorsPage() {
   const t = useTranslations('errors')
+  const router = useRouter()
+  const [resettingId, setResettingId] = useState<number | null>(null)
+
+  const retryEntry = async (entry: ErrorEntry) => {
+    setResettingId(entry.exercise_id)
+    try {
+      const res = await apiFetch(`/api/lessons/exercises/${entry.exercise_id}/reset`, {
+        method: 'POST',
+      })
+      if (!res.ok) throw new Error(`${res.status}`)
+      sessionStorage.setItem('freelingo-lesson-step', '1')
+      router.push(`/lesson/${entry.lesson_id}`)
+    } catch {
+      setResettingId(null)
+    }
+  }
   const activeLanguage = useLanguageStore((state) => state.activeLanguage)
   const [entries, setEntries] = useState<ErrorEntry[] | null>(null)
   const [failed, setFailed] = useState(false)
@@ -104,6 +121,14 @@ export default function ErrorsPage() {
               {entry.explanation}
             </p>
           )}
+          <button
+            type="button"
+            disabled={resettingId === entry.exercise_id}
+            onClick={() => retryEntry(entry)}
+            className="fl-btn-brand fl-btn-compact rounded-full disabled:opacity-50"
+          >
+            {t('retry')}
+          </button>
         </article>
       ))}
     </div>

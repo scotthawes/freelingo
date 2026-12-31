@@ -450,6 +450,31 @@ async def list_my_errors(
     ]
 
 
+@router.post("/exercises/{exercise_id}/reset", response_model=ExerciseResponse)
+async def reset_exercise(
+    exercise_id: int,
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+) -> ExerciseResponse:
+    """Clear a previous attempt so the learner can retry the exercise.
+
+    Used by the error notebook: retrying (and getting it right) removes the
+    exercise from the notebook, which lists only score < 1 attempts.
+    """
+    exercise = await db.get(Exercise, exercise_id)
+    if exercise is None:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Exercise not found")
+    await _get_lesson_for_user(exercise.lesson_id, current_user.id, db)
+    exercise.user_answer = None
+    exercise.score = None
+    exercise.feedback = None
+    exercise.corrections = None
+    exercise.answered_at = None
+    await db.commit()
+    await db.refresh(exercise)
+    return ExerciseResponse.model_validate(exercise)
+
+
 @router.get("/{lesson_id}", response_model=LessonDetailResponse)
 @limiter.limit("60/minute")
 async def get_lesson(

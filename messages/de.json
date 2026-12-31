@@ -1834,7 +1834,8 @@
     "empty": "Noch keine Fehler gespeichert — absolviere eine Lektionsübung, und deine Fehler erscheinen hier.",
     "yourAnswer": "Deine Antwort",
     "correctAnswer": "Richtige Antwort",
-    "loadError": "Deine Fehler konnten nicht geladen werden. Bitte erneut versuchen."
+    "loadError": "Deine Fehler konnten nicht geladen werden. Bitte erneut versuchen.",
+    "retry": "Erneut versuchen"
   },
   "conversation": {
     "title": "Gespräch",

@@ -1834,7 +1834,8 @@
     "empty": "Încă nu sunt erori salvate — finalizează un exercițiu de lecție și greșelile tale vor apărea aici.",
     "yourAnswer": "Răspunsul tău",
     "correctAnswer": "Răspuns corect",
-    "loadError": "Greșelile tale nu au putut fi încărcate. Încearcă din nou."
+    "loadError": "Greșelile tale nu au putut fi încărcate. Încearcă din nou.",
+    "retry": "Încearcă din nou"
   },
   "conversation": {
     "title": "Conversație",

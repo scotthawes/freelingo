@@ -1834,7 +1834,8 @@
     "empty": "Pas encore d'erreurs enregistrées — termine un exercice de leçon et tes erreurs apparaîtront ici.",
     "yourAnswer": "Ta réponse",
     "correctAnswer": "Bonne réponse",
-    "loadError": "Impossible de charger tes erreurs. Réessaie."
+    "loadError": "Impossible de charger tes erreurs. Réessaie.",
+    "retry": "Réessayer"
   },
   "conversation": {
     "title": "Conversation",

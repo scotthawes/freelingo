@@ -1834,7 +1834,8 @@
     "empty": "Inga misstag sparade ännu — slutför en lektionsövning så visas dina fel här.",
     "yourAnswer": "Ditt svar",
     "correctAnswer": "Rätt svar",
-    "loadError": "Kunde inte ladda dina fel. Försök igen."
+    "loadError": "Kunde inte ladda dina fel. Försök igen.",
+    "retry": "Försök igen"
   },
   "conversation": {
     "title": "Samtal",

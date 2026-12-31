@@ -1834,7 +1834,8 @@
     "empty": "Ainda sem erros registados — conclui um exercício de lição e os teus erros aparecerão aqui.",
     "yourAnswer": "A tua resposta",
     "correctAnswer": "Resposta correta",
-    "loadError": "Não foi possível carregar os teus erros. Tenta novamente."
+    "loadError": "Não foi possível carregar os teus erros. Tenta novamente.",
+    "retry": "Tentar novamente"
   },
   "conversation": {
     "title": "Conversa",

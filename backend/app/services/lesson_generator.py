@@ -36,6 +36,8 @@ PREVIOUS_LESSON_WORDS = 6
 PREVIOUS_LESSON_TRAPS = 2
 PREVIOUS_LESSON_FOCUS_CHARS = 140
 PREVIOUS_LESSON_TEXT_CHARS = 120
+PREVIOUS_LESSON_FAILURES = 4
+PREVIOUS_LESSON_FAILURE_CHARS = 160
 UNIT_VOCABULARY_LIMIT = 40
 
 
@@ -116,6 +118,35 @@ def build_previous_lessons_summary(previous_lessons: list[dict[str, Any]]) -> st
         ][:PREVIOUS_LESSON_TRAPS]
         if traps:
             lines.append(f"  common traps listed: {' | '.join(traps)}")
+
+        # Student performance on this lesson's exercises, so the generator can
+        # adapt: concept understood but forms failed needs guided form practice,
+        # not a re-teach and not an unsupported free-write.
+        results = [
+            result
+            for result in _as_list(previous.get("exercise_results"))
+            if isinstance(result, dict) and result.get("score") is not None
+        ]
+        if results:
+            correct = sum(1 for result in results if float(result["score"]) >= 1)
+            lines.append(
+                f"  student performance: {correct}/{len(results)} exercises fully correct"
+            )
+            failures = []
+            for result in results:
+                if float(result["score"]) >= 1:
+                    continue
+                failures.append(
+                    _compact(
+                        f'{result.get("exercise_type")}: '
+                        f'question="{result.get("question")}" '
+                        f'answered="{result.get("user_answer")}" '
+                        f'correct="{result.get("correct_answer")}"',
+                        PREVIOUS_LESSON_FAILURE_CHARS,
+                    )
+                )
+            for failure in failures[:PREVIOUS_LESSON_FAILURES]:
+                lines.append(f"  failed exercise: {failure}")
 
         entries.append("\n".join(lines))
 

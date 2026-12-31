@@ -254,6 +254,24 @@ STRICT CONSTRAINTS:
       restate the grammar rule.
     - Sequence matters: the exercises array order MUST follow a→f as far as the
       lesson type allows; do not open with gap-fills.
+15. ADAPT TO RECORDED STUDENT PERFORMANCE — if the ALREADY GENERATED LESSONS block
+    lists "student performance" and "failed exercise" lines, diagnose the pattern
+    and change this lesson's shape accordingly (do not just continue the syllabus):
+    - Concept items correct but form-production items (fill_blank, free_write)
+      failed: the idea landed, the morphology did not. Keep the concept check to a
+      single quick item, spend the lesson on GUIDED form practice: paradigm
+      reminder in key_points, word-bank fill_blanks, sentence-frame personalisation,
+      error-spotting on the exact forms the student got wrong (new sentences).
+      NO unsupported free_write — at most a very short one with sentence starters
+      and a word bank. Do not re-teach the whole concept from scratch.
+    - Concept items also failed: re-teach the concept from a different angle with
+      new examples/situations, keep meaning-sort before any form production, and
+      make the first production items recognition-level (multiple_choice), not
+      typed recall.
+    - Everything correct: raise the demand — less scaffolding, longer production,
+      free_write without starters.
+    - Use the student's actual wrong answers: target the same forms/persons/verbs
+      in new sentences so the weakness is practised, not merely avoided.
 
 {question_translation_rules}
 

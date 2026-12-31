@@ -276,10 +276,45 @@ async def get_today_lessons(
     # Sibling lessons already generated for each unit, ordered as the student worked through them.
     # Passed to the generator so a new lesson does not repeat what the unit already covered.
     lessons_by_unit: dict[str, list[dict]] = defaultdict(list)
+    # Per-lesson exercise performance, fed to the generator so the next lesson
+    # can adapt (concept understood but forms failed -> guided form practice).
+    exercise_results_by_lesson: dict[int, list[dict]] = defaultdict(list)
+    _lesson_ids = [lsn.id for lsn in all_lessons]
+    if _lesson_ids:
+        _results = (
+            await db.execute(
+                select(
+                    Exercise.lesson_id,
+                    Exercise.exercise_type,
+                    Exercise.question,
+                    Exercise.user_answer,
+                    Exercise.correct_answer,
+                    Exercise.score,
+                ).where(
+                    Exercise.lesson_id.in_(_lesson_ids),
+                    Exercise.score.is_not(None),
+                )
+            )
+        ).all()
+        for _lid, _etype, _question, _answer, _correct, _score in _results:
+            exercise_results_by_lesson[_lid].append(
+                {
+                    "exercise_type": _etype,
+                    "question": _question,
+                    "user_answer": _answer,
+                    "correct_answer": _correct,
+                    "score": _score,
+                }
+            )
     for lsn in sorted(all_lessons, key=lambda item: (item.week_number, item.day_number, item.id)):
         if lsn.unit_id:
             lessons_by_unit[lsn.unit_id].append(
-                {"title": lsn.title, "lesson_type": lsn.lesson_type, "content": lsn.content}
+                {
+                    "title": lsn.title,
+                    "lesson_type": lsn.lesson_type,
+                    "content": lsn.content,
+                    "exercise_results": exercise_results_by_lesson.get(lsn.id, []),
+                }
             )
 
     today_lessons = []
@@ -391,6 +426,7 @@ async def get_today_lessons(
                         "title": lesson.title,
                         "lesson_type": lesson.lesson_type,
                         "content": lesson.content,
+                        "exercise_results": [],
                     }
                 )
 

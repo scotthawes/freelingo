@@ -2805,6 +2805,9 @@
     "goalFocused": "Zaměřená relace z vaší lekce — cvičení použije pouze tento cíl.",
     "goalAutoTenses": "Všechny časy",
     "stemHint": "kmen: {stem}- + koncovka",
-    "mcqTypedNow": "To je tvar — teď ho napiš."
+    "mcqTypedNow": "To je tvar — teď ho napiš.",
+    "grammarLink": "Zopakovat gramatiku",
+    "tableLink": "Tabulka časování",
+    "backToDrill": "Zpět ke cvičení"
   }
 }

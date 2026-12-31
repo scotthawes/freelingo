@@ -2805,6 +2805,9 @@
     "goalFocused": "レッスンからの集中セッションです。ドリルではこの目標のみを使います。",
     "goalAutoTenses": "すべての時制",
     "stemHint": "語幹: {stem}- + 語尾",
-    "mcqTypedNow": "その形です。次に入力してください。"
+    "mcqTypedNow": "その形です。次に入力してください。",
+    "grammarLink": "文法を復習",
+    "tableLink": "活用表",
+    "backToDrill": "練習に戻る"
   }
 }

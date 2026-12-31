@@ -2805,6 +2805,9 @@
     "goalFocused": "Skupiona sesja z Twojej lekcji — ćwiczenie użyje tylko tego celu.",
     "goalAutoTenses": "Wszystkie czasy",
     "stemHint": "temat: {stem}- + końcówka",
-    "mcqTypedNow": "To jest forma — teraz ją wpisz."
+    "mcqTypedNow": "To jest forma — teraz ją wpisz.",
+    "grammarLink": "Powtórz gramatykę",
+    "tableLink": "Tabela koniugacji",
+    "backToDrill": "Wróć do ćwiczenia"
   }
 }

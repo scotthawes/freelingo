@@ -2805,6 +2805,9 @@
     "goalFocused": "레슨에서 온 집중 세션입니다. 드릴은 이 목표만 사용합니다.",
     "goalAutoTenses": "모든 시제",
     "stemHint": "어간: {stem}- + 어미",
-    "mcqTypedNow": "그 형태입니다. 이제 입력하세요."
+    "mcqTypedNow": "그 형태입니다. 이제 입력하세요.",
+    "grammarLink": "문법 복습",
+    "tableLink": "활용표",
+    "backToDrill": "연습으로 돌아가기"
   }
 }

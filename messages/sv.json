@@ -2805,6 +2805,9 @@
     "goalFocused": "Fokuserad session från din lektion — övningen använder bara detta mål.",
     "goalAutoTenses": "Alla tider",
     "stemHint": "stam: {stem}- + ändelse",
-    "mcqTypedNow": "Det är formen — skriv den nu."
+    "mcqTypedNow": "Det är formen — skriv den nu.",
+    "grammarLink": "Repetera grammatiken",
+    "tableLink": "Böjningstabell",
+    "backToDrill": "Tillbaka till övningen"
   }
 }

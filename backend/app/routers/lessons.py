@@ -736,6 +736,36 @@ async def check_conjugation(
     }
 
 
+@router.get("/conjugation/table")
+async def conjugation_table(
+    infinitive: str,
+    current_user: User = Depends(get_current_user),
+) -> dict:
+    """Full affirmative conjugation table for one verb (reference view)."""
+    from app.data.conjugation import PERSONS, TENSES, VERBS, conjugate
+
+    if infinitive not in VERBS:
+        raise HTTPException(status_code=404, detail="Unknown verb")
+    rows = []
+    for tense in TENSES:
+        forms = []
+        for person in range(6):
+            if tense == "imperatif" and person not in (1, 3, 4):
+                forms.append(None)
+                continue
+            try:
+                forms.append(conjugate(infinitive, tense, person))
+            except Exception:
+                forms.append(None)
+        rows.append({"tense": tense, "forms": forms})
+    return {
+        "infinitive": infinitive,
+        "reflexive": bool(VERBS[infinitive].get("reflexive")),
+        "persons": PERSONS,
+        "rows": rows,
+    }
+
+
 @router.post("/conjugation/prompt")
 @limiter.limit("60/minute")
 async def conjugation_prompt(

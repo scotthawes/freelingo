@@ -2805,6 +2805,9 @@
     "goalFocused": "Sessione mirata dalla tua lezione: l'esercizio userà solo questo obiettivo.",
     "goalAutoTenses": "Tutti i tempi",
     "stemHint": "radicale: {stem}- + desinenza",
-    "mcqTypedNow": "È la forma giusta — ora scrivila."
+    "mcqTypedNow": "È la forma giusta — ora scrivila.",
+    "grammarLink": "Rivedi la grammatica",
+    "tableLink": "Tabella delle coniugazioni",
+    "backToDrill": "Torna all'esercizio"
   }
 }

@@ -2805,6 +2805,9 @@
     "goalFocused": "Dersinden odaklı oturum — alıştırma yalnızca bu hedefi kullanacak.",
     "goalAutoTenses": "Tüm zamanlar",
     "stemHint": "kök: {stem}- + ek",
-    "mcqTypedNow": "İşte form — şimdi yaz."
+    "mcqTypedNow": "İşte form — şimdi yaz.",
+    "grammarLink": "Dil bilgisini tekrarla",
+    "tableLink": "Çekim tablosu",
+    "backToDrill": "Alıştırmaya dön"
   }
 }

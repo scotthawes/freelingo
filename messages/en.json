@@ -2805,6 +2805,9 @@
     "goalFocused": "Focused session from your lesson — the drill will use only this target.",
     "goalAutoTenses": "All tenses",
     "stemHint": "stem: {stem}- + ending",
-    "mcqTypedNow": "That's the form — now type it."
+    "mcqTypedNow": "That's the form — now type it.",
+    "grammarLink": "Revise the grammar",
+    "tableLink": "Conjugation table",
+    "backToDrill": "Back to conjugation drill"
   }
 }

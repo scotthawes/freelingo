@@ -2805,6 +2805,9 @@
     "goalFocused": "Gerichte sessie uit je les — de oefening gebruikt alleen dit doel.",
     "goalAutoTenses": "Alle tijden",
     "stemHint": "stam: {stem}- + uitgang",
-    "mcqTypedNow": "Dat is de vorm — typ hem nu."
+    "mcqTypedNow": "Dat is de vorm — typ hem nu.",
+    "grammarLink": "Grammatica herhalen",
+    "tableLink": "Vervoegingstabel",
+    "backToDrill": "Terug naar de oefening"
   }
 }

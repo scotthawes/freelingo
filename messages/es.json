@@ -2805,6 +2805,9 @@
     "goalFocused": "Sesión enfocada desde tu lección: el ejercicio usará solo este objetivo.",
     "goalAutoTenses": "Todos los tiempos",
     "stemHint": "raíz: {stem}- + terminación",
-    "mcqTypedNow": "Esa es la forma: ahora escríbela."
+    "mcqTypedNow": "Esa es la forma: ahora escríbela.",
+    "grammarLink": "Repasar la gramática",
+    "tableLink": "Tabla de conjugación",
+    "backToDrill": "Volver al ejercicio"
   }
 }

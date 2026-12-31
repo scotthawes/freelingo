@@ -2805,6 +2805,9 @@
     "goalFocused": "Sesiune direcționată din lecția ta — exercițiul va folosi doar acest obiectiv.",
     "goalAutoTenses": "Toate timpurile",
     "stemHint": "radicală: {stem}- + terminație",
-    "mcqTypedNow": "Asta e forma — acum scrie-o."
+    "mcqTypedNow": "Asta e forma — acum scrie-o.",
+    "grammarLink": "Revedeți gramatica",
+    "tableLink": "Tabel de conjugare",
+    "backToDrill": "Înapoi la exercițiu"
   }
 }

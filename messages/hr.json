@@ -2805,6 +2805,9 @@
     "goalFocused": "Usredotočena sesija iz tvoje lekcije — vježba će koristiti samo ovaj cilj.",
     "goalAutoTenses": "Sva vremena",
     "stemHint": "osnova: {stem}- + nastavak",
-    "mcqTypedNow": "To je oblik — sada ga napiši."
+    "mcqTypedNow": "To je oblik — sada ga napiši.",
+    "grammarLink": "Ponovi gramatiku",
+    "tableLink": "Tablica konjugacije",
+    "backToDrill": "Natrag na vježbu"
   }
 }

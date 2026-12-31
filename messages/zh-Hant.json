@@ -2803,6 +2803,9 @@
     "goalFocused": "來自你的課程的專注會話——練習只使用這個目標。",
     "goalAutoTenses": "所有時態",
     "stemHint": "詞幹：{stem}- + 結尾",
-    "mcqTypedNow": "這就是正確形式——現在輸入它。"
+    "mcqTypedNow": "這就是正確形式——現在輸入它。",
+    "grammarLink": "複習文法",
+    "tableLink": "動詞變位表",
+    "backToDrill": "返回練習"
   }
 }

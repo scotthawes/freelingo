@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl'
 import { apiFetch } from '@/lib/api'
 import { TargetLanguageText } from '@/components/TargetLanguageText'
 import { useLanguageStore } from '@/store/language'
+import Link from 'next/link'
 import { cn } from '@/lib/utils'
 
 const PERSONS = ['je', 'tu', 'il', 'nous', 'vous', 'ils'] as const
@@ -435,6 +436,21 @@ export default function ConjugationPage() {
     )
     .slice(0, 5)
 
+  const GRAMMAR_SLUGS: Partial<Record<Tense, string>> = {
+    present: 'verbes-er-present',
+    imparfait: 'imparfait',
+    passe_compose: 'passe-compose-avoir',
+    futur: 'futur-simple',
+    conditionnel: 'conditionnel-present',
+    subjonctif: 'subjonctif-present',
+    imperatif: 'imperatif-affirmatif',
+    plus_que_parfait: 'plus-que-parfait',
+    futur_anterieur: 'futur-simple',
+    conditionnel_passe: 'conditionnel-passe',
+    subjonctif_passe: 'subjonctif-passe',
+    infinitif_passe: 'passe-compose-avoir',
+  }
+
   const focusWeakness = (entry: MasteryEntry) => {
     setFocusedVerb(entry.infinitive)
     setFocusedTense(entry.tense as Tense)
@@ -507,13 +523,27 @@ export default function ConjugationPage() {
                     <span className="text-fl-muted-2 w-full text-xs">
                       {TENSE_RULES[entry.tense as Tense]}
                     </span>
-                    <button
-                      type="button"
-                      onClick={() => focusWeakness(entry)}
-                      className="fl-btn-text text-sm"
-                    >
-                      {t('practiceThis')}
-                    </button>
+                    <span className="flex flex-wrap items-center gap-x-3">
+                      <Link
+                        href={`/grammar/${GRAMMAR_SLUGS[entry.tense as Tense] ?? ''}`}
+                        className="text-fl-accent text-sm underline-offset-4 hover:underline"
+                      >
+                        {t('grammarLink')}
+                      </Link>
+                      <Link
+                        href={`/conjugation/table?verb=${encodeURIComponent(entry.infinitive)}`}
+                        className="text-fl-accent text-sm underline-offset-4 hover:underline"
+                      >
+                        {t('tableLink')}
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() => focusWeakness(entry)}
+                        className="fl-btn-text text-sm"
+                      >
+                        {t('practiceThis')}
+                      </button>
+                    </span>
                   </div>
                 ))}
               </div>

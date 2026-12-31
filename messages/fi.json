@@ -2805,6 +2805,9 @@
     "goalFocused": "Kohdennettu istunto oppitunnistasi — harjoitus käyttää vain tätä tavoitetta.",
     "goalAutoTenses": "Kaikki aikamuodot",
     "stemHint": "vartalo: {stem}- + pääte",
-    "mcqTypedNow": "Se on muoto — kirjoita se nyt."
+    "mcqTypedNow": "Se on muoto — kirjoita se nyt.",
+    "grammarLink": "Kertaa kielioppi",
+    "tableLink": "Taivutustaulukko",
+    "backToDrill": "Takaisin harjoitukseen"
   }
 }

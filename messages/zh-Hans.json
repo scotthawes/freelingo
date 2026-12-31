@@ -1835,7 +1835,10 @@
     "yourAnswer": "你的答案",
     "correctAnswer": "正确答案",
     "loadError": "无法加载你的错误。请重试。",
-    "retry": "再试一次"
+    "retry": "再试一次",
+    "drill": "在这里练习",
+    "checkAnswer": "检查",
+    "drillError": "无法检查你的答案。请在课程中重试。"
   },
   "conversation": {
     "title": "对话",

@@ -1835,7 +1835,10 @@
     "yourAnswer": "Tvoje odpověď",
     "correctAnswer": "Správná odpověď",
     "loadError": "Vaše chyby se nepodařilo načíst. Zkuste to prosím znovu.",
-    "retry": "Zkusit znovu"
+    "retry": "Zkusit znovu",
+    "drill": "Procvičovat zde",
+    "checkAnswer": "Zkontrolovat",
+    "drillError": "Vaši odpověď se nepodařilo zkontrolovat. Zkuste to prosím znovu v lekci."
   },
   "conversation": {
     "title": "Konverzace",

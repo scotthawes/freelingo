@@ -1835,7 +1835,10 @@
     "yourAnswer": "Tu respuesta",
     "correctAnswer": "Respuesta correcta",
     "loadError": "No se pudieron cargar tus errores. Inténtalo de nuevo.",
-    "retry": "Intentar de nuevo"
+    "retry": "Intentar de nuevo",
+    "drill": "Practicar aquí",
+    "checkAnswer": "Comprobar",
+    "drillError": "No se pudo comprobar tu respuesta. Inténtalo de nuevo en la lección."
   },
   "conversation": {
     "title": "Conversación",

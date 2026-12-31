@@ -1835,7 +1835,10 @@
     "yourAnswer": "Răspunsul tău",
     "correctAnswer": "Răspuns corect",
     "loadError": "Greșelile tale nu au putut fi încărcate. Încearcă din nou.",
-    "retry": "Încearcă din nou"
+    "retry": "Încearcă din nou",
+    "drill": "Exersează aici",
+    "checkAnswer": "Verifică",
+    "drillError": "Nu ți-am putut verifica răspunsul. Încearcă din nou în lecție."
   },
   "conversation": {
     "title": "Conversație",

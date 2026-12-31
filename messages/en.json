@@ -1835,7 +1835,10 @@
     "yourAnswer": "Your answer",
     "correctAnswer": "Correct answer",
     "loadError": "Could not load your errors. Please try again.",
-    "retry": "Try again"
+    "retry": "Try again",
+    "drill": "Practise here",
+    "checkAnswer": "Check",
+    "drillError": "Could not check your answer. Please try again in the lesson."
   },
   "conversation": {
     "title": "Conversation",

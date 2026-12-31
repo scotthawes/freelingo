@@ -1835,7 +1835,10 @@
     "yourAnswer": "Ditt svar",
     "correctAnswer": "Rätt svar",
     "loadError": "Kunde inte ladda dina fel. Försök igen.",
-    "retry": "Försök igen"
+    "retry": "Försök igen",
+    "drill": "Öva här",
+    "checkAnswer": "Kontrollera",
+    "drillError": "Kunde inte kontrollera ditt svar. Försök igen i lektionen."
   },
   "conversation": {
     "title": "Samtal",

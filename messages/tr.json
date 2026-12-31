@@ -1835,7 +1835,10 @@
     "yourAnswer": "Cevabın",
     "correctAnswer": "Doğru cevap",
     "loadError": "Hataların yüklenemedi. Lütfen tekrar dene.",
-    "retry": "Tekrar dene"
+    "retry": "Tekrar dene",
+    "drill": "Burada pratik yap",
+    "checkAnswer": "Kontrol et",
+    "drillError": "Cevabın kontrol edilemedi. Lütfen derste tekrar dene."
   },
   "conversation": {
     "title": "Konuşma",

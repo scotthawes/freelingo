@@ -1835,7 +1835,10 @@
     "yourAnswer": "あなたの回答",
     "correctAnswer": "正しい回答",
     "loadError": "間違いを読み込めませんでした。もう一度お試しください。",
-    "retry": "もう一度試す"
+    "retry": "もう一度試す",
+    "drill": "ここで練習",
+    "checkAnswer": "答え合わせ",
+    "drillError": "回答を確認できませんでした。レッスンでもう一度お試しください。"
   },
   "conversation": {
     "title": "会話",

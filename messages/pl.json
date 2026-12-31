@@ -1835,7 +1835,10 @@
     "yourAnswer": "Twoja odpowiedź",
     "correctAnswer": "Prawidłowa odpowiedź",
     "loadError": "Nie udało się wczytać Twoich błędów. Spróbuj ponownie.",
-    "retry": "Spróbuj ponownie"
+    "retry": "Spróbuj ponownie",
+    "drill": "Ćwicz tutaj",
+    "checkAnswer": "Sprawdź",
+    "drillError": "Nie udało się sprawdzić Twojej odpowiedzi. Spróbuj ponownie w lekcji."
   },
   "conversation": {
     "title": "Rozmowa",

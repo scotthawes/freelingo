@@ -1835,7 +1835,10 @@
     "yourAnswer": "Jouw antwoord",
     "correctAnswer": "Juiste antwoord",
     "loadError": "Je fouten konden niet worden geladen. Probeer het opnieuw.",
-    "retry": "Opnieuw proberen"
+    "retry": "Opnieuw proberen",
+    "drill": "Hier oefenen",
+    "checkAnswer": "Controleren",
+    "drillError": "Je antwoord kon niet worden gecontroleerd. Probeer het opnieuw in de les."
   },
   "conversation": {
     "title": "Gesprek",

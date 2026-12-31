@@ -1835,7 +1835,10 @@
     "yourAnswer": "Tvoj odgovor",
     "correctAnswer": "Točan odgovor",
     "loadError": "Nije moguće učitati tvoje pogreške. Pokušaj ponovno.",
-    "retry": "Pokušaj ponovno"
+    "retry": "Pokušaj ponovno",
+    "drill": "Vježbaj ovdje",
+    "checkAnswer": "Provjeri",
+    "drillError": "Nije moguće provjeriti tvoj odgovor. Pokušaj ponovno u lekciji."
   },
   "conversation": {
     "title": "Razgovor",

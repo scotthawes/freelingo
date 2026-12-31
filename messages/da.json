@@ -1835,7 +1835,10 @@
     "yourAnswer": "Dit svar",
     "correctAnswer": "Korrekt svar",
     "loadError": "Kunne ikke indlæse dine fejl. Prøv igen.",
-    "retry": "Prøv igen"
+    "retry": "Prøv igen",
+    "drill": "Øv her",
+    "checkAnswer": "Kontrollér",
+    "drillError": "Kunne ikke kontrollere dit svar. Prøv igen i lektionen."
   },
   "conversation": {
     "title": "Samtale",

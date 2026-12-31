@@ -1835,7 +1835,10 @@
     "yourAnswer": "Vastauksesi",
     "correctAnswer": "Oikea vastaus",
     "loadError": "Virheitäsi ei voitu ladata. Yritä uudelleen.",
-    "retry": "Yritä uudelleen"
+    "retry": "Yritä uudelleen",
+    "drill": "Harjoittele täällä",
+    "checkAnswer": "Tarkista",
+    "drillError": "Vastaustasi ei voitu tarkistaa. Yritä uudelleen oppitunnilla."
   },
   "conversation": {
     "title": "Keskustelu",

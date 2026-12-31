@@ -440,6 +440,7 @@ async def list_my_errors(
             "unit_id": unit_id,
             "exercise_type": exercise.exercise_type,
             "question": exercise.question,
+            "options": exercise.options,
             "user_answer": exercise.user_answer,
             "correct_answer": exercise.correct_answer,
             "score": float(exercise.score) if exercise.score is not None else None,

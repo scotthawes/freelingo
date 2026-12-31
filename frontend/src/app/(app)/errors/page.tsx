@@ -15,6 +15,7 @@ interface ErrorEntry {
   unit_id: string | null
   exercise_type: string
   question: string
+  options: string[] | null
   user_answer: string | null
   correct_answer: string
   score: number | null
@@ -26,6 +27,43 @@ export default function ErrorsPage() {
   const t = useTranslations('errors')
   const router = useRouter()
   const [resettingId, setResettingId] = useState<number | null>(null)
+  const [drillFor, setDrillFor] = useState<number | null>(null)
+  const [drillAnswer, setDrillAnswer] = useState('')
+  const [drillFeedback, setDrillFeedback] = useState<Record<number, string>>({})
+  const [drillingId, setDrillingId] = useState<number | null>(null)
+
+  const submitDrill = async (entry: ErrorEntry, answer: string) => {
+    setDrillingId(entry.exercise_id)
+    try {
+      await apiFetch(`/api/lessons/exercises/${entry.exercise_id}/reset`, {
+        method: 'POST',
+      })
+      const res = await apiFetch(`/api/lessons/exercises/${entry.exercise_id}/answer`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ answer }),
+      })
+      if (!res.ok) throw new Error(`${res.status}`)
+      const data = (await res.json()) as { score: number; feedback?: string | null }
+      if (data.score >= 1) {
+        // Retired: correct production removes it from the notebook.
+        setEntries((prev) => prev?.filter((e) => e.exercise_id !== entry.exercise_id) ?? prev)
+        setDrillFor(null)
+      } else {
+        setDrillFeedback((prev) => ({
+          ...prev,
+          [entry.exercise_id]: data.feedback ?? '',
+        }))
+      }
+    } catch {
+      setDrillFeedback((prev) => ({
+        ...prev,
+        [entry.exercise_id]: t('drillError'),
+      }))
+    } finally {
+      setDrillingId(null)
+    }
+  }
 
   const retryEntry = async (entry: ErrorEntry) => {
     setResettingId(entry.exercise_id)
@@ -121,14 +159,72 @@ export default function ErrorsPage() {
               {entry.explanation}
             </p>
           )}
-          <button
-            type="button"
-            disabled={resettingId === entry.exercise_id}
-            onClick={() => retryEntry(entry)}
-            className="fl-btn-brand fl-btn-compact rounded-full disabled:opacity-50"
-          >
-            {t('retry')}
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              disabled={resettingId === entry.exercise_id}
+              onClick={() => retryEntry(entry)}
+              className="fl-btn-secondary fl-btn-compact rounded-full disabled:opacity-50"
+            >
+              {t('retry')}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setDrillFor(drillFor === entry.exercise_id ? null : entry.exercise_id)
+                setDrillAnswer('')
+              }}
+              className="fl-btn-brand fl-btn-compact rounded-full"
+            >
+              {t('drill')}
+            </button>
+          </div>
+          {drillFor === entry.exercise_id && (
+            <div className="border-fl-border bg-fl-bg space-y-2 rounded-lg border p-3">
+              {entry.options && entry.options.length > 0 ? (
+                <div className="flex flex-wrap gap-1.5">
+                  {entry.options.map((option) => (
+                    <button
+                      key={option}
+                      type="button"
+                      disabled={drillingId === entry.exercise_id}
+                      onClick={() => submitDrill(entry, option)}
+                      className="border-fl-border bg-fl-surface-2 rounded-full border px-3 py-1 text-sm disabled:opacity-50"
+                    >
+                      {option}
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <div className="flex gap-2">
+                  <input
+                    value={drillAnswer}
+                    onChange={(event) => setDrillAnswer(event.target.value)}
+                    onKeyDown={(event) => {
+                      if (event.key === 'Enter' && drillAnswer.trim()) {
+                        submitDrill(entry, drillAnswer.trim())
+                      }
+                    }}
+                    className="border-fl-border bg-fl-surface text-fl-fg min-w-0 flex-1 rounded-lg border px-3 py-2"
+                    aria-label={t('yourAnswer')}
+                  />
+                  <button
+                    type="button"
+                    disabled={!drillAnswer.trim() || drillingId === entry.exercise_id}
+                    onClick={() => submitDrill(entry, drillAnswer.trim())}
+                    className="fl-btn-brand fl-btn-compact shrink-0 rounded-full disabled:opacity-50"
+                  >
+                    {t('checkAnswer')}
+                  </button>
+                </div>
+              )}
+              {drillFeedback[entry.exercise_id] && (
+                <p className="text-fl-muted-1 text-sm">
+                  {drillFeedback[entry.exercise_id]}
+                </p>
+              )}
+            </div>
+          )}
         </article>
       ))}
     </div>

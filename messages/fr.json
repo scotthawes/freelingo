@@ -1835,7 +1835,10 @@
     "yourAnswer": "Ta réponse",
     "correctAnswer": "Bonne réponse",
     "loadError": "Impossible de charger tes erreurs. Réessaie.",
-    "retry": "Réessayer"
+    "retry": "Réessayer",
+    "drill": "S'entraîner ici",
+    "checkAnswer": "Vérifier",
+    "drillError": "Impossible de vérifier ta réponse. Réessaie dans la leçon."
   },
   "conversation": {
     "title": "Conversation",

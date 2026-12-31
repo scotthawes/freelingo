@@ -1835,7 +1835,10 @@
     "yourAnswer": "내 답변",
     "correctAnswer": "정답",
     "loadError": "실수를 불러올 수 없습니다. 다시 시도해 주세요.",
-    "retry": "다시 시도"
+    "retry": "다시 시도",
+    "drill": "여기서 연습하기",
+    "checkAnswer": "확인",
+    "drillError": "답안을 확인할 수 없습니다. 레슨에서 다시 시도해 주세요."
   },
   "conversation": {
     "title": "대화",

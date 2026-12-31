@@ -28,6 +28,7 @@ import {
   useFlashcardScope,
 } from '@/components/flashcards/FlashcardBoundary'
 import { FlashcardActions } from '@/components/flashcards/FlashcardActions'
+import { FlashcardPrototypes } from '@/components/flashcards/FlashcardPrototypes'
 import { PremiumResultOffer } from '@/components/billing/PremiumResultOffer'
 import {
   BackPreference,
@@ -48,6 +49,21 @@ const isNewCard = (card: Flashcard) =>
   card.interval === 0 && card.repetitions === 0
 
 export default function FlashcardsPage() {
+  // THROWAWAY PROTOTYPE: ?variant=A|B|C swaps the review UI (see
+  // FlashcardPrototypes). Remove this branch once a variant is chosen.
+  const [variant, setVariant] = useState<string | null>(null)
+  useEffect(() => {
+    const value = new URLSearchParams(window.location.search).get('variant')
+    if (value) setVariant(value)
+  }, [])
+  useEffect(() => {
+    const onPop = () => {
+      setVariant(new URLSearchParams(window.location.search).get('variant'))
+    }
+    window.addEventListener('popstate', onPop)
+    return () => window.removeEventListener('popstate', onPop)
+  }, [])
+  if (variant) return <FlashcardPrototypes variant={variant} />
   return (
     <FlashcardBoundary>
       {(code) => <FlashcardsContent targetLanguageCode={code} />}

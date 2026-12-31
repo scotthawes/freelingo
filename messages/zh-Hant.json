@@ -587,7 +587,8 @@
     "feedback": "意見回饋",
     "reviews": "使用者評價",
     "writeReview": "撰寫評價",
-    "switchLanguage": "切換語言"
+    "switchLanguage": "切換語言",
+    "myErrors": "我的錯誤"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "首頁"
   },
   "errors": {
-    "notFound": "找不到網頁",
-    "serverError": "出了點問題",
-    "unauthorized": "請先登入",
-    "backHome": "返回首頁"
+    "title": "我的錯誤",
+    "empty": "尚未記錄錯誤 — 完成一節課的練習後，你的錯誤將顯示在這裡。",
+    "yourAnswer": "你的答案",
+    "correctAnswer": "正確答案",
+    "loadError": "無法載入你的錯誤。請重試。"
   },
   "conversation": {
     "title": "對話",

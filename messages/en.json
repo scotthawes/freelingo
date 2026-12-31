@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Reviews",
     "writeReview": "Write a review",
-    "switchLanguage": "Switch language"
+    "switchLanguage": "Switch language",
+    "myErrors": "My errors"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Home"
   },
   "errors": {
-    "notFound": "Page not found",
-    "serverError": "Something went wrong",
-    "unauthorized": "Please log in",
-    "backHome": "Back to home"
+    "title": "My errors",
+    "empty": "No mistakes recorded yet — complete a lesson exercise and anything you miss will appear here.",
+    "yourAnswer": "Your answer",
+    "correctAnswer": "Correct answer",
+    "loadError": "Could not load your errors. Please try again."
   },
   "conversation": {
     "title": "Conversation",

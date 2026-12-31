@@ -587,7 +587,8 @@
     "feedback": "Geri Bildirim",
     "reviews": "Yorumlar",
     "writeReview": "Yorum yaz",
-    "switchLanguage": "Dil değiştir"
+    "switchLanguage": "Dil değiştir",
+    "myErrors": "Hatalarım"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Ana sayfa"
   },
   "errors": {
-    "notFound": "Sayfa bulunamadı",
-    "serverError": "Bir şeyler ters gitti",
-    "unauthorized": "Lütfen giriş yapın",
-    "backHome": "Ana sayfaya dön"
+    "title": "Hatalarım",
+    "empty": "Henüz kaydedilmiş hata yok — bir ders alıştırmasını tamamla, hataların burada görünsün.",
+    "yourAnswer": "Cevabın",
+    "correctAnswer": "Doğru cevap",
+    "loadError": "Hataların yüklenemedi. Lütfen tekrar dene."
   },
   "conversation": {
     "title": "Konuşma",

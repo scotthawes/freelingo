@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Omdömen",
     "writeReview": "Skriv ett omdöme",
-    "switchLanguage": "Byt språk"
+    "switchLanguage": "Byt språk",
+    "myErrors": "Mina fel"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Hem"
   },
   "errors": {
-    "notFound": "Sidan hittades inte",
-    "serverError": "Något gick fel",
-    "unauthorized": "Logga in",
-    "backHome": "Tillbaka till startsidan"
+    "title": "Mina fel",
+    "empty": "Inga misstag sparade ännu — slutför en lektionsövning så visas dina fel här.",
+    "yourAnswer": "Ditt svar",
+    "correctAnswer": "Rätt svar",
+    "loadError": "Kunde inte ladda dina fel. Försök igen."
   },
   "conversation": {
     "title": "Samtal",

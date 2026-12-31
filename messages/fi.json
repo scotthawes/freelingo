@@ -587,7 +587,8 @@
     "feedback": "Palaute",
     "reviews": "Arvostelut",
     "writeReview": "Kirjoita arvostelu",
-    "switchLanguage": "Vaihda kieli"
+    "switchLanguage": "Vaihda kieli",
+    "myErrors": "Virheeni"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Etusivu"
   },
   "errors": {
-    "notFound": "Sivua ei löytynyt",
-    "serverError": "Jokin meni pieleen",
-    "unauthorized": "Kirjaudu sisään",
-    "backHome": "Takaisin etusivulle"
+    "title": "Virheeni",
+    "empty": "Ei vielä tallennettuja virheitä — suorita oppitunnin harjoitus, niin virheesi näkyvät täällä.",
+    "yourAnswer": "Vastauksesi",
+    "correctAnswer": "Oikea vastaus",
+    "loadError": "Virheitäsi ei voitu ladata. Yritä uudelleen."
   },
   "conversation": {
     "title": "Keskustelu",

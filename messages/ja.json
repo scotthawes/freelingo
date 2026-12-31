@@ -587,7 +587,8 @@
     "feedback": "フィードバック",
     "reviews": "レビュー",
     "writeReview": "レビューを書く",
-    "switchLanguage": "言語を切り替える"
+    "switchLanguage": "言語を切り替える",
+    "myErrors": "私の間違い"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "ホーム"
   },
   "errors": {
-    "notFound": "ページが見つかりません",
-    "serverError": "問題が発生しました",
-    "unauthorized": "ログインしてください",
-    "backHome": "ホームに戻る"
+    "title": "私の間違い",
+    "empty": "まだ間違いは記録されていません。レッスンの練習を終えると、ここに表示されます。",
+    "yourAnswer": "あなたの回答",
+    "correctAnswer": "正しい回答",
+    "loadError": "間違いを読み込めませんでした。もう一度お試しください。"
   },
   "conversation": {
     "title": "会話",

@@ -587,7 +587,8 @@
     "feedback": "意见反馈",
     "reviews": "用户评价",
     "writeReview": "撰写评价",
-    "switchLanguage": "切换语言"
+    "switchLanguage": "切换语言",
+    "myErrors": "我的错误"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "首页"
   },
   "errors": {
-    "notFound": "找不到页面",
-    "serverError": "出了点问题",
-    "unauthorized": "请先登录",
-    "backHome": "返回首页"
+    "title": "我的错误",
+    "empty": "尚未记录错误 — 完成一节课的练习后，你的错误将显示在这里。",
+    "yourAnswer": "你的答案",
+    "correctAnswer": "正确答案",
+    "loadError": "无法加载你的错误。请重试。"
   },
   "conversation": {
     "title": "对话",

@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Reviews",
     "writeReview": "Schrijf een review",
-    "switchLanguage": "Taal wijzigen"
+    "switchLanguage": "Taal wijzigen",
+    "myErrors": "Mijn fouten"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Home"
   },
   "errors": {
-    "notFound": "Pagina niet gevonden",
-    "serverError": "Er ging iets mis",
-    "unauthorized": "Log in",
-    "backHome": "Terug naar home"
+    "title": "Mijn fouten",
+    "empty": "Nog geen fouten vastgelegd — voltooi een lesopdracht en je fouten verschijnen hier.",
+    "yourAnswer": "Jouw antwoord",
+    "correctAnswer": "Juiste antwoord",
+    "loadError": "Je fouten konden niet worden geladen. Probeer het opnieuw."
   },
   "conversation": {
     "title": "Gesprek",

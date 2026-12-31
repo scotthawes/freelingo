@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Recenzii",
     "writeReview": "Scrie o recenzie",
-    "switchLanguage": "Schimbă limba"
+    "switchLanguage": "Schimbă limba",
+    "myErrors": "Greșelile mele"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Acasă"
   },
   "errors": {
-    "notFound": "Pagina nu a fost găsită",
-    "serverError": "Ceva a mers greșit",
-    "unauthorized": "Conectează-te",
-    "backHome": "Înapoi acasă"
+    "title": "Greșelile mele",
+    "empty": "Încă nu sunt erori salvate — finalizează un exercițiu de lecție și greșelile tale vor apărea aici.",
+    "yourAnswer": "Răspunsul tău",
+    "correctAnswer": "Răspuns corect",
+    "loadError": "Greșelile tale nu au putut fi încărcate. Încearcă din nou."
   },
   "conversation": {
     "title": "Conversație",

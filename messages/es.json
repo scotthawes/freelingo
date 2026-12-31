@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Reseñas",
     "writeReview": "Escribir una reseña",
-    "switchLanguage": "Cambiar idioma"
+    "switchLanguage": "Cambiar idioma",
+    "myErrors": "Mis errores"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Inicio"
   },
   "errors": {
-    "notFound": "Página no encontrada",
-    "serverError": "Algo salió mal",
-    "unauthorized": "Por favor inicia sesión",
-    "backHome": "Volver al inicio"
+    "title": "Mis errores",
+    "empty": "Aún no hay errores guardados: completa un ejercicio de lección y tus errores aparecerán aquí.",
+    "yourAnswer": "Tu respuesta",
+    "correctAnswer": "Respuesta correcta",
+    "loadError": "No se pudieron cargar tus errores. Inténtalo de nuevo."
   },
   "conversation": {
     "title": "Conversación",

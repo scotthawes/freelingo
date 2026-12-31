@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Recenzje",
     "writeReview": "Napisz recenzję",
-    "switchLanguage": "Zmień język"
+    "switchLanguage": "Zmień język",
+    "myErrors": "Moje błędy"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Strona główna"
   },
   "errors": {
-    "notFound": "Nie znaleziono strony",
-    "serverError": "Coś poszło nie tak",
-    "unauthorized": "Zaloguj się",
-    "backHome": "Wróć na stronę główną"
+    "title": "Moje błędy",
+    "empty": "Nie zapisano jeszcze błędów — ukończ ćwiczenie z lekcji, a Twoje błędy pojawią się tutaj.",
+    "yourAnswer": "Twoja odpowiedź",
+    "correctAnswer": "Prawidłowa odpowiedź",
+    "loadError": "Nie udało się wczytać Twoich błędów. Spróbuj ponownie."
   },
   "conversation": {
     "title": "Rozmowa",

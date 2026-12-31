@@ -587,7 +587,8 @@
     "feedback": "Zpětná vazba",
     "reviews": "Recenze",
     "writeReview": "Napsat recenzi",
-    "switchLanguage": "Přepnout jazyk"
+    "switchLanguage": "Přepnout jazyk",
+    "myErrors": "Moje chyby"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Úvodní stránka"
   },
   "errors": {
-    "notFound": "Stránka nenalezena",
-    "serverError": "Něco se nepovedlo",
-    "unauthorized": "Přihlaste se prosím",
-    "backHome": "Zpět na úvodní stránku"
+    "title": "Moje chyby",
+    "empty": "Zatím žádné zaznamenané chyby — dokonči cvičení v lekci a tvoje chyby se objeví zde.",
+    "yourAnswer": "Tvoje odpověď",
+    "correctAnswer": "Správná odpověď",
+    "loadError": "Vaše chyby se nepodařilo načíst. Zkuste to prosím znovu."
   },
   "conversation": {
     "title": "Konverzace",

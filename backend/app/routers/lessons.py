@@ -411,6 +411,45 @@ def _regeneration_inputs(
     }
 
 
+@router.get("/errors")
+async def list_my_errors(
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+    limit: int = 100,
+) -> list[dict]:
+    """The learner's own failed exercises (error notebook), most recent first."""
+    rows = (
+        await db.execute(
+            select(Exercise, Lesson.title, Lesson.unit_id)
+            .join(Lesson, Exercise.lesson_id == Lesson.id)
+            .join(StudyPlan, Lesson.study_plan_id == StudyPlan.id)
+            .where(
+                StudyPlan.user_id == current_user.id,
+                Exercise.score.is_not(None),
+                Exercise.score < 1,
+            )
+            .order_by(Exercise.answered_at.desc().nulls_last(), Exercise.id.desc())
+            .limit(max(1, min(limit, 200)))
+        )
+    ).all()
+    return [
+        {
+            "exercise_id": exercise.id,
+            "lesson_id": exercise.lesson_id,
+            "lesson_title": title,
+            "unit_id": unit_id,
+            "exercise_type": exercise.exercise_type,
+            "question": exercise.question,
+            "user_answer": exercise.user_answer,
+            "correct_answer": exercise.correct_answer,
+            "score": float(exercise.score) if exercise.score is not None else None,
+            "explanation": exercise.explanation,
+            "feedback": exercise.feedback,
+        }
+        for exercise, title, unit_id in rows
+    ]
+
+
 @router.get("/{lesson_id}", response_model=LessonDetailResponse)
 @limiter.limit("60/minute")
 async def get_lesson(

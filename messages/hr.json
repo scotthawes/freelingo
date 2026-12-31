@@ -587,7 +587,8 @@
     "feedback": "Povratne informacije",
     "reviews": "Recenzije",
     "writeReview": "Napiši recenziju",
-    "switchLanguage": "Promijeni jezik"
+    "switchLanguage": "Promijeni jezik",
+    "myErrors": "Moje pogreške"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Početna"
   },
   "errors": {
-    "notFound": "Stranica nije pronađena",
-    "serverError": "Nešto je pošlo po zlu",
-    "unauthorized": "Prijavi se",
-    "backHome": "Natrag na početnu"
+    "title": "Moje pogreške",
+    "empty": "Još nema zabilježenih pogrešaka — završi vježbu lekcije i tvoje će se pogreške pojaviti ovdje.",
+    "yourAnswer": "Tvoj odgovor",
+    "correctAnswer": "Točan odgovor",
+    "loadError": "Nije moguće učitati tvoje pogreške. Pokušaj ponovno."
   },
   "conversation": {
     "title": "Razgovor",

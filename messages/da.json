@@ -587,7 +587,8 @@
     "feedback": "Feedback",
     "reviews": "Anmeldelser",
     "writeReview": "Skriv en anmeldelse",
-    "switchLanguage": "Skift sprog"
+    "switchLanguage": "Skift sprog",
+    "myErrors": "Mine fejl"
   },
   "auth": {
     "login": {
@@ -1829,10 +1830,11 @@
     "home": "Hjem"
   },
   "errors": {
-    "notFound": "Siden blev ikke fundet",
-    "serverError": "Noget gik galt",
-    "unauthorized": "Log ind",
-    "backHome": "Tilbage til forsiden"
+    "title": "Mine fejl",
+    "empty": "Ingen fejl registreret endnu — gennemfør en lektionsøvelse, så vises dine fejl her.",
+    "yourAnswer": "Dit svar",
+    "correctAnswer": "Korrekt svar",
+    "loadError": "Kunne ikke indlæse dine fejl. Prøv igen."
   },
   "conversation": {
     "title": "Samtale",

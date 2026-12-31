@@ -673,7 +673,8 @@
     "readingDiet": "Lezen op niveau",
     "dictation": "Dictee",
     "cognates": "Cognaten",
-    "journal": "Dagboek"
+    "journal": "Dagboek",
+    "conjugation": "Vervoeging"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Je dagboek kon niet worden geladen. Probeer het opnieuw.",
     "empty": "Nog geen vermeldingen — schrijf de eerste hierboven.",
     "untitled": "Vermelding zonder titel"
+  },
+  "conjugation": {
+    "title": "Vervoegoefening",
+    "howTo": "Vervoeg het werkwoord voor de aangegeven persoon. Fouten worden automatisch SRS-kaarten.",
+    "tense": "Tijd",
+    "tense_present": "Tegenwoordige tijd",
+    "tense_imparfait": "Imperfectum",
+    "tense_futur": "Toekomst",
+    "tense_conditionnel": "Voorwaardelijke wijs",
+    "tense_passe_compose": "Voltooid verleden",
+    "verb": "Werkwoord",
+    "allVerbs": "Alle werkwoorden (willekeurig)",
+    "placeholder": "Typ de vorm…",
+    "check": "Controleren",
+    "next": "Volgende",
+    "streak": "Reeks",
+    "score": "Score",
+    "loadError": "Werkwoorden konden niet worden geladen. Probeer het opnieuw."
   }
 }

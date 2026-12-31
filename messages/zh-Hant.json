@@ -673,7 +673,8 @@
     "readingDiet": "分級閱讀",
     "dictation": "聽寫",
     "cognates": "同源詞",
-    "journal": "日記"
+    "journal": "日記",
+    "conjugation": "動詞變位"
   },
   "auth": {
     "login": {
@@ -2757,5 +2758,23 @@
     "submit": "儲存條目",
     "submitError": "導師暫時不可用。請重試。",
     "loadError": "無法載入日記。請重試。"
+  },
+  "conjugation": {
+    "title": "動詞變位練習",
+    "howTo": "按指定人稱變位動詞。錯誤会自动變成 SRS 卡片。",
+    "tense": "時態",
+    "tense_present": "現在時",
+    "tense_imparfait": "未完成過去時",
+    "tense_futur": "將來時",
+    "tense_conditionnel": "條件式",
+    "tense_passe_compose": "複合過去時",
+    "verb": "動詞",
+    "allVerbs": "全部動詞（隨機）",
+    "placeholder": "輸入形式…",
+    "check": "檢查",
+    "next": "下一個",
+    "streak": "連續正確",
+    "score": "得分",
+    "loadError": "無法載入動詞。請重試。"
   }
 }

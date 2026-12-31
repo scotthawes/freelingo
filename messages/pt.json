@@ -673,7 +673,8 @@
     "readingDiet": "Leituras graduadas",
     "dictation": "Ditado",
     "cognates": "Cognatos",
-    "journal": "Diário"
+    "journal": "Diário",
+    "conjugation": "Conjugação"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Não foi possível carregar o teu diário. Tenta novamente.",
     "empty": "Ainda sem entradas — escreve a primeira acima.",
     "untitled": "Entrada sem título"
+  },
+  "conjugation": {
+    "title": "Exercício de conjugação",
+    "howTo": "Conjuga o verbo para a pessoa indicada. Os erros tornam-se automaticamente cartões SRS.",
+    "tense": "Tempo",
+    "tense_present": "Presente",
+    "tense_imparfait": "Imperfeito",
+    "tense_futur": "Futuro",
+    "tense_conditionnel": "Condicional",
+    "tense_passe_compose": "Passado composto",
+    "verb": "Verbo",
+    "allVerbs": "Todos os verbos (aleatório)",
+    "placeholder": "Escreve a forma…",
+    "check": "Verificar",
+    "next": "Seguinte",
+    "streak": "Sequência",
+    "score": "Pontuação",
+    "loadError": "Não foi possível carregar os verbos. Tenta novamente."
   }
 }

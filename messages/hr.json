@@ -673,7 +673,8 @@
     "readingDiet": "Čitanje po razini",
     "dictation": "Diktat",
     "cognates": "Kognati",
-    "journal": "Dnevnik"
+    "journal": "Dnevnik",
+    "conjugation": "Konjugacija"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Nije moguće učitati tvoj dnevnik. Pokušaj ponovno.",
     "empty": "Još nema unosa — napiši prvi gore.",
     "untitled": "Unos bez naslova"
+  },
+  "conjugation": {
+    "title": "Vježba konjugacije",
+    "howTo": "Konjugiraj glagol za označenu osobu. Pogreške automatski postaju SRS kartice.",
+    "tense": "Vrijeme",
+    "tense_present": "Prezent",
+    "tense_imparfait": "Imperfekt",
+    "tense_futur": "Futur",
+    "tense_conditionnel": "Kondicional",
+    "tense_passe_compose": "Perfekt",
+    "verb": "Glagol",
+    "allVerbs": "Svi glagoli (nasumično)",
+    "placeholder": "Upiši oblik…",
+    "check": "Provjeri",
+    "next": "Sljedeće",
+    "streak": "Niz",
+    "score": "Bodovi",
+    "loadError": "Nije moguće učitati glagole. Pokušaj ponovno."
   }
 }

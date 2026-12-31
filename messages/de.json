@@ -673,7 +673,8 @@
     "readingDiet": "Lesestoff",
     "dictation": "Diktat",
     "cognates": "Kognaten",
-    "journal": "Tagebuch"
+    "journal": "Tagebuch",
+    "conjugation": "Konjugation"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Dein Tagebuch konnte nicht geladen werden. Bitte erneut versuchen.",
     "empty": "Noch keine Einträge — schreibe deinen ersten oben.",
     "untitled": "Ohne Titel"
+  },
+  "conjugation": {
+    "title": "Konjugationsübung",
+    "howTo": "Konjugiere das Verb für die angegebene Person. Fehler werden automatisch SRS-Karten.",
+    "tense": "Tempus",
+    "tense_present": "Präsens",
+    "tense_imparfait": "Imperfekt",
+    "tense_futur": "Futur",
+    "tense_conditionnel": "Konditional",
+    "tense_passe_compose": "Perfekt",
+    "verb": "Verb",
+    "allVerbs": "Alle Verben (zufällig)",
+    "placeholder": "Tippe die Form…",
+    "check": "Prüfen",
+    "next": "Weiter",
+    "streak": "Serie",
+    "score": "Punkte",
+    "loadError": "Verben konnten nicht geladen werden. Bitte erneut versuchen."
   }
 }

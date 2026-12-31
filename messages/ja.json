@@ -673,7 +673,8 @@
     "readingDiet": "レベル別リーディング",
     "dictation": "書き取り",
     "cognates": "同源語",
-    "journal": "ジャーナル"
+    "journal": "ジャーナル",
+    "conjugation": "活用"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "ジャーナルを読み込めませんでした。もう一度お試しください。",
     "empty": "まだエントリーがありません。上の欄で最初のものを書いてください。",
     "untitled": "無題のエントリー"
+  },
+  "conjugation": {
+    "title": "活用ドリル",
+    "howTo": "指定された人称で動詞を活用してください。間違いは自動的にSRSカードになります。",
+    "tense": "時制",
+    "tense_present": "現在",
+    "tense_imparfait": "半過去",
+    "tense_futur": "未来",
+    "tense_conditionnel": "条件法",
+    "tense_passe_compose": "複合過去",
+    "verb": "動詞",
+    "allVerbs": "すべての動詞（ランダム）",
+    "placeholder": "形を入力…",
+    "check": "確認",
+    "next": "次へ",
+    "streak": "連続正解",
+    "score": "スコア",
+    "loadError": "動詞を読み込めませんでした。もう一度お試しください。"
   }
 }

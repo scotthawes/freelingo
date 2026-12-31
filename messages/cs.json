@@ -673,7 +673,8 @@
     "readingDiet": "Čtení podle úrovně",
     "dictation": "Diktát",
     "cognates": "Kognáty",
-    "journal": "Deník"
+    "journal": "Deník",
+    "conjugation": "Časování"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Váš deník se nepodařilo načíst. Zkuste to prosím znovu.",
     "empty": "Zatím žádné záznamy — napište první výše.",
     "untitled": "Záznam bez názvu"
+  },
+  "conjugation": {
+    "title": "Cvičení na časování",
+    "howTo": "Vyčasujte sloveso pro uvedenou osobu. Chyby se automaticky stanou SRS kartami.",
+    "tense": "Čas",
+    "tense_present": "Přítomný",
+    "tense_imparfait": "Imperfektum",
+    "tense_futur": "Budoucí",
+    "tense_conditionnel": "Podmiňovací způsob",
+    "tense_passe_compose": "Minulý čas",
+    "verb": "Sloveso",
+    "allVerbs": "Všechna slovesa (náhodně)",
+    "placeholder": "Napište tvar…",
+    "check": "Zkontrolovat",
+    "next": "Další",
+    "streak": "Série",
+    "score": "Skóre",
+    "loadError": "Slovesa se nepodařilo načíst. Zkuste to prosím znovu."
   }
 }

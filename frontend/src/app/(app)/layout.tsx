@@ -156,6 +156,7 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
         { href: '/listening', label: tNav('listening') },
         { href: '/shadowing', label: tNav('shadowing') },
         { href: '/dictation', label: tNav('dictation') },
+        { href: '/conjugation', label: tNav('conjugation') },
         { href: '/journal', label: tNav('journal') },
         { href: '/reading', label: tNav('reading') },
         { href: '/reading-diet', label: tNav('readingDiet') },

@@ -673,7 +673,8 @@
     "readingDiet": "Lectures graduées",
     "dictation": "Dictée",
     "cognates": "Cognats",
-    "journal": "Journal"
+    "journal": "Journal",
+    "conjugation": "Conjugaison"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Impossible de charger ton journal. Réessaie.",
     "empty": "Pas encore d'entrées — écris la première ci-dessus.",
     "untitled": "Entrée sans titre"
+  },
+  "conjugation": {
+    "title": "Exercices de conjugaison",
+    "howTo": "Conjugue le verbe pour la personne indiquée. Les erreurs deviennent automatiquement des cartes SRS.",
+    "tense": "Temps",
+    "tense_present": "Présent",
+    "tense_imparfait": "Imparfait",
+    "tense_futur": "Futur",
+    "tense_conditionnel": "Conditionnel",
+    "tense_passe_compose": "Passé composé",
+    "verb": "Verbe",
+    "allVerbs": "Tous les verbes (aléatoire)",
+    "placeholder": "Tape la forme…",
+    "check": "Vérifier",
+    "next": "Suivant",
+    "streak": "Série",
+    "score": "Score",
+    "loadError": "Impossible de charger les verbes. Réessaie."
   }
 }

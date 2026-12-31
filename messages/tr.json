@@ -673,7 +673,8 @@
     "readingDiet": "Seviyeye göre okuma",
     "dictation": "Yazma Dinleme",
     "cognates": "Eşsesliler",
-    "journal": "Günlük"
+    "journal": "Günlük",
+    "conjugation": "Çekim"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Günlüğün yüklenemedi. Lütfen tekrar dene.",
     "empty": "Henüz girdi yok — ilkini yukarıda yaz.",
     "untitled": "Başlıksız girdi"
+  },
+  "conjugation": {
+    "title": "Çekim alıştırması",
+    "howTo": "Gösterilen kişi için fiili çek. Hatalar otomatik olarak SRS kartlarına dönüşür.",
+    "tense": "Zaman",
+    "tense_present": "Şimdiki zaman",
+    "tense_imparfait": "Şimdiki zamanın hikâyesi",
+    "tense_futur": "Gelecek zaman",
+    "tense_conditionnel": "Şart kipi",
+    "tense_passe_compose": "Geçmiş zaman",
+    "verb": "Fiil",
+    "allVerbs": "Tüm fiiller (rastgele)",
+    "placeholder": "Formu yaz…",
+    "check": "Kontrol et",
+    "next": "Sonraki",
+    "streak": "Seri",
+    "score": "Puan",
+    "loadError": "Fiiller yüklenemedi. Lütfen tekrar dene."
   }
 }

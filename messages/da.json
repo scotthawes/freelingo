@@ -673,7 +673,8 @@
     "readingDiet": "Læsning efter niveau",
     "dictation": "Diktat",
     "cognates": "Kognater",
-    "journal": "Dagbog"
+    "journal": "Dagbog",
+    "conjugation": "Bøjning"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Kunne ikke indlæse din dagbog. Prøv igen.",
     "empty": "Ingen indlæg endnu — skriv det første ovenfor.",
     "untitled": "Indlæg uden titel"
+  },
+  "conjugation": {
+    "title": "Bøjningsøvelse",
+    "howTo": "Bøj verbet for den angivne person. Fejl bliver automatisk SRS-kort.",
+    "tense": "Tempus",
+    "tense_present": "Præsens",
+    "tense_imparfait": "Imperfektum",
+    "tense_futur": "Futurum",
+    "tense_conditionnel": "Konditionalis",
+    "tense_passe_compose": "Færdig fortid",
+    "verb": "Verbum",
+    "allVerbs": "Alle verber (tilfældigt)",
+    "placeholder": "Skriv formen…",
+    "check": "Kontrollér",
+    "next": "Næste",
+    "streak": "Serie",
+    "score": "Point",
+    "loadError": "Kunne ikke indlæse verber. Prøv igen."
   }
 }

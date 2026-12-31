@@ -673,7 +673,8 @@
     "readingDiet": "Lectură gradată",
     "dictation": "Dictare",
     "cognates": "Cognate",
-    "journal": "Jurnal"
+    "journal": "Jurnal",
+    "conjugation": "Conjugare"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Jurnalul nu a putut fi încărcat. Încearcă din nou.",
     "empty": "Nicio intrare încă — scrie-o pe prima mai sus.",
     "untitled": "Intrare fără titlu"
+  },
+  "conjugation": {
+    "title": "Exercițiu de conjugare",
+    "howTo": "Conjugă verbul pentru persoana indicată. Greșelile devin automat carduri SRS.",
+    "tense": "Timp",
+    "tense_present": "Prezent",
+    "tense_imparfait": "Imperfect",
+    "tense_futur": "Viitor",
+    "tense_conditionnel": "Condițional",
+    "tense_passe_compose": "Perfect compus",
+    "verb": "Verb",
+    "allVerbs": "Toate verbele (aleatoriu)",
+    "placeholder": "Scrie forma…",
+    "check": "Verifică",
+    "next": "Înainte",
+    "streak": "Serie",
+    "score": "Scor",
+    "loadError": "Verbele nu au putut fi încărcate. Încearcă din nou."
   }
 }

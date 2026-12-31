@@ -673,7 +673,8 @@
     "readingDiet": "Graduerad läsning",
     "dictation": "Diktering",
     "cognates": "Kognater",
-    "journal": "Dagbok"
+    "journal": "Dagbok",
+    "conjugation": "Böjning"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Kunde inte ladda din dagbok. Försök igen.",
     "empty": "Inga inlägg ännu — skriv ditt första ovan.",
     "untitled": "Inlägg utan rubrik"
+  },
+  "conjugation": {
+    "title": "Böjningsövning",
+    "howTo": "Böj verbet för den angivna personen. Misstag blir automatiskt SRS-kort.",
+    "tense": "Tempus",
+    "tense_present": "Presens",
+    "tense_imparfait": "Imperfekt",
+    "tense_futur": "Futurum",
+    "tense_conditionnel": "Konditionalis",
+    "tense_passe_compose": "Perfekt",
+    "verb": "Verb",
+    "allVerbs": "Alla verb (slumpmässigt)",
+    "placeholder": "Skriv formen…",
+    "check": "Kontrollera",
+    "next": "Nästa",
+    "streak": "Svit",
+    "score": "Poäng",
+    "loadError": "Kunde inte ladda verb. Försök igen."
   }
 }

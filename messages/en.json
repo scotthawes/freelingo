@@ -673,7 +673,8 @@
     "readingDiet": "Reading diet",
     "dictation": "Dictation",
     "cognates": "Cognates",
-    "journal": "Journal"
+    "journal": "Journal",
+    "conjugation": "Conjugation"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Could not load your journal. Please try again.",
     "empty": "No entries yet — write your first one above.",
     "untitled": "Untitled entry"
+  },
+  "conjugation": {
+    "title": "Conjugation drill",
+    "howTo": "Conjugate the verb for the person shown. Misses become SRS grammar cards automatically.",
+    "tense": "Tense",
+    "tense_present": "Present",
+    "tense_imparfait": "Imparfait",
+    "tense_futur": "Future",
+    "tense_conditionnel": "Conditional",
+    "tense_passe_compose": "Passé composé",
+    "verb": "Verb",
+    "allVerbs": "All verbs (random)",
+    "placeholder": "Type the form…",
+    "check": "Check",
+    "next": "Next",
+    "streak": "Streak",
+    "score": "Score",
+    "loadError": "Could not load verbs. Please try again."
   }
 }

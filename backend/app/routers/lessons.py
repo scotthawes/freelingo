@@ -617,6 +617,65 @@ async def list_shadowing_sentences(
     return sentences[: max(1, min(limit, 30))]
 
 
+@router.get("/conjugation/verbs")
+async def list_conjugation_verbs(
+    current_user: User = Depends(get_current_user),
+) -> list[dict]:
+    """Verbs available to the conjugation drill."""
+    from app.data.conjugation import VERBS
+
+    return [
+        {"infinitive": infinitive, "group": entry["group"]}
+        for infinitive, entry in sorted(VERBS.items())
+    ]
+
+
+@router.post("/conjugation/check")
+@limiter.limit("60/minute")
+async def check_conjugation(
+    request: Request,
+    current_user: User = Depends(get_current_user),
+) -> dict:
+    """Deterministically check one conjugated form (no LLM involved)."""
+    from app.data.conjugation import PERSONS, VERBS, conjugate
+
+    body = await request.json()
+    infinitive = str(body.get("infinitive") or "")
+    tense = str(body.get("tense") or "")
+    try:
+        person = int(body.get("person"))
+    except (TypeError, ValueError):
+        raise HTTPException(status_code=422, detail="person must be an integer 0-5") from None
+    answer = str(body.get("answer") or "")
+    if infinitive not in VERBS or tense not in {
+        "present",
+        "imparfait",
+        "futur",
+        "conditionnel",
+        "passe_compose",
+    } or not (0 <= person <= 5):
+        raise HTTPException(status_code=422, detail="Invalid verb, tense or person")
+
+    expected = conjugate(infinitive, tense, person)
+
+    def _norm(text: str) -> str:
+        normalized = unicodedata.normalize("NFC", text).strip().lower()
+        normalized = normalized.replace("j’", "je ").replace("j'", "je ")
+        return " ".join(normalized.strip(".,!?;:").split())
+
+    pronoun = PERSONS[person]
+    if pronoun == "je" and expected[:1] in "aeiouàâéèêëîïoôùû":
+        example = f"j'{expected}."
+    else:
+        example = f"{pronoun} {expected}."
+    return {
+        "correct": _norm(answer) == _norm(expected),
+        "expected": expected,
+        "example_sentence": example,
+        "person_label": pronoun,
+    }
+
+
 @router.get("/reading-diet")
 async def list_reading_diet(
     current_user: User = Depends(get_current_user),

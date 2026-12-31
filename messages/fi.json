@@ -673,7 +673,8 @@
     "readingDiet": "Tasoitettu lukeminen",
     "dictation": "Sanelu",
     "cognates": "Kognatit",
-    "journal": "Päiväkirja"
+    "journal": "Päiväkirja",
+    "conjugation": "Taivutus"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Päiväkirjaasi ei voitu ladata. Yritä uudelleen.",
     "empty": "Ei vielä merkintöjä — kirjoita ensimmäinen yllä.",
     "untitled": "Nimetön merkintä"
+  },
+  "conjugation": {
+    "title": "Taivutusharjoitus",
+    "howTo": "Taivuta verbi annetulle persoonalle. Virheet muuttuvat automaattisesti SRS-korteiksi.",
+    "tense": "Aikamuoto",
+    "tense_present": "Preesens",
+    "tense_imparfait": "Imperfekti",
+    "tense_futur": "Futuuri",
+    "tense_conditionnel": "Konditionaali",
+    "tense_passe_compose": "Perfekti",
+    "verb": "Verbi",
+    "allVerbs": "Kaikki verbit (satunnainen)",
+    "placeholder": "Kirjoita muoto…",
+    "check": "Tarkista",
+    "next": "Seuraava",
+    "streak": "Putki",
+    "score": "Pisteet",
+    "loadError": "Verbejä ei voitu ladata. Yritä uudelleen."
   }
 }

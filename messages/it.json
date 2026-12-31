@@ -673,7 +673,8 @@
     "readingDiet": "Letture graduate",
     "dictation": "Dettato",
     "cognates": "Cognati",
-    "journal": "Diario"
+    "journal": "Diario",
+    "conjugation": "Coniugazione"
   },
   "auth": {
     "login": {
@@ -2759,5 +2760,23 @@
     "loadError": "Impossibile caricare il diario. Riprova.",
     "empty": "Nessuna voce ancora: scrivi la prima qui sopra.",
     "untitled": "Voce senza titolo"
+  },
+  "conjugation": {
+    "title": "Esercizio di coniugazione",
+    "howTo": "Coniuga il verbo per la persona indicata. Gli errori diventano automaticamente carte SRS.",
+    "tense": "Tempo",
+    "tense_present": "Presente",
+    "tense_imparfait": "Imperfetto",
+    "tense_futur": "Futuro",
+    "tense_conditionnel": "Condizionale",
+    "tense_passe_compose": "Passato prossimo",
+    "verb": "Verbo",
+    "allVerbs": "Tutti i verbi (casuale)",
+    "placeholder": "Scrivi la forma…",
+    "check": "Controlla",
+    "next": "Avanti",
+    "streak": "Serie",
+    "score": "Punteggio",
+    "loadError": "Impossibile caricare i verbi. Riprova."
   }
 }

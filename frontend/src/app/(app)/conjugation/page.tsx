@@ -129,6 +129,7 @@ export default function ConjugationPage() {
   const [recorded, setRecorded] = useState(false)
   const [mcqDone, setMcqDone] = useState(false)
   const [startedAtMcq, setStartedAtMcq] = useState(false)
+  const [finePointer, setFinePointer] = useState(false)
 
   const loadMastery = async () => {
     try {
@@ -265,6 +266,29 @@ export default function ConjugationPage() {
     setStage(startStage)
     if (startStage >= 1) void fetchAidMaterial(combo)
   }
+
+  useEffect(() => {
+    const mq = window.matchMedia('(pointer: fine)')
+    const update = () => setFinePointer(mq.matches)
+    update()
+    mq.addEventListener('change', update)
+    return () => mq.removeEventListener('change', update)
+  }, [])
+
+  // Desktop: keys 1-4 answer MCQ options directly.
+  useEffect(() => {
+    if (!finePointer || stage !== 2 || !prompt || phase !== 'drill') return
+    const handler = (event: KeyboardEvent) => {
+      const index = ['Digit1', 'Digit2', 'Digit3', 'Digit4'].indexOf(event.code)
+      if (index < 0) return
+      const option = options[index]
+      if (!option || wrongOptions.includes(option) || checking) return
+      event.preventDefault()
+      void check(option, true)
+    }
+    window.addEventListener('keydown', handler)
+    return () => window.removeEventListener('keydown', handler)
+  })
 
   // Drilling starts when entering the drill phase (or arrives deep-linked).
   useEffect(() => {
@@ -472,7 +496,7 @@ export default function ConjugationPage() {
 
             {stage === 2 && !result ? (
               <div className="grid w-full max-w-md grid-cols-2 gap-2">
-                {options.map((option) => (
+                {options.map((option, index) => (
                   <button
                     key={option}
                     type="button"
@@ -483,6 +507,11 @@ export default function ConjugationPage() {
                       wrongOptions.includes(option) && 'line-through'
                     )}
                   >
+                    {finePointer && (
+                      <span className="border-fl-border-2 text-fl-muted-1 mr-2 inline-flex h-6 w-6 items-center justify-center rounded-md border align-middle font-mono text-xs">
+                        {index + 1}
+                      </span>
+                    )}
                     {option}
                   </button>
                 ))}

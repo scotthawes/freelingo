@@ -860,7 +860,55 @@ function FlashcardsContent({
                   aria-hidden="true"
                   className="border-fl-border bg-fl-surface-2 absolute inset-0 translate-y-1.5 rotate-[0.5deg] rounded-2xl border"
                 />
-              <div className="border-fl-accent/35 bg-fl-surface relative z-10 flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border shadow-sm">
+              {flipped && (
+                <>
+                  <div
+                    aria-hidden="true"
+                    className="absolute right-16 bottom-1 left-16 z-0 hidden h-2.5 rounded-full max-sm:block"
+                    style={{
+                      background:
+                        'linear-gradient(90deg, #ef4444, #f59e0b, #22c55e, #2f7d94)',
+                    }}
+                  />
+                  <button
+                    type="button"
+                    aria-label={t('again')}
+                    onClick={() => void reviewCard(0)}
+                    className="absolute -bottom-2 -left-2 z-0 hidden h-28 w-28 flex-col items-start justify-end rounded-2xl bg-red-500/85 pb-3 pl-3 text-white max-sm:flex sm:h-36 sm:w-36"
+                  >
+                    <X className="size-6" aria-hidden="true" />
+                    <span className="text-xs font-bold">{t('again')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    aria-label={t('hard')}
+                    onClick={() => void reviewCard(3)}
+                    className="absolute -top-2 -left-2 z-0 hidden h-28 w-28 flex-col items-start justify-start rounded-2xl bg-amber-400/85 pt-3 pl-3 text-black max-sm:flex sm:h-36 sm:w-36"
+                  >
+                    <Minus className="size-6" aria-hidden="true" />
+                    <span className="text-xs font-bold">{t('hard')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    aria-label={t('easy')}
+                    onClick={() => void reviewCard(5)}
+                    className="text-fl-accent-fg bg-fl-accent absolute -top-2 -right-2 z-0 hidden h-28 w-28 flex-col items-end justify-start rounded-2xl pt-3 pr-3 max-sm:flex sm:h-36 sm:w-36"
+                  >
+                    <Star className="size-6" aria-hidden="true" />
+                    <span className="text-xs font-bold">{t('easy')}</span>
+                  </button>
+                  <button
+                    type="button"
+                    aria-label={t('good')}
+                    onClick={() => void reviewCard(4)}
+                    className="absolute -right-2 -bottom-2 z-0 hidden h-28 w-28 flex-col items-end justify-end rounded-2xl bg-green-500/85 pr-3 pb-3 text-white max-sm:flex sm:h-36 sm:w-36"
+                  >
+                    <Check className="size-6" aria-hidden="true" />
+                    <span className="text-xs font-bold">{t('good')}</span>
+                  </button>
+                </>
+              )}
+              <div className="border-fl-accent/35 bg-fl-surface relative z-10 mx-6 my-6 flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border shadow-sm sm:mx-8 sm:my-8">
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
                   <div className="flex items-center gap-2">
                     <span className="text-fl-muted-1 text-sm font-medium">
@@ -932,49 +980,6 @@ function FlashcardsContent({
                     {flipped ? t('tapToHide') : t('tapToReveal')}
                   </span>
                 </button>
-                {flipped && (
-                  <>
-                    <button
-                      type="button"
-                      aria-label={t('again')}
-                      onClick={() => void reviewCard(0)}
-                      className="text-fl-error-fg bg-fl-error-fg/25 absolute bottom-0 left-0 z-20 hidden h-28 w-28 flex-col items-start justify-end pb-3 pl-3 max-sm:flex sm:h-32 sm:w-32"
-                      style={{ clipPath: 'polygon(0 0, 0 100%, 100% 100%)' }}
-                    >
-                      <X className="size-6" aria-hidden="true" />
-                      <span className="text-xs font-bold">{t('again')}</span>
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={t('hard')}
-                      onClick={() => void reviewCard(3)}
-                      className="text-fl-warning bg-fl-warning/25 absolute top-0 left-0 z-20 hidden h-28 w-28 flex-col items-start justify-start pt-3 pl-3 max-sm:flex sm:h-32 sm:w-32"
-                      style={{ clipPath: 'polygon(0 0, 100% 0, 0 100%)' }}
-                    >
-                      <Minus className="size-6" aria-hidden="true" />
-                      <span className="text-xs font-bold">{t('hard')}</span>
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={t('easy')}
-                      onClick={() => void reviewCard(5)}
-                      className="text-fl-accent-fg bg-fl-accent absolute top-0 right-0 z-20 hidden h-28 w-28 flex-col items-end justify-start pt-3 pr-3 max-sm:flex sm:h-32 sm:w-32"
-                      style={{ clipPath: 'polygon(0 0, 100% 0, 100% 100%)' }}
-                    >
-                      <Star className="size-6" aria-hidden="true" />
-                      <span className="text-xs font-bold">{t('easy')}</span>
-                    </button>
-                    <button
-                      type="button"
-                      aria-label={t('good')}
-                      onClick={() => void reviewCard(4)}
-                      className="text-fl-success bg-fl-success/25 absolute right-0 bottom-0 z-20 hidden h-28 w-28 flex-col items-end justify-end pb-3 pr-3 max-sm:flex sm:h-32 sm:w-32"
-                      style={{ clipPath: 'polygon(100% 0, 100% 100%, 0 100%)' }}
-                    >
-                      <Check className="size-6" aria-hidden="true" />
-                      <span className="text-xs font-bold">{t('good')}</span>
-                    </button>
-                  </>
                 )}
               </div>
               </div>

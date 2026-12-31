@@ -42,6 +42,7 @@ def _context(title, content=None):
         "title": title,
         "lesson_type": "grammar",
         "content": (content or _content(title)).model_dump(),
+        "exercise_results": [],
     }
 
 

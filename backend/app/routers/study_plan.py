@@ -306,15 +306,20 @@ async def get_today_lessons(
                     "score": _score,
                 }
             )
+    # Chronological (sort key, unit id, context dict) records for every lesson,
+    # used to assemble generation context across units as well as within them.
+    lesson_context_records: list[tuple[tuple[int, int, int], str, dict]] = []
     for lsn in sorted(all_lessons, key=lambda item: (item.week_number, item.day_number, item.id)):
         if lsn.unit_id:
-            lessons_by_unit[lsn.unit_id].append(
-                {
-                    "title": lsn.title,
-                    "lesson_type": lsn.lesson_type,
-                    "content": lsn.content,
-                    "exercise_results": exercise_results_by_lesson.get(lsn.id, []),
-                }
+            _context = {
+                "title": lsn.title,
+                "lesson_type": lsn.lesson_type,
+                "content": lsn.content,
+                "exercise_results": exercise_results_by_lesson.get(lsn.id, []),
+            }
+            lessons_by_unit[lsn.unit_id].append(_context)
+            lesson_context_records.append(
+                ((lsn.week_number, lsn.day_number, lsn.id), lsn.unit_id, _context)
             )
 
     today_lessons = []
@@ -345,11 +350,20 @@ async def get_today_lessons(
         # Auto-generate the lesson if it doesn't exist yet. The reserved final
         # slot is the real assessment: it never generates a substitute lesson.
         if lesson_id is None and d_unit_id not in COMPLETION_UNIT_IDS:
-            previous_lessons = [
-                sibling
-                for sibling in lessons_by_unit.get(d_unit_id, [])
-                if sibling["title"] != d_title
-            ]
+            # Same-unit siblings (coverage to avoid repeating) plus earlier
+            # lessons from other units covering the same grammar points
+            # (performance evidence for the adaptive rules), chronological.
+            _wanted_refs = set(grammar_points)
+            previous_lessons = []
+            for _sort_key, _unit_id, _entry in lesson_context_records:
+                if _entry["title"] == d_title:
+                    continue
+                if _unit_id == d_unit_id:
+                    previous_lessons.append(_entry)
+                    continue
+                _refs = set((_entry.get("content") or {}).get("grammar_refs") or [])
+                if _wanted_refs and _refs & _wanted_refs:
+                    previous_lessons.append(_entry)
             try:
                 content = await generate_lesson(
                     cefr_level=cefr_level,
@@ -421,13 +435,19 @@ async def get_today_lessons(
             lesson_completed = lesson.is_completed
             lesson_by_title[d_title] = (lesson_id, lesson_completed)
             if d_unit_id:
-                lessons_by_unit[d_unit_id].append(
-                    {
-                        "title": lesson.title,
-                        "lesson_type": lesson.lesson_type,
-                        "content": lesson.content,
-                        "exercise_results": [],
-                    }
+                _new_context = {
+                    "title": lesson.title,
+                    "lesson_type": lesson.lesson_type,
+                    "content": lesson.content,
+                    "exercise_results": [],
+                }
+                lessons_by_unit[d_unit_id].append(_new_context)
+                lesson_context_records.append(
+                    (
+                        (lesson.week_number, lesson.day_number, lesson.id),
+                        d_unit_id,
+                        _new_context,
+                    )
                 )
 
         # A legacy synthetic lesson for the final slot stays reachable while the

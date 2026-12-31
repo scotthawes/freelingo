@@ -202,9 +202,11 @@ through greeting, memory refresh, and tool-free fallback, independently of the b
 ## Learning prompts
 
 Lesson generation receives CEFR level, language overlay, unit/topic, declared lesson type, curriculum
-grammar/vocabulary references, native language, and a bounded summary of prior sibling lessons. The
-summary includes a bounded deduplicated vocabulary sample gathered from siblings; it is not a complete
-transcript of prior content.
+grammar/vocabulary references, native language, and a bounded summary of prior lessons: same-unit
+siblings (coverage to avoid repeating) plus earlier lessons from other units whose `grammar_refs`
+intersect the target unit's grammar points (performance evidence for adaptation across the spiral
+curriculum), in chronological order. The summary includes a bounded deduplicated vocabulary sample
+gathered from siblings; it is not a complete transcript of prior content.
 
 The lesson type selects explanation focus and exercise mix. Generated structures are validated through
 Pydantic. Separate builders cover invalid-exercise replacement, missing lesson/exercise native

@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Essais restants :",
     "quiEstCeNewGame": "Nouvelle partie",
     "quiEstCeWin": "Correct — bien vu !",
-    "quiEstCeLose": "Plus d'essais — c'était :"
+    "quiEstCeLose": "Plus d'essais — c'était :",
+    "twoTruthsTitle": "Deux vérités et un mensonge",
+    "twoTruthsDescription": "Écris trois phrases sur toi — deux vraies et une inventée. L'hôte peut-il repérer le mensonge ?",
+    "twoTruthsHowTo": "Écris trois phrases au passé dans la langue cible. Marque celle qui est inventée, puis l'hôte devine.",
+    "twoTruthsStatement": "Phrase",
+    "twoTruthsLieLabel": "Celle-ci est le mensonge",
+    "twoTruthsSubmit": "Laisser deviner",
+    "twoTruthsCaught": "Attrapé ! L'hôte a repéré ton mensonge.",
+    "twoTruthsWon": "Tu as trompé l'hôte !",
+    "twoTruthsAiGuessed": "L'hôte a deviné :",
+    "twoTruthsExplanation": "Pourquoi ce choix",
+    "twoTruthsGrammarNotes": "Notes de grammaire",
+    "twoTruthsPlayAgain": "Rejouer",
+    "twoTruthsError": "L'hôte est indisponible pour le moment. Réessaie."
   },
   "nav": {
     "situations": "Situations du quotidien",

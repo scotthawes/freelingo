@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Încercări rămase:",
     "quiEstCeNewGame": "Joc nou",
     "quiEstCeWin": "Corect — bine observat!",
-    "quiEstCeLose": "Fără încercări — era:"
+    "quiEstCeLose": "Fără încercări — era:",
+    "twoTruthsTitle": "Două adevăruri și o minciună",
+    "twoTruthsDescription": "Scrie trei propoziții despre tine — două adevărate și una inventată. Poate gazda să găsească minciuna?",
+    "twoTruthsHowTo": "Scrie trei propoziții despre trecutul tău. Marchează-o pe cea inventată, iar gazda ghicește.",
+    "twoTruthsStatement": "Propoziție",
+    "twoTruthsLieLabel": "Asta este minciuna",
+    "twoTruthsSubmit": "Lasă-l să ghicească",
+    "twoTruthsCaught": "Prins! Gazda ți-a găsit minciuna.",
+    "twoTruthsWon": "L-ai păcălit pe gazdă!",
+    "twoTruthsAiGuessed": "Gazda a ghicit:",
+    "twoTruthsExplanation": "De ce acea alegere",
+    "twoTruthsGrammarNotes": "Note de gramatică",
+    "twoTruthsPlayAgain": "Joacă din nou",
+    "twoTruthsError": "Gazda nu este disponibilă acum. Încearcă din nou."
   },
   "nav": {
     "situations": "Situații cotidiene",

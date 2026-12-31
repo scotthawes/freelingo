@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "剩餘次數：",
     "quiEstCeNewGame": "新遊戲",
     "quiEstCeWin": "答對了！",
-    "quiEstCeLose": "次數用完——是："
+    "quiEstCeLose": "次數用完——是：",
+    "twoTruthsTitle": "兩真一假",
+    "twoTruthsDescription": "寫三句關於你自己的話——兩句真實的，一句編造的。主持人能找出假話嗎？",
+    "twoTruthsHowTo": "用目標語言寫三句關於你過去的話。標出編造的那句，然後讓主持人猜。",
+    "twoTruthsStatement": "句子",
+    "twoTruthsLieLabel": "這句是假話",
+    "twoTruthsSubmit": "讓主持人猜",
+    "twoTruthsCaught": "被發現了！主持人找到了你的假話。",
+    "twoTruthsWon": "你騙過了主持人！",
+    "twoTruthsAiGuessed": "主持人猜的是：",
+    "twoTruthsExplanation": "為什麼這樣猜",
+    "twoTruthsGrammarNotes": "語法說明",
+    "twoTruthsPlayAgain": "再玩一次",
+    "twoTruthsError": "主持人暫時不可用。請重試。"
   },
   "nav": {
     "situations": "生活情境對話",

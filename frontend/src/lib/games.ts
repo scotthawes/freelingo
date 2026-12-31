@@ -27,6 +27,12 @@ export const availableGames: readonly GameDefinition[] = [
     descriptionKey: 'vocabularyPairsDescription',
   },
   {
+    id: 'two-truths',
+    href: '/games/two-truths',
+    titleKey: 'twoTruthsTitle',
+    descriptionKey: 'twoTruthsDescription',
+  },
+  {
     id: 'qui-est-ce',
     href: '/games/qui-est-ce',
     titleKey: 'quiEstCeTitle',

@@ -8,6 +8,33 @@ GameMode = Literal["review", "prepare", "free"]
 GameType = Literal["detective", "sentence-order", "vocabulary-pairs"]
 
 
+class TwoTruthsRequest(BaseModel):
+    statements: list[str] = Field(min_length=3, max_length=3)
+    lie_index: int = Field(strict=True, ge=0, le=2)
+
+    @model_validator(mode="after")
+    def statements_are_substantive(self) -> Self:
+        cleaned = [statement.strip() for statement in self.statements]
+        if any(not (3 <= len(s) <= 300) for s in cleaned):
+            raise ValueError("Each statement must be 3-300 characters")
+        self.statements = cleaned
+        return self
+
+
+class TwoTruthsGuess(BaseModel):
+    lie_index: int = Field(strict=True, ge=0, le=2)
+    explanation: str = Field(min_length=1, max_length=1200)
+    grammar_notes: str = Field(min_length=1, max_length=1200)
+
+
+class TwoTruthsResponse(BaseModel):
+    ai_guess: int
+    player_lie_index: int
+    ai_caught_lie: bool
+    explanation: str
+    grammar_notes: str
+
+
 class VocabularyPairAnswer(BaseModel):
     step: Literal["match"]
     attempt: int = Field(strict=True, ge=0, le=24)

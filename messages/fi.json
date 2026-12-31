@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Arvauksia jäljellä:",
     "quiEstCeNewGame": "Uusi peli",
     "quiEstCeWin": "Oikein — hyvin havaittu!",
-    "quiEstCeLose": "Arvaukset loppuivat — se oli:"
+    "quiEstCeLose": "Arvaukset loppuivat — se oli:",
+    "twoTruthsTitle": "Kaksi totuutta ja yksi valhe",
+    "twoTruthsDescription": "Kirjoita kolme lausetta itsestäsi — kaksi totta ja yksi keksitty. Löytääkö isäntä valheen?",
+    "twoTruthsHowTo": "Kirjoita kolme menneisyyttä koskevaa lausetta. Merkitse keksitty ja isäntä arvaa.",
+    "twoTruthsStatement": "Lause",
+    "twoTruthsLieLabel": "Tämä on valhe",
+    "twoTruthsSubmit": "Anna arvata",
+    "twoTruthsCaught": "Jäit kiinni! Isäntä löysi valheesi.",
+    "twoTruthsWon": "Vedit isäntää nenästä!",
+    "twoTruthsAiGuessed": "Isäntä arvasi:",
+    "twoTruthsExplanation": "Miksi juuri se",
+    "twoTruthsGrammarNotes": "Kielioppihuomautukset",
+    "twoTruthsPlayAgain": "Pelaa uudelleen",
+    "twoTruthsError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen."
   },
   "nav": {
     "situations": "Arjen tilanteet",

@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Tentativi rimasti:",
     "quiEstCeNewGame": "Nuova partita",
     "quiEstCeWin": "Esatto — ben visto!",
-    "quiEstCeLose": "Tentativi esauriti — era:"
+    "quiEstCeLose": "Tentativi esauriti — era:",
+    "twoTruthsTitle": "Due verità e una bugia",
+    "twoTruthsDescription": "Scrivi tre frasi su di te: due vere e una inventata. L'ospite riuscirà a trovare la bugia?",
+    "twoTruthsHowTo": "Scrivi tre frasi sul tuo passato. Segna quella inventata e l'ospite indovina.",
+    "twoTruthsStatement": "Frase",
+    "twoTruthsLieLabel": "Questa è la bugia",
+    "twoTruthsSubmit": "Fai indovinare",
+    "twoTruthsCaught": "Preso! L'ospite ha trovato la tua bugia.",
+    "twoTruthsWon": "Hai ingannato l'ospite!",
+    "twoTruthsAiGuessed": "L'ospite ha indovinato:",
+    "twoTruthsExplanation": "Perché questa scelta",
+    "twoTruthsGrammarNotes": "Note di grammatica",
+    "twoTruthsPlayAgain": "Gioca ancora",
+    "twoTruthsError": "L'ospite non è disponibile al momento. Riprova."
   },
   "nav": {
     "situations": "Situazioni quotidiane",

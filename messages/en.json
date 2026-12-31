@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Guesses left:",
     "quiEstCeNewGame": "New game",
     "quiEstCeWin": "Correct — well spotted!",
-    "quiEstCeLose": "Out of guesses — it was:"
+    "quiEstCeLose": "Out of guesses — it was:",
+    "twoTruthsTitle": "Two Truths and a Lie",
+    "twoTruthsDescription": "Write three statements about yourself — two true and one invented. Can the host spot the lie?",
+    "twoTruthsHowTo": "Write three sentences in the target language about your past. Mark the invented one, then the host guesses.",
+    "twoTruthsStatement": "Statement",
+    "twoTruthsLieLabel": "This one is the lie",
+    "twoTruthsSubmit": "Let the host guess",
+    "twoTruthsCaught": "Caught! The host spotted your lie.",
+    "twoTruthsWon": "You fooled the host!",
+    "twoTruthsAiGuessed": "The host guessed:",
+    "twoTruthsExplanation": "Why the host guessed that",
+    "twoTruthsGrammarNotes": "Grammar notes",
+    "twoTruthsPlayAgain": "Play again",
+    "twoTruthsError": "The host is unavailable right now. Please try again."
   },
   "nav": {
     "situations": "Everyday situations",

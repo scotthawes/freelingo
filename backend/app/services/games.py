@@ -436,6 +436,31 @@ async def generate_content(
     raise LLMResponseError("Game content did not pass review")
 
 
+async def two_truths_guess(
+    statements: list[str], target_language: str, native_language: str, level: str
+) -> object:
+    """Play Two Truths and a Lie: guess the invented statement from text alone."""
+    from app.services.language_helpers import get_language_name, get_native_language_name
+    from app.schemas.games import TwoTruthsGuess
+
+    target_name = get_language_name(target_language)
+    native_name = get_native_language_name(native_language)
+    numbered = "\n".join(f"{i + 1}. {statement}" for i, statement in enumerate(statements))
+    prompt = (
+        f"You are hosting a Two Truths and a Lie game in {target_name} at CEFR {level}. "
+        f"The learner wrote three statements about themselves; exactly one is invented. "
+        f"Guess which one (index 0, 1 or 2) using plausibility, specificity and internal "
+        f"consistency alone — you have no other information.\n\n{numbered}\n\n"
+        f"Respond with: lie_index (your guess), explanation (why that statement sounds "
+        f"invented, in {native_name}, friendly and brief), and grammar_notes (any notable "
+        f"tense/form choices in {native_name}, praising correct use and gently noting errors; "
+        f"never mention which is actually the lie beyond your guess)."
+    )
+    return await llm_adapter.structured_output(
+        [{"role": "system", "content": prompt}], TwoTruthsGuess
+    )
+
+
 async def generate_game(session_id: str) -> None:
     """Durable deadline fences late workers; restarting the server leaves a recoverable failure."""
     async with db_session() as db:

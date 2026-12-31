@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Intentos restantes:",
     "quiEstCeNewGame": "Juego nuevo",
     "quiEstCeWin": "¡Correcto! ¡Bien visto!",
-    "quiEstCeLose": "Sin intentos — era:"
+    "quiEstCeLose": "Sin intentos — era:",
+    "twoTruthsTitle": "Dos verdades y una mentira",
+    "twoTruthsDescription": "Escribe tres frases sobre ti: dos verdaderas y una inventada. ¿Puede el anfitrión encontrar la mentira?",
+    "twoTruthsHowTo": "Escribe tres frases sobre tu pasado. Marca la inventada y el anfitrión adivina.",
+    "twoTruthsStatement": "Frase",
+    "twoTruthsLieLabel": "Esta es la mentira",
+    "twoTruthsSubmit": "Que adivine",
+    "twoTruthsCaught": "¡Atrapado! El anfitrión encontró tu mentira.",
+    "twoTruthsWon": "¡Engañaste al anfitrión!",
+    "twoTruthsAiGuessed": "El anfitrión adivinó:",
+    "twoTruthsExplanation": "Por qué esa elección",
+    "twoTruthsGrammarNotes": "Notas de gramática",
+    "twoTruthsPlayAgain": "Jugar otra vez",
+    "twoTruthsError": "El anfitrión no está disponible ahora. Inténtalo de nuevo."
   },
   "nav": {
     "situations": "Situaciones cotidianas",

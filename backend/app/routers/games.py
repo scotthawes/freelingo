@@ -21,11 +21,13 @@ from app.schemas.games import (
     GameCreate,
     GameType,
     SentenceOrderAnswer,
+    TwoTruthsRequest,
     VocabularyPairAnswer,
 )
 from app.services.games import (
     answer_game,
     create_game,
+    two_truths_guess,
     expire_generations,
     game_output,
     game_quota,
@@ -83,6 +85,34 @@ async def game_catalog(
         "limited": limited_access(user),
         "history": [game_output(s) for s in history],
         "total": await db.scalar(select(func.count()).select_from(GameSession).where(*filters)),
+    }
+
+
+@router.post("/two-truths/guess")
+@limiter.limit("10/minute")
+async def two_truths_guess_endpoint(
+    request: Request,
+    body: TwoTruthsRequest,
+    user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+) -> dict:
+    try:
+        guess = await two_truths_guess(
+            body.statements,
+            plan.target_language,
+            user.native_language or "en",
+            plan.cefr_level,
+        )
+    except Exception:
+        raise HTTPException(
+            status_code=503, detail="The game host is unavailable right now"
+        ) from None
+    return {
+        "ai_guess": guess.lie_index,
+        "player_lie_index": body.lie_index,
+        "ai_caught_lie": guess.lie_index == body.lie_index,
+        "explanation": guess.explanation,
+        "grammar_notes": guess.grammar_notes,
     }
 
 

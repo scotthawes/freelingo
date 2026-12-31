@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Zbývající pokusy:",
     "quiEstCeNewGame": "Nová hra",
     "quiEstCeWin": "Správně — dobře postřehnuto!",
-    "quiEstCeLose": "Došly pokusy — byla to:"
+    "quiEstCeLose": "Došly pokusy — byla to:",
+    "twoTruthsTitle": "Dvě pravdy a jedna lež",
+    "twoTruthsDescription": "Napište tři věty o sobě — dvě pravdivé a jednu vymyšlenou. Najde hostitel lež?",
+    "twoTruthsHowTo": "Napište tři věty o své minulosti. Označte vymyšlenou a hostitel hádá.",
+    "twoTruthsStatement": "Věta",
+    "twoTruthsLieLabel": "Toto je lež",
+    "twoTruthsSubmit": "Nechat hádat",
+    "twoTruthsCaught": "Chycen! Hostitel našel vaši lež.",
+    "twoTruthsWon": "Oklamali jste hostitele!",
+    "twoTruthsAiGuessed": "Hostitel si myslel:",
+    "twoTruthsExplanation": "Proč právě tahle",
+    "twoTruthsGrammarNotes": "Poznámky ke gramatice",
+    "twoTruthsPlayAgain": "Hrát znovu",
+    "twoTruthsError": "Hostitel je právě nedostupný. Zkuste to prosím znovu."
   },
   "nav": {
     "situations": "Každodenní situace",

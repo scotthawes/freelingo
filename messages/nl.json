@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Resterende pogingen:",
     "quiEstCeNewGame": "Nieuw spel",
     "quiEstCeWin": "Correct — goed gezien!",
-    "quiEstCeLose": "Geen pogingen meer — het was:"
+    "quiEstCeLose": "Geen pogingen meer — het was:",
+    "twoTruthsTitle": "Twee waarheden en een leugen",
+    "twoTruthsDescription": "Schrijf drie zinnen over jezelf — twee waar en een verzonnen. Kan de gastheer de leugen vinden?",
+    "twoTruthsHowTo": "Schrijf drie zinnen over je verleden. Markeer de verzonnen zin en de gastheer raadt.",
+    "twoTruthsStatement": "Zin",
+    "twoTruthsLieLabel": "Dit is de leugen",
+    "twoTruthsSubmit": "Laat raden",
+    "twoTruthsCaught": "Betrapt! De gastheer heeft je leugen gevonden.",
+    "twoTruthsWon": "Je hebt de gastheer misleid!",
+    "twoTruthsAiGuessed": "De gastheer dacht:",
+    "twoTruthsExplanation": "Waarom die keuze",
+    "twoTruthsGrammarNotes": "Grammaticanotities",
+    "twoTruthsPlayAgain": "Opnieuw spelen",
+    "twoTruthsError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw."
   },
   "nav": {
     "situations": "Alledaagse situaties",

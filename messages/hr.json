@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Preostali pokušaji:",
     "quiEstCeNewGame": "Nova igra",
     "quiEstCeWin": "Točno — dobro uočeno!",
-    "quiEstCeLose": "Ponestalo pokušaja — bio/bila je to:"
+    "quiEstCeLose": "Ponestalo pokušaja — bio/bila je to:",
+    "twoTruthsTitle": "Dvije istine i laž",
+    "twoTruthsDescription": "Napiši tri rečenice o sebi — dvije istinite i jednu izmišljenu. Može li domaćin pronaći laž?",
+    "twoTruthsHowTo": "Napiši tri rečenice o svojoj prošlosti. Označi izmišljenu i domaćin pogađa.",
+    "twoTruthsStatement": "Rečenica",
+    "twoTruthsLieLabel": "Ovo je laž",
+    "twoTruthsSubmit": "Pusti neka pogodi",
+    "twoTruthsCaught": "Uhićen! Domaćin je pronašao tvoju laž.",
+    "twoTruthsWon": "Prevario si domaćina!",
+    "twoTruthsAiGuessed": "Domaćin je pogodio:",
+    "twoTruthsExplanation": "Zašto taj izbor",
+    "twoTruthsGrammarNotes": "Gramatičke bilješke",
+    "twoTruthsPlayAgain": "Igraj ponovno",
+    "twoTruthsError": "Domaćin trenutno nije dostupan. Pokušaj ponovno."
   },
   "nav": {
     "situations": "Svakodnevne situacije",

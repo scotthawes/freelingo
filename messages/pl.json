@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Pozostałe próby:",
     "quiEstCeNewGame": "Nowa gra",
     "quiEstCeWin": "Dobrze — trafione!",
-    "quiEstCeLose": "Koniec prób — to była/to był:"
+    "quiEstCeLose": "Koniec prób — to była/to był:",
+    "twoTruthsTitle": "Dwie prawdy i jedno kłamstwo",
+    "twoTruthsDescription": "Napisz trzy zdania o sobie — dwa prawdziwe i jedno zmyślone. Czy gospodarz znajdzie kłamstwo?",
+    "twoTruthsHowTo": "Napisz trzy zdania o swojej przeszłości. Oznacz zmyślone, a gospodarz zgaduje.",
+    "twoTruthsStatement": "Zdanie",
+    "twoTruthsLieLabel": "To jest kłamstwo",
+    "twoTruthsSubmit": "Niech zgaduje",
+    "twoTruthsCaught": "Złapany! Gospodarz znalazł twoje kłamstwo.",
+    "twoTruthsWon": "Oszukałeś gospodarza!",
+    "twoTruthsAiGuessed": "Gospodarz odgadł:",
+    "twoTruthsExplanation": "Dlaczego ten wybór",
+    "twoTruthsGrammarNotes": "Notatki gramatyczne",
+    "twoTruthsPlayAgain": "Graj ponownie",
+    "twoTruthsError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie."
   },
   "nav": {
     "situations": "Codzienne sytuacje",

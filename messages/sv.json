@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Gissningar kvar:",
     "quiEstCeNewGame": "Nytt spel",
     "quiEstCeWin": "Rätt — bra sett!",
-    "quiEstCeLose": "Inga gissningar kvar — det var:"
+    "quiEstCeLose": "Inga gissningar kvar — det var:",
+    "twoTruthsTitle": "Två sanningar och en lögn",
+    "twoTruthsDescription": "Skriv tre meningar om dig själv — två sanna och en påhittad. Kan värden hitta lögnen?",
+    "twoTruthsHowTo": "Skriv tre meningar om ditt förflutna. Markera den påhittade och värden gissar.",
+    "twoTruthsStatement": "Mening",
+    "twoTruthsLieLabel": "Det här är lögnen",
+    "twoTruthsSubmit": "Låt honom gissa",
+    "twoTruthsCaught": "Fångad! Värden hittade din lögn.",
+    "twoTruthsWon": "Du lurade värden!",
+    "twoTruthsAiGuessed": "Värden gissade:",
+    "twoTruthsExplanation": "Varför det valet",
+    "twoTruthsGrammarNotes": "Grammatikanteckningar",
+    "twoTruthsPlayAgain": "Spela igen",
+    "twoTruthsError": "Värden är inte tillgänglig just nu. Försök igen."
   },
   "nav": {
     "situations": "Vardagssituationer",

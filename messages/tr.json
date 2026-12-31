@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Kalan tahmin:",
     "quiEstCeNewGame": "Yeni oyun",
     "quiEstCeWin": "Doğru — iyi fark ettin!",
-    "quiEstCeLose": "Tahmin kalmadı — o şuydu:"
+    "quiEstCeLose": "Tahmin kalmadı — o şuydu:",
+    "twoTruthsTitle": "İki doğru, bir yalan",
+    "twoTruthsDescription": "Kendin hakkında üç cümle yaz — ikisi doğru, biri uydurma. Sunucu yalanı bulabilir mi?",
+    "twoTruthsHowTo": "Geçmişin hakkında üç cümle yaz. Uydurma olanı işaretle ve sunucu tahmin etsin.",
+    "twoTruthsStatement": "Cümle",
+    "twoTruthsLieLabel": "Yalan bu",
+    "twoTruthsSubmit": "Tahmin etsin",
+    "twoTruthsCaught": "Yakalandın! Sunucu yalanını buldu.",
+    "twoTruthsWon": "Sunucuyu kandırdın!",
+    "twoTruthsAiGuessed": "Sunucu tahmin etti:",
+    "twoTruthsExplanation": "Neden bu seçim",
+    "twoTruthsGrammarNotes": "Dil bilgisi notları",
+    "twoTruthsPlayAgain": "Tekrar oyna",
+    "twoTruthsError": "Sunucu şu an müsait değil. Lütfen tekrar dene."
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

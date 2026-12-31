@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Осталось попыток:",
     "quiEstCeNewGame": "Новая игра",
     "quiEstCeWin": "Верно — хорошо замечено!",
-    "quiEstCeLose": "Попытки закончились — это был/была:"
+    "quiEstCeLose": "Попытки закончились — это был/была:",
+    "twoTruthsTitle": "Две правды и одна ложь",
+    "twoTruthsDescription": "Напишите три предложения о себе — два правдивых и одно выдуманное. Найдёт ли ведущий ложь?",
+    "twoTruthsHowTo": "Напишите три предложения о своём прошлом. Отметьте выдуманное, и ведущий угадывает.",
+    "twoTruthsStatement": "Предложение",
+    "twoTruthsLieLabel": "Это ложь",
+    "twoTruthsSubmit": "Пусть угадывает",
+    "twoTruthsCaught": "Поймали! Ведущий нашёл вашу ложь.",
+    "twoTruthsWon": "Вы обманули ведущего!",
+    "twoTruthsAiGuessed": "Ведущий предположил:",
+    "twoTruthsExplanation": "Почему именно это",
+    "twoTruthsGrammarNotes": "Заметки по грамматике",
+    "twoTruthsPlayAgain": "Играть снова",
+    "twoTruthsError": "Ведущий сейчас недоступен. Попробуйте ещё раз."
   },
   "nav": {
     "situations": "Повседневные ситуации",

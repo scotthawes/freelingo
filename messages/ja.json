@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "残りの試行回数：",
     "quiEstCeNewGame": "新しいゲーム",
     "quiEstCeWin": "正解です！",
-    "quiEstCeLose": "試行回数終了 — 正解は："
+    "quiEstCeLose": "試行回数終了 — 正解は：",
+    "twoTruthsTitle": "本当のこと2つとうそ1つ",
+    "twoTruthsDescription": "自分についての文を3つ書いてください。本当のこと2つとうその1つです。ホストはうそを見つけられるでしょうか？",
+    "twoTruthsHowTo": "過去についての文を3つ書いてください。うその文をマークすると、ホストが当てます。",
+    "twoTruthsStatement": "文",
+    "twoTruthsLieLabel": "これがうそ",
+    "twoTruthsSubmit": "当ててもらう",
+    "twoTruthsCaught": "見つかった！ホストがうそを見つけました。",
+    "twoTruthsWon": "ホストをだませました！",
+    "twoTruthsAiGuessed": "ホストの予想：",
+    "twoTruthsExplanation": "その選択の理由",
+    "twoTruthsGrammarNotes": "文法メモ",
+    "twoTruthsPlayAgain": "もう一度プレイ",
+    "twoTruthsError": "ホストは現在利用できません。もう一度お試しください。"
   },
   "nav": {
     "situations": "場面別会話",

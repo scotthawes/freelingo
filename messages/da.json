@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Gæt tilbage:",
     "quiEstCeNewGame": "Nyt spil",
     "quiEstCeWin": "Korrekt — godt set!",
-    "quiEstCeLose": "Ingen gæt tilbage — det var:"
+    "quiEstCeLose": "Ingen gæt tilbage — det var:",
+    "twoTruthsTitle": "To sandheder og en løgn",
+    "twoTruthsDescription": "Skriv tre sætninger om dig selv — to sande og en opfundet. Kan værten finde løgnen?",
+    "twoTruthsHowTo": "Skriv tre sætninger om din fortid. Markér den opfundne, og værten gætter.",
+    "twoTruthsStatement": "Sætning",
+    "twoTruthsLieLabel": "Dette er løgnen",
+    "twoTruthsSubmit": "Lad ham gætte",
+    "twoTruthsCaught": "Fanget! Værten fandt din løgn.",
+    "twoTruthsWon": "Du narrede værten!",
+    "twoTruthsAiGuessed": "Værten gættede:",
+    "twoTruthsExplanation": "Hvorfor det valg",
+    "twoTruthsGrammarNotes": "Grammatiknoter",
+    "twoTruthsPlayAgain": "Spil igen",
+    "twoTruthsError": "Værten er ikke tilgængelig lige nu. Prøv igen."
   },
   "nav": {
     "situations": "Hverdagssituationer",

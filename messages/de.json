@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "Übrige Versuche:",
     "quiEstCeNewGame": "Neues Spiel",
     "quiEstCeWin": "Richtig — gut erkannt!",
-    "quiEstCeLose": "Keine Versuche mehr — es war:"
+    "quiEstCeLose": "Keine Versuche mehr — es war:",
+    "twoTruthsTitle": "Zwei Wahrheiten, eine Lüge",
+    "twoTruthsDescription": "Schreibe drei Sätze über dich — zwei wahr, einer erfunden. Kann der Gastgeber die Lüge finden?",
+    "twoTruthsHowTo": "Schreibe drei Sätze über deine Vergangenheit. Markiere den erfundenen und der Gastgeber rät.",
+    "twoTruthsStatement": "Satz",
+    "twoTruthsLieLabel": "Das ist die Lüge",
+    "twoTruthsSubmit": "Raten lassen",
+    "twoTruthsCaught": "Erwischt! Der Gastgeber hat deine Lüge gefunden.",
+    "twoTruthsWon": "Du hast den Gastgeber getäuscht!",
+    "twoTruthsAiGuessed": "Der Gastgeber dachte:",
+    "twoTruthsExplanation": "Warum diese Wahl",
+    "twoTruthsGrammarNotes": "Grammatikhinweise",
+    "twoTruthsPlayAgain": "Nochmal spielen",
+    "twoTruthsError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen."
   },
   "nav": {
     "situations": "Alltagssituationen",

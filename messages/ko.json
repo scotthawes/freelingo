@@ -567,7 +567,20 @@
     "quiEstCeGuessesLeft": "남은 시도:",
     "quiEstCeNewGame": "새 게임",
     "quiEstCeWin": "정답입니다!",
-    "quiEstCeLose": "시도 횟수 종료 — 정답은:"
+    "quiEstCeLose": "시도 횟수 종료 — 정답은:",
+    "twoTruthsTitle": "진실 두 개와 거짓말 하나",
+    "twoTruthsDescription": "자신에 대한 문장 세 개를 쓰세요 — 진실 두 개와 지어낸 문장 하나입니다. 사회자가 거짓말을 찾을 수 있을까요?",
+    "twoTruthsHowTo": "과거에 대한 문장 세 개를 쓰세요. 지어낸 문장을 표시하면 사회자가 추측합니다.",
+    "twoTruthsStatement": "문장",
+    "twoTruthsLieLabel": "이게 거짓말",
+    "twoTruthsSubmit": "추측하게 하기",
+    "twoTruthsCaught": "잡혔습니다! 사회자가 거짓말을 찾았습니다.",
+    "twoTruthsWon": "사회자를 속였습니다!",
+    "twoTruthsAiGuessed": "사회자의 추측:",
+    "twoTruthsExplanation": "왜 그 선택인지",
+    "twoTruthsGrammarNotes": "문법 노트",
+    "twoTruthsPlayAgain": "다시 플레이",
+    "twoTruthsError": "사회자가 지금 이용할 수 없습니다. 다시 시도해 주세요."
   },
   "nav": {
     "situations": "상황별 회화",

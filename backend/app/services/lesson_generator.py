@@ -204,6 +204,53 @@ def _shuffle_answer_options(exercise: ExerciseContent) -> None:
         shuffle(exercise.options)
 
 
+PRODUCTION_EXERCISE_TYPES = {"fill_blank", "free_write", "pronunciation"}
+
+
+def _production_gate_closed(previous_lessons: list[dict[str, Any]] | None) -> bool:
+    """True when the most recent lesson with production results has any failure.
+
+    This is the aid-fading gate (prompt rule 16): while production is below
+    100%, free-write aids (sentence starters) must not be withdrawn.
+    """
+    for lesson in reversed(previous_lessons or []):
+        results = [
+            result
+            for result in _as_list(lesson.get("exercise_results"))
+            if isinstance(result, dict)
+            and result.get("exercise_type") in PRODUCTION_EXERCISE_TYPES
+            and result.get("score") is not None
+        ]
+        if results:
+            return any(float(result["score"]) < 1 for result in results)
+    return False
+
+
+def _inject_fallback_starters(lesson: LessonContent) -> None:
+    """Give unaided free-writes starters built from the lesson's own examples."""
+    starters: list[str] = []
+    explanation = lesson.explanation
+    examples = (
+        explanation.get("examples") if isinstance(explanation, dict) else explanation.examples
+    ) or []
+    for example in examples:
+        sentence = (
+            example.get("sentence", "")
+            if isinstance(example, dict)
+            else (getattr(example, "sentence", "") or "")
+        )
+        words = sentence.split()
+        if len(words) >= 3:
+            starters.append(" ".join(words[:5]) + " …")
+        if len(starters) >= 3:
+            break
+    if not starters:
+        return
+    for exercise in lesson.exercises:
+        if exercise.type == "free_write" and not exercise.options:
+            exercise.options = list(starters)
+
+
 async def generate_lesson(
     cefr_level: str,
     lesson_type: str,
@@ -240,10 +287,32 @@ async def generate_lesson(
         previous_lessons_summary=build_previous_lessons_summary(previous_lessons or []),
     )
 
+    schema = ListeningLessonContent if lesson_type == "listening" else LessonContent
+    gate_closed = _production_gate_closed(previous_lessons)
     lesson = await llm_adapter.structured_output(
-        [{"role": "system", "content": prompt}],
-        ListeningLessonContent if lesson_type == "listening" else LessonContent,
+        [{"role": "system", "content": prompt}], schema
     )
+    if gate_closed:
+        def _violates_gate(candidate: LessonContent) -> bool:
+            return any(
+                exercise.type == "free_write" and not exercise.options
+                for exercise in candidate.exercises
+            )
+
+        if _violates_gate(lesson):
+            # One corrective retry (same pattern as game generation), then a
+            # deterministic fallback so a violating lesson is never persisted.
+            retry_prompt = (
+                prompt
+                + "\n\nPrevious candidate rejected: a free_write exercise had empty "
+                "options, but aids must remain until production is fully correct. "
+                "Give every free_write 2-4 tappable sentence starters."
+            )
+            lesson = await llm_adapter.structured_output(
+                [{"role": "system", "content": retry_prompt}], schema
+            )
+            if _violates_gate(lesson):
+                _inject_fallback_starters(lesson)
     if lesson_type == "listening" and not any(
         exercise.type == "listening" for exercise in lesson.exercises
     ):

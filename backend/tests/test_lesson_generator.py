@@ -651,6 +651,131 @@ class TestGenerateLessonPreviousLessons:
         assert "ALREADY GENERATED LESSONS OF THIS UNIT" in prompt
         assert "Wir haben ein Hotel gebucht." in prompt
 
+    @staticmethod
+    def _lesson_with_free_write(options: list[str] | None) -> LessonContent:
+        return LessonContent(
+            lesson_type="writing",
+            title="Perfekt — Lektion 2",
+            cefr_level="A2",
+            unit_id="a2_unit_1",
+            explanation={
+                "text": "Text.",
+                "key_points": [],
+                "examples": [
+                    {"sentence": "Wir haben ein Hotel gestern gebucht.", "note": ""}
+                ],
+            },
+            exercises=[
+                ExerciseContent(
+                    type="free_write",
+                    question="Schreibe über deine Reise.",
+                    options=options,
+                    correct="Wir sind nach Berlin gefahren.",
+                    explanation="Wegen.",
+                )
+            ],
+            vocabulary=[],
+            grammar_refs=[],
+        )
+
+    _FAILED_PRODUCTION = [
+        {
+            "title": "Perfekt — Lektion 1",
+            "lesson_type": "grammar",
+            "content": {"explanation": {"text": "x", "examples": []}, "vocabulary": []},
+            "exercise_results": [
+                {
+                    "exercise_type": "fill_blank",
+                    "question": "q",
+                    "user_answer": "falsch",
+                    "correct_answer": "richtig",
+                    "score": 0,
+                }
+            ],
+        }
+    ]
+
+    @pytest.mark.asyncio
+    async def test_aid_gate_retries_when_free_write_loses_starters(self):
+        from app.services.lesson_generator import generate_lesson
+
+        mock_llm = AsyncMock(
+            side_effect=[
+                self._lesson_with_free_write([]),
+                self._lesson_with_free_write(["Gestern sind wir …"]),
+            ]
+        )
+        with patch("app.services.lesson_generator.llm_adapter.structured_output", mock_llm):
+            lesson = await generate_lesson(
+                cefr_level="A2",
+                lesson_type="writing",
+                topic="Perfekt",
+                week=1,
+                day=2,
+                unit_id="a2_unit_1",
+                target_language="de-DE",
+                previous_lessons=self._FAILED_PRODUCTION,
+            )
+
+        assert mock_llm.await_count == 2
+        assert lesson.exercises[0].options == ["Gestern sind wir …"]
+
+    @pytest.mark.asyncio
+    async def test_aid_gate_injects_fallback_starters_after_failed_retry(self):
+        from app.services.lesson_generator import generate_lesson
+
+        mock_llm = AsyncMock(
+            side_effect=[self._lesson_with_free_write([]), self._lesson_with_free_write([])]
+        )
+        with patch("app.services.lesson_generator.llm_adapter.structured_output", mock_llm):
+            lesson = await generate_lesson(
+                cefr_level="A2",
+                lesson_type="writing",
+                topic="Perfekt",
+                week=1,
+                day=2,
+                unit_id="a2_unit_1",
+                target_language="de-DE",
+                previous_lessons=self._FAILED_PRODUCTION,
+            )
+
+        assert mock_llm.await_count == 2
+        assert lesson.exercises[0].options == ["Wir haben ein Hotel gestern …"]
+
+    @pytest.mark.asyncio
+    async def test_aid_gate_open_when_production_was_perfect(self):
+        from app.services.lesson_generator import generate_lesson
+
+        perfect = [
+            {
+                **self._FAILED_PRODUCTION[0],
+                "exercise_results": [
+                    {
+                        "exercise_type": "fill_blank",
+                        "question": "q",
+                        "user_answer": "richtig",
+                        "correct_answer": "richtig",
+                        "score": 1,
+                    }
+                ],
+            }
+        ]
+        mock_llm = AsyncMock(return_value=self._lesson_with_free_write([]))
+        with patch("app.services.lesson_generator.llm_adapter.structured_output", mock_llm):
+            lesson = await generate_lesson(
+                cefr_level="A2",
+                lesson_type="writing",
+                topic="Perfekt",
+                week=1,
+                day=2,
+                unit_id="a2_unit_1",
+                target_language="de-DE",
+                previous_lessons=perfect,
+            )
+
+        assert mock_llm.await_count == 1
+        assert lesson.exercises[0].options == []
+
     @pytest.mark.asyncio
     async def test_first_lesson_of_a_unit_gets_no_previous_lessons_block(self):
         from app.services.lesson_generator import generate_lesson

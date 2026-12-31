@@ -224,8 +224,12 @@ count, a recognition tally (`multiple_choice`/`listening`), a production tally
 (`fill_blank`/`free_write`/`pronunciation`), and up to four failed exercises with the question,
 the student's answer, and the correct answer. "Fully correct" means an exercise score of 1.
 These rules live in the lesson-generation prompt (constraints 13–16 in
-`backend/app/services/prompts/lesson.py`); they are interpreted by the model at generation
-time, not enforced deterministically by backend code.
+`backend/app/services/prompts/lesson.py`) and are interpreted by the model at generation
+time. One part is also enforced deterministically: when the most recent lesson with
+production results contains any production failure, a generated `free_write` with empty
+options triggers one corrective retry and, if still unaided, deterministic starter
+injection from the generated lesson's own examples — a gate-violating lesson is never
+persisted. The remaining adaptation rules stay prompt-interpreted.
 
 Difficulty scaling means changing scaffolding and exercise demand, not changing the CEFR level
 or the curriculum point:

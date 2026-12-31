@@ -262,17 +262,6 @@ export default function ConjugationPage() {
     nextPrompt()
   }
 
-  const weakest = [...mastery]
-    .filter((m) => m.total > 0)
-    .sort((a, b) => a.correct / a.total - b.correct / b.total || b.total - a.total)
-    .slice(0, 5)
-
-  const practiceCombo = (entry: MasteryEntry) => {
-    setTense(entry.tense as Tense)
-    setSelectedVerb(entry.infinitive)
-    setPrompt(null)
-    setPhase('drill')
-  }
 
   const promptAid: AidLevel | null = prompt
     ? aidLevelFor(masteryFor(prompt.infinitive, tense))
@@ -393,29 +382,6 @@ export default function ConjugationPage() {
               ))}
             </div>
           </div>
-
-          {weakest.length > 0 && (
-            <div>
-              <p className="text-fl-muted-1 mb-2 text-sm font-medium">
-                {t('weakestTitle')}
-              </p>
-              <div className="flex flex-wrap gap-1.5">
-                {weakest.map((entry) => (
-                  <button
-                    key={`${entry.infinitive}-${entry.tense}`}
-                    type="button"
-                    onClick={() => practiceCombo(entry)}
-                    className="border-fl-border bg-fl-surface-2 rounded-full border px-3 py-1.5 text-sm"
-                  >
-                    <span className="text-fl-fg font-semibold">{entry.infinitive}</span>{' '}
-                    <span className="text-fl-muted-1">
-                      {t(`tense_${entry.tense}`)}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
-          )}
 
           <button
             type="button"
@@ -558,20 +524,6 @@ export default function ConjugationPage() {
       {phase === 'summary' && (
         <div className="border-fl-border bg-fl-surface flex min-h-0 flex-1 flex-col items-center justify-center gap-3 overflow-y-auto rounded-2xl border p-6 text-center shadow-sm">
           <p className="text-fl-fg text-2xl font-bold">{t('summaryTitle')}</p>
-          {weakest.length > 0 && (
-            <div className="flex flex-wrap justify-center gap-1.5">
-              {weakest.slice(0, 3).map((entry) => (
-                <button
-                  key={`${entry.infinitive}-${entry.tense}`}
-                  type="button"
-                  onClick={() => practiceCombo(entry)}
-                  className="border-fl-border bg-fl-surface-2 rounded-full border px-3 py-1.5 text-sm"
-                >
-                  {entry.infinitive} · {t(`tense_${entry.tense}`)}
-                </button>
-              ))}
-            </div>
-          )}
           <div className="flex gap-2">
             <button
               type="button"

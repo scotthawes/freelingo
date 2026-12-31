@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Erreurs de grammaire",
     "sessionUpNext": "D'abord",
     "sessionScopeEmpty": "Aucune carte dans cette sélection — choisis-en une autre.",
-    "deckTools": "Outils du paquet"
+    "deckTools": "Outils du paquet",
+    "swipeHint": "Glisse à droite pour révéler · à gauche Encore · à droite Bien"
   },
   "chat": {
     "title": "Lingu, votre tuteur",

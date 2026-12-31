@@ -817,6 +817,20 @@ function FlashcardsContent({
                   setDragX(0)
                 }}
               >
+                <div
+                  aria-hidden="true"
+                  className="border-fl-error-fg text-fl-error-fg pointer-events-none absolute top-3 left-3 z-20 rounded-full border-2 px-3 py-1 font-bold"
+                  style={{ opacity: dragX < 0 ? Math.min(1, -dragX / 80) : 0 }}
+                >
+                  {t('again')}
+                </div>
+                <div
+                  aria-hidden="true"
+                  className="border-fl-success text-fl-success pointer-events-none absolute top-3 right-3 z-20 rounded-full border-2 px-3 py-1 font-bold"
+                  style={{ opacity: dragX > 0 ? Math.min(1, dragX / 80) : 0 }}
+                >
+                  {t('good')}
+                </div>
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
                   <div className="flex items-center gap-2">
                     <span className="text-fl-muted-1 text-sm font-medium">
@@ -896,6 +910,9 @@ function FlashcardsContent({
                 </button>
               </div>
               </div>
+              <p className="text-fl-muted-2 text-center text-xs sm:hidden">
+                {t('swipeHint')}
+              </p>
 
               {flipped && (
                 <div
@@ -918,7 +935,7 @@ function FlashcardsContent({
                       {t('ratingHelp')}
                     </p>
                   </div>
-                  <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                  <div className="hidden gap-3 sm:grid sm:grid-cols-4">
                     {[
                       {
                         key: 'again',

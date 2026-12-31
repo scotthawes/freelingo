@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Dil bilgisi hataları",
     "sessionUpNext": "Önce",
     "sessionScopeEmpty": "Bu kapsamda kart yok — başka birini seç.",
-    "deckTools": "Deste araçları"
+    "deckTools": "Deste araçları",
+    "swipeHint": "Açmak için sağa kaydır · sola Tekrar · sağa İyi"
   },
   "chat": {
     "title": "Lingu, eğitmeniniz",

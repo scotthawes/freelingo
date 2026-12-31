@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Grammar errors",
     "sessionUpNext": "Up first",
     "sessionScopeEmpty": "No cards in this scope — pick another.",
-    "deckTools": "Deck tools"
+    "deckTools": "Deck tools",
+    "swipeHint": "Swipe right to reveal · swipe left Again · swipe right Good"
   },
   "chat": {
     "title": "Lingu, your tutor",

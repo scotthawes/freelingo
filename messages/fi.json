@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Kielioppivirheet",
     "sessionUpNext": "Ensin vuorossa",
     "sessionScopeEmpty": "Ei kortteja tässä laajuudessa — valitse toinen.",
-    "deckTools": "Pakan työkalut"
+    "deckTools": "Pakan työkalut",
+    "swipeHint": "Pyyhkäise oikealle paljastaaksesi · vasen Uudelleen · oikea Hyvä"
   },
   "chat": {
     "title": "Lingu, oma opettajasi",

@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Gramatické chyby",
     "sessionUpNext": "První na řadě",
     "sessionScopeEmpty": "V tomto rozsahu nejsou karty — vyberte jiný.",
-    "deckTools": "Nástroje balíčku"
+    "deckTools": "Nástroje balíčku",
+    "swipeHint": "Přejeďte doprava pro odhalení · doleva Znovu · doprava Dobře"
   },
   "chat": {
     "title": "Lingu, váš lektor",

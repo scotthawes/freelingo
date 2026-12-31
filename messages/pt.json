@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Erros de gramática",
     "sessionUpNext": "Primeiro",
     "sessionScopeEmpty": "Sem cartões neste âmbito — escolhe outro.",
-    "deckTools": "Ferramentas do baralho"
+    "deckTools": "Ferramentas do baralho",
+    "swipeHint": "Desliza para a direita para revelar · esquerda Outra vez · direita Bom"
   },
   "chat": {
     "title": "Lingu, o seu tutor",

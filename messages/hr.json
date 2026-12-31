@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Gramatičke pogreške",
     "sessionUpNext": "Prve na redu",
     "sessionScopeEmpty": "Nema karata u ovom opsegu — odaberi drugi.",
-    "deckTools": "Alati špila"
+    "deckTools": "Alati špila",
+    "swipeHint": "Prijeđi prstom desno za otkrivanje · lijevo Ponovno · desno Dobro"
   },
   "chat": {
     "title": "Lingu, tvoj učitelj",

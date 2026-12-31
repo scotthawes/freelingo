@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Erori de gramatică",
     "sessionUpNext": "Primii",
     "sessionScopeEmpty": "Nicio carte în acest domeniu — alege altul.",
-    "deckTools": "Instrumentele pachetului"
+    "deckTools": "Instrumentele pachetului",
+    "swipeHint": "Glisează la dreapta pentru a revela · stânga Din nou · dreapta Bine"
   },
   "chat": {
     "title": "Lingu, tutorele tău",

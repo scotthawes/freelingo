@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Grammatikfehler",
     "sessionUpNext": "Zuerst dran",
     "sessionScopeEmpty": "Keine Karten in diesem Bereich — wähle einen anderen.",
-    "deckTools": "Deck-Werkzeuge"
+    "deckTools": "Deck-Werkzeuge",
+    "swipeHint": "Nach rechts wischen zum Aufdecken · links Wiederholen · rechts Gut"
   },
   "chat": {
     "title": "Lingu, dein Tutor",

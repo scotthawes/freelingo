@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "문법 오류",
     "sessionUpNext": "먼저 등장",
     "sessionScopeEmpty": "이 범위에 카드가 없습니다. 다른 범위를 선택하세요.",
-    "deckTools": "덱 도구"
+    "deckTools": "덱 도구",
+    "swipeHint": "오른쪽으로 밀어 공개 · 왼쪽 다시 · 오른쪽 좋음"
   },
   "chat": {
     "title": "나의 튜터 Lingu",

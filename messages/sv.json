@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Grammatikfel",
     "sessionUpNext": "Först ut",
     "sessionScopeEmpty": "Inga kort i detta omfång — välj ett annat.",
-    "deckTools": "Lekverktyg"
+    "deckTools": "Lekverktyg",
+    "swipeHint": "Svep höger för att visa · vänster Igen · höger Bra"
   },
   "chat": {
     "title": "Lingu, din handledare",

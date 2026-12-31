@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "文法ミス",
     "sessionUpNext": "最初に登場",
     "sessionScopeEmpty": "この範囲にカードがありません。別の範囲を選んでください。",
-    "deckTools": "デッキツール"
+    "deckTools": "デッキツール",
+    "swipeHint": "右にスワイプで公開 · 左にふたたび · 右によい"
   },
   "chat": {
     "title": "あなたのチューター Lingu",

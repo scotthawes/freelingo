@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Błędy gramatyczne",
     "sessionUpNext": "Najpierw",
     "sessionScopeEmpty": "Brak kart w tym zakresie — wybierz inny.",
-    "deckTools": "Narzędzia talii"
+    "deckTools": "Narzędzia talii",
+    "swipeHint": "Przesuń w prawo, aby odkryć · w lewo Jeszcze raz · w prawo Dobrze"
   },
   "chat": {
     "title": "Lingu, Twój korepetytor",

@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Grammatikfejl",
     "sessionUpNext": "Først",
     "sessionScopeEmpty": "Ingen kort i dette område — vælg et andet.",
-    "deckTools": "Deck-værktøjer"
+    "deckTools": "Deck-værktøjer",
+    "swipeHint": "Stryg til højre for at afsløre · venstre Igen · højre God"
   },
   "chat": {
     "title": "Lingu, din sproglærer",

@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "Grammaticafouten",
     "sessionUpNext": "Eerst aan de beurt",
     "sessionScopeEmpty": "Geen kaarten in dit bereik — kies een andere.",
-    "deckTools": "Decktools"
+    "deckTools": "Decktools",
+    "swipeHint": "Veeg naar rechts om te onthullen · links Opnieuw · rechts Goed"
   },
   "chat": {
     "title": "Lingu, jouw tutor",

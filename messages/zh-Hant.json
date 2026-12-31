@@ -1426,7 +1426,8 @@
     "sessionScopeGrammar": "語法錯誤",
     "sessionUpNext": "先出現",
     "sessionScopeEmpty": "此範圍沒有卡片——請選擇其他範圍。",
-    "deckTools": "牌組工具"
+    "deckTools": "牌組工具",
+    "swipeHint": "向右滑動揭開 · 向左再來 · 向右良好"
   },
   "chat": {
     "title": "你的導師 Lingu",

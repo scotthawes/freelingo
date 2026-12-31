@@ -246,7 +246,11 @@ STRICT CONSTRAINTS:
        sentence and asking what is wrong / which version is correct, with options
        that differ in the taught point only.
     f. FREE WRITE (last, when lesson type allows): a concrete personal task with
-       explicit length and 2-4 sentence-starter options, building on (d).
+       explicit length (A1/A2: 2-3 sentences only) and 2-4 options that are
+       TAPPABLE SENTENCE STARTERS or useful phrases in {target_language_name}
+       (e.g. "L'été dernier, j'ai visité …") — the UI inserts them into the
+       student's answer at the cursor. Options must NOT be generic guidelines,
+       rubrics or instructions; every option must be text worth inserting.
     - native_hint (pre-answer) must nudge the CONCEPT ("Is this a finished event or
       the background scene?"), never the form ("use avoir").
     - native_explanation (post-answer) must explain the DECISION in plain words in
@@ -416,8 +420,8 @@ Return a JSON object using this exact schema:
       "question": "[writing prompt in {target_language_name} with a specific task and requirements]",
       "question_translation": "[writing instructions translated into {native_language_name}, without a model answer; null if native_language_name is none]",
       "options": [
-        "[guideline or constraint for the student]",
-        "[another guideline]"
+        "[tappable sentence starter in {target_language_name}, e.g. a beginning the student can insert and complete]",
+        "[another sentence starter or useful phrase]"
       ],
       "correct": "[model answer in {target_language_name}]",
       "explanation": "[which skill or grammar point this exercise evaluates]",

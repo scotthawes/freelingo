@@ -489,6 +489,7 @@ function LessonContent() {
   const [nativeExplanationOpen, setNativeExplanationOpen] = useState(false)
   const [lessonStep, setLessonStep] = useState(0)
   const exerciseSwipeStartX = useRef<number | null>(null)
+  const freeWriteRef = useRef<HTMLTextAreaElement>(null)
   useEffect(() => {
     setLessonStep(0)
   }, [id])
@@ -1928,9 +1929,50 @@ function LessonContent() {
                       )}
                     </div>
                   ) : (
-                    <textarea
-                      className={cn(
-                        getTargetLanguageTextClass(targetLanguageCode),
+                    <>
+                      {!isEvaluated &&
+                        !isReview &&
+                        exercise.exercise_type === 'free_write' &&
+                        exercise.options &&
+                        exercise.options.length > 0 && (
+                          <div className="mb-2 flex flex-wrap gap-1.5">
+                            {exercise.options.map((starter, i) => (
+                              <button
+                                key={i}
+                                type="button"
+                                onClick={() => {
+                                  const el = freeWriteRef.current
+                                  const insertion = starter.endsWith(' ')
+                                    ? starter
+                                    : `${starter} `
+                                  if (!el) {
+                                    setAnswer((prev) => prev + insertion)
+                                    return
+                                  }
+                                  const start = el.selectionStart ?? answer.length
+                                  const end = el.selectionEnd ?? answer.length
+                                  const next =
+                                    answer.slice(0, start) +
+                                    insertion +
+                                    answer.slice(end)
+                                  setAnswer(next)
+                                  requestAnimationFrame(() => {
+                                    el.focus()
+                                    const pos = start + insertion.length
+                                    el.setSelectionRange(pos, pos)
+                                  })
+                                }}
+                                className="border-fl-accent bg-fl-surface-2 text-fl-fg-2 hover:border-fl-accent rounded-full border px-3 py-1 text-sm italic"
+                              >
+                                {starter}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                      <textarea
+                        ref={freeWriteRef}
+                        className={cn(
+                          getTargetLanguageTextClass(targetLanguageCode),
                         'bg-fl-bg border-fl-border text-fl-fg placeholder:text-fl-muted-4 focus:border-fl-border-2 min-h-[90px] w-full resize-y border px-4 py-3 transition-colors focus:outline-none disabled:opacity-100',
                         isEvaluated && 'pr-10',
                         isEvaluated &&
@@ -1945,6 +1987,7 @@ function LessonContent() {
                       onChange={(e) => setAnswer(e.target.value)}
                       disabled={isEvaluated || isReview || operationPending}
                     />
+                    </>
                   )}
                   {isEvaluated && (
                     <span

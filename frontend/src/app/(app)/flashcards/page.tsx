@@ -938,7 +938,8 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('again')}
                       onClick={() => void reviewCard(0)}
-                      className="border-fl-error-fg/70 text-fl-error-fg bg-fl-error-fg/15 absolute bottom-3 left-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="text-fl-error-fg bg-fl-error-fg/25 absolute bottom-0 left-0 z-20 hidden h-28 w-28 flex-col items-start justify-end pb-3 pl-3 max-sm:flex sm:h-32 sm:w-32"
+                      style={{ clipPath: 'polygon(0 0, 0 100%, 100% 100%)' }}
                     >
                       <X className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('again')}</span>
@@ -947,7 +948,8 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('hard')}
                       onClick={() => void reviewCard(3)}
-                      className="border-fl-warning/70 text-fl-warning bg-fl-warning/15 absolute top-3 left-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="text-fl-warning bg-fl-warning/25 absolute top-0 left-0 z-20 hidden h-28 w-28 flex-col items-start justify-start pt-3 pl-3 max-sm:flex sm:h-32 sm:w-32"
+                      style={{ clipPath: 'polygon(0 0, 100% 0, 0 100%)' }}
                     >
                       <Minus className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('hard')}</span>
@@ -956,7 +958,8 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('easy')}
                       onClick={() => void reviewCard(5)}
-                      className="border-fl-accent text-fl-accent-fg bg-fl-accent absolute top-3 right-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2"
+                      className="text-fl-accent-fg bg-fl-accent absolute top-0 right-0 z-20 hidden h-28 w-28 flex-col items-end justify-start pt-3 pr-3 max-sm:flex sm:h-32 sm:w-32"
+                      style={{ clipPath: 'polygon(0 0, 100% 0, 100% 100%)' }}
                     >
                       <Star className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('easy')}</span>
@@ -965,7 +968,8 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('good')}
                       onClick={() => void reviewCard(4)}
-                      className="border-fl-success/70 text-fl-success bg-fl-success/15 absolute right-3 bottom-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="text-fl-success bg-fl-success/25 absolute right-0 bottom-0 z-20 hidden h-28 w-28 flex-col items-end justify-end pb-3 pr-3 max-sm:flex sm:h-32 sm:w-32"
+                      style={{ clipPath: 'polygon(100% 0, 100% 100%, 0 100%)' }}
                     >
                       <Check className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('good')}</span>

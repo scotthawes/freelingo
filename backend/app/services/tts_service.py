@@ -25,10 +25,31 @@ def get_tts_audio_format(service: object) -> tuple[str, str]:
     return "mp3", "audio/mpeg"
 
 
+# Kokoro voices are language-specific: the voice carries the phonemizer, so
+# French text spoken with the default English voice sounds foreign-accented
+# and robotic. Map language prefixes to a voice of the right language.
+_KOKORO_VOICE_BY_LANGUAGE = {
+    "fr": "ff_siwis",
+    "es": "ef_dora",
+    "it": "if_sara",
+    "pt": "pf_dora",
+    "ja": "jf_alpha",
+    "zh": "zf_xiaobei",
+    "hi": "hf_alpha",
+}
+
+
 class KokoroTTSService:
     def __init__(self, base_url: str, voice: str) -> None:
         self.base_url = base_url
         self.voice = voice
+
+    def _voice_for(self, voice: str | None, language: str | None) -> str:
+        prefix = (language or "").replace("_", "-").split("-")[0].lower()
+        mapped = _KOKORO_VOICE_BY_LANGUAGE.get(prefix)
+        if mapped and (voice is None or voice == self.voice):
+            return mapped
+        return voice or self.voice
 
     async def health(self) -> None:
         """Raise if Kokoro is unreachable."""
@@ -40,14 +61,13 @@ class KokoroTTSService:
         self, text: str, voice: str | None = None, language: str | None = None
     ) -> bytes:
         """Call Kokoro-FastAPI and return MP3 audio bytes."""
-        _ = language  # Kokoro handles language via the voice model itself
         async with httpx.AsyncClient() as client:
             response = await client.post(
                 f"{self.base_url}/v1/audio/speech",
                 json={
                     "model": "kokoro",
                     "input": text,
-                    "voice": voice or self.voice,
+                    "voice": self._voice_for(voice, language),
                     "response_format": "mp3",
                 },
                 timeout=30.0,

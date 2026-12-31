@@ -501,3 +501,22 @@ def test_openai_speech_models_come_from_dotenv_without_fallback(tmp_path, monkey
     missing = Settings(_env_file=None)
     assert not missing.OPENAI_TTS_MODEL
     assert not missing.OPENAI_STT_MODEL
+
+
+class TestKokoroVoiceForLanguage:
+    def test_french_uses_french_voice_not_configured_default(self):
+        service = KokoroTTSService("http://kokoro:8880", "af_heart")
+        assert service._voice_for(None, "fr-FR") == "ff_siwis"
+
+    def test_explicit_other_voice_is_respected(self):
+        service = KokoroTTSService("http://kokoro:8880", "af_heart")
+        assert service._voice_for("am_michael", "fr-FR") == "am_michael"
+
+    def test_english_and_unknown_language_keep_configured_voice(self):
+        service = KokoroTTSService("http://kokoro:8880", "af_heart")
+        assert service._voice_for(None, "en-GB") == "af_heart"
+        assert service._voice_for(None, None) == "af_heart"
+
+    def test_spanish_maps_to_spanish_voice(self):
+        service = KokoroTTSService("http://kokoro:8880", "af_heart")
+        assert service._voice_for(None, "es-ES") == "ef_dora"

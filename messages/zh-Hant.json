@@ -618,7 +618,16 @@
     "stationNext": "下一個",
     "stationScore": "得分：",
     "stationDone": "旅程完成——你的得分：",
-    "stationPlayAgain": "再玩一次"
+    "stationPlayAgain": "再玩一次",
+    "spotTitle": "找不同",
+    "spotDescription": "找出兩幅圖片之間的不同之處。",
+    "spotHowTo": "發現不同時，點擊第二幅圖片中的一個格子。",
+    "spotImage1": "圖片 1",
+    "spotImage2": "圖片 2",
+    "spotFound": "已找到的不同：",
+    "spotMistakes": "錯誤：",
+    "spotDone": "所有不同都找到了！",
+    "spotPlayAgain": "新圖片"
   },
   "nav": {
     "situations": "生活情境對話",

@@ -618,7 +618,16 @@
     "stationNext": "Înainte",
     "stationScore": "Scor:",
     "stationDone": "Călătorie încheiată — scorul tău:",
-    "stationPlayAgain": "Joacă din nou"
+    "stationPlayAgain": "Joacă din nou",
+    "spotTitle": "Găsește diferențele",
+    "spotDescription": "Găsește cele cinci diferențe dintre cele două imagini.",
+    "spotHowTo": "Atinge un pătrat din a doua imagine când vezi o diferență.",
+    "spotImage1": "Imaginea 1",
+    "spotImage2": "Imaginea 2",
+    "spotFound": "Diferențe găsite:",
+    "spotMistakes": "Greșeli:",
+    "spotDone": "Toate diferențele găsite!",
+    "spotPlayAgain": "Imagini noi"
   },
   "nav": {
     "situations": "Situații cotidiene",

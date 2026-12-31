@@ -618,7 +618,16 @@
     "stationNext": "Nästa",
     "stationScore": "Poäng:",
     "stationDone": "Resan klar — din poäng:",
-    "stationPlayAgain": "Spela igen"
+    "stationPlayAgain": "Spela igen",
+    "spotTitle": "Hitta skillnaderna",
+    "spotDescription": "Hitta de fem skillnaderna mellan de två bilderna.",
+    "spotHowTo": "Tryck på en ruta i andra bilden när du ser en skillnad.",
+    "spotImage1": "Bild 1",
+    "spotImage2": "Bild 2",
+    "spotFound": "Hittade skillnader:",
+    "spotMistakes": "Misstag:",
+    "spotDone": "Alla skillnader hittade!",
+    "spotPlayAgain": "Nya bilder"
   },
   "nav": {
     "situations": "Vardagssituationer",

@@ -618,7 +618,16 @@
     "stationNext": "Sljedeće",
     "stationScore": "Bodovi:",
     "stationDone": "Putovanje završeno — tvoji bodovi:",
-    "stationPlayAgain": "Igraj ponovno"
+    "stationPlayAgain": "Igraj ponovno",
+    "spotTitle": "Pronađi razlike",
+    "spotDescription": "Pronađi pet razlika između dviju slika.",
+    "spotHowTo": "Dodirni polje na drugoj slici kad uočiš razliku.",
+    "spotImage1": "Slika 1",
+    "spotImage2": "Slika 2",
+    "spotFound": "Pronađene razlike:",
+    "spotMistakes": "Pogreške:",
+    "spotDone": "Sve razlike pronađene!",
+    "spotPlayAgain": "Nove slike"
   },
   "nav": {
     "situations": "Svakodnevne situacije",

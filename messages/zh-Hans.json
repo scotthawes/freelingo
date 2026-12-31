@@ -618,7 +618,16 @@
     "stationNext": "下一个",
     "stationScore": "得分：",
     "stationDone": "旅程完成——你的得分：",
-    "stationPlayAgain": "再玩一次"
+    "stationPlayAgain": "再玩一次",
+    "spotTitle": "找不同",
+    "spotDescription": "找出两幅图片之间的五处不同。",
+    "spotHowTo": "发现不同时，点击第二幅图片中的一个格子。",
+    "spotImage1": "图片 1",
+    "spotImage2": "图片 2",
+    "spotFound": "已找到的不同：",
+    "spotMistakes": "错误：",
+    "spotDone": "所有不同都找到了！",
+    "spotPlayAgain": "新图片"
   },
   "nav": {
     "situations": "生活情景对话",

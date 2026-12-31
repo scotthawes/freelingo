@@ -618,7 +618,16 @@
     "stationNext": "Sonraki",
     "stationScore": "Puan:",
     "stationDone": "Yolculuk tamamlandı — puanın:",
-    "stationPlayAgain": "Tekrar oyna"
+    "stationPlayAgain": "Tekrar oyna",
+    "spotTitle": "Farkları Bul",
+    "spotDescription": "İki resim arasındaki beş farkı bul.",
+    "spotHowTo": "Bir fark gördüğünde ikinci resimdeki bir kareye dokun.",
+    "spotImage1": "Resim 1",
+    "spotImage2": "Resim 2",
+    "spotFound": "Bulunan farklar:",
+    "spotMistakes": "Hatalar:",
+    "spotDone": "Tüm farklar bulundu!",
+    "spotPlayAgain": "Yeni resimler"
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

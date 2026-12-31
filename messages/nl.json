@@ -618,7 +618,16 @@
     "stationNext": "Volgende",
     "stationScore": "Score:",
     "stationDone": "Reis voltooid — je score:",
-    "stationPlayAgain": "Opnieuw spelen"
+    "stationPlayAgain": "Opnieuw spelen",
+    "spotTitle": "Vind de verschillen",
+    "spotDescription": "Vind de vijf verschillen tussen de twee afbeeldingen.",
+    "spotHowTo": "Tik op een vakje in de tweede afbeelding als je een verschil ziet.",
+    "spotImage1": "Afbeelding 1",
+    "spotImage2": "Afbeelding 2",
+    "spotFound": "Gevonden verschillen:",
+    "spotMistakes": "Fouten:",
+    "spotDone": "Alle verschillen gevonden!",
+    "spotPlayAgain": "Nieuwe afbeeldingen"
   },
   "nav": {
     "situations": "Alledaagse situaties",

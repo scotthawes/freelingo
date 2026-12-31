@@ -618,7 +618,16 @@
     "stationNext": "Næste",
     "stationScore": "Point:",
     "stationDone": "Rejsen færdig — dine point:",
-    "stationPlayAgain": "Spil igen"
+    "stationPlayAgain": "Spil igen",
+    "spotTitle": "Find forskellene",
+    "spotDescription": "Find de fem forskelle mellem de to billeder.",
+    "spotHowTo": "Tryk på en firkant i det andet billede, når du ser en forskel.",
+    "spotImage1": "Billede 1",
+    "spotImage2": "Billede 2",
+    "spotFound": "Fundne forskelle:",
+    "spotMistakes": "Fejl:",
+    "spotDone": "Alle forskelle fundet!",
+    "spotPlayAgain": "Nye billeder"
   },
   "nav": {
     "situations": "Hverdagssituationer",

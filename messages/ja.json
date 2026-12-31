@@ -618,7 +618,16 @@
     "stationNext": "次へ",
     "stationScore": "スコア：",
     "stationDone": "旅の完了 — スコア：",
-    "stationPlayAgain": "もう一度プレイ"
+    "stationPlayAgain": "もう一度プレイ",
+    "spotTitle": "間違い探し",
+    "spotDescription": "2つの画像の間の5つの違いを見つけてください。",
+    "spotHowTo": "違いを見つけたら、2枚目の画像のマスをタップしてください。",
+    "spotImage1": "画像1",
+    "spotImage2": "画像2",
+    "spotFound": "見つけた違い：",
+    "spotMistakes": "間違い：",
+    "spotDone": "すべての違いが見つかりました！",
+    "spotPlayAgain": "新しい画像"
   },
   "nav": {
     "situations": "場面別会話",

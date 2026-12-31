@@ -618,7 +618,16 @@
     "stationNext": "Далее",
     "stationScore": "Счёт:",
     "stationDone": "Поездка завершена — ваш счёт:",
-    "stationPlayAgain": "Играть снова"
+    "stationPlayAgain": "Играть снова",
+    "spotTitle": "Найди отличия",
+    "spotDescription": "Найдите пять отличий между двумя картинками.",
+    "spotHowTo": "Нажимайте на клетки на второй картинке, когда заметите отличие.",
+    "spotImage1": "Картинка 1",
+    "spotImage2": "Картинка 2",
+    "spotFound": "Найдено отличий:",
+    "spotMistakes": "Ошибки:",
+    "spotDone": "Все отличия найдены!",
+    "spotPlayAgain": "Новые картинки"
   },
   "nav": {
     "situations": "Повседневные ситуации",

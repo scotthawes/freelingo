@@ -618,7 +618,16 @@
     "stationNext": "Dalej",
     "stationScore": "Wynik:",
     "stationDone": "Podróż zakończona — Twój wynik:",
-    "stationPlayAgain": "Graj ponownie"
+    "stationPlayAgain": "Graj ponownie",
+    "spotTitle": "Znajdź różnice",
+    "spotDescription": "Znajdź pięć różnic między dwoma obrazkami.",
+    "spotHowTo": "Stuknij pole na drugim obrazku, gdy zobaczysz różnicę.",
+    "spotImage1": "Obrazek 1",
+    "spotImage2": "Obrazek 2",
+    "spotFound": "Znalezione różnice:",
+    "spotMistakes": "Błędy:",
+    "spotDone": "Wszystkie różnice znalezione!",
+    "spotPlayAgain": "Nowe obrazki"
   },
   "nav": {
     "situations": "Codzienne sytuacje",

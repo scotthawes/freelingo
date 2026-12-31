@@ -618,7 +618,16 @@
     "stationNext": "Seuraava",
     "stationScore": "Pisteet:",
     "stationDone": "Matka valmis — pisteesi:",
-    "stationPlayAgain": "Pelaa uudelleen"
+    "stationPlayAgain": "Pelaa uudelleen",
+    "spotTitle": "Löydä erot",
+    "spotDescription": "Löydä viisi eroa kahden kuvan välillä.",
+    "spotHowTo": "Napauta toisen kuvan ruutua, kun näet eron.",
+    "spotImage1": "Kuva 1",
+    "spotImage2": "Kuva 2",
+    "spotFound": "Löydetyt erot:",
+    "spotMistakes": "Virheet:",
+    "spotDone": "Kaikki erot löytyivät!",
+    "spotPlayAgain": "Uudet kuvat"
   },
   "nav": {
     "situations": "Arjen tilanteet",

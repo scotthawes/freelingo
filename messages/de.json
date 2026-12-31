@@ -618,7 +618,16 @@
     "stationNext": "Weiter",
     "stationScore": "Punkte:",
     "stationDone": "Reise beendet — deine Punktzahl:",
-    "stationPlayAgain": "Nochmal spielen"
+    "stationPlayAgain": "Nochmal spielen",
+    "spotTitle": "Finde die Unterschiede",
+    "spotDescription": "Finde die fünf Unterschiede zwischen den beiden Bildern.",
+    "spotHowTo": "Tippe auf ein Feld im zweiten Bild, wenn du einen Unterschied siehst.",
+    "spotImage1": "Bild 1",
+    "spotImage2": "Bild 2",
+    "spotFound": "Gefundene Unterschiede:",
+    "spotMistakes": "Fehler:",
+    "spotDone": "Alle Unterschiede gefunden!",
+    "spotPlayAgain": "Neue Bilder"
   },
   "nav": {
     "situations": "Alltagssituationen",

@@ -27,6 +27,12 @@ export const availableGames: readonly GameDefinition[] = [
     descriptionKey: 'vocabularyPairsDescription',
   },
   {
+    id: 'spot-difference',
+    href: '/games/spot-difference',
+    titleKey: 'spotTitle',
+    descriptionKey: 'spotDescription',
+  },
+  {
     id: 'station-announcement',
     href: '/games/station-announcement',
     titleKey: 'stationTitle',

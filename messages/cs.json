@@ -618,7 +618,16 @@
     "stationNext": "Další",
     "stationScore": "Skóre:",
     "stationDone": "Cesta dokončena — vaše skóre:",
-    "stationPlayAgain": "Hrát znovu"
+    "stationPlayAgain": "Hrát znovu",
+    "spotTitle": "Najděte rozdíly",
+    "spotDescription": "Najděte pět rozdílů mezi oběma obrázky.",
+    "spotHowTo": "Klepněte na pole ve druhém obrázku, když spatříte rozdíl.",
+    "spotImage1": "Obrázek 1",
+    "spotImage2": "Obrázek 2",
+    "spotFound": "Nalezené rozdíly:",
+    "spotMistakes": "Chyby:",
+    "spotDone": "Všechny rozdíly nalezeny!",
+    "spotPlayAgain": "Nové obrázky"
   },
   "nav": {
     "situations": "Každodenní situace",

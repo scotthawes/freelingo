@@ -1472,7 +1472,9 @@
     "masteryDescription": "採点された練習を文法ポイントごとにまとめ、最も弱い生産から表示します。",
     "masteryRecognition": "認識",
     "masteryProduction": "産出",
-    "masteryNeedsPractice": "練習が必要"
+    "masteryNeedsPractice": "練習が必要",
+    "masteryCheckpoint": "到達度テスト",
+    "masteryCheckpointStarting": "準備中…"
   },
   "grammar": {
     "title": "文法ガイド",

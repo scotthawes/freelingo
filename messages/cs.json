@@ -1472,7 +1472,9 @@
     "masteryDescription": "Vaše hodnocená cvičení seskupená podle gramatického bodu, nejslabší produkce jako první.",
     "masteryRecognition": "Rozpoznávání",
     "masteryProduction": "Produkce",
-    "masteryNeedsPractice": "Potřebuje procvičit"
+    "masteryNeedsPractice": "Potřebuje procvičit",
+    "masteryCheckpoint": "Průběžné hodnocení",
+    "masteryCheckpointStarting": "Připravuje se…"
   },
   "grammar": {
     "title": "Gramatická příručka",

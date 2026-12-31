@@ -1472,7 +1472,9 @@
     "masteryDescription": "按语法点分组的已评分练习，生产最弱的排在最前。",
     "masteryRecognition": "识别",
     "masteryProduction": "产出",
-    "masteryNeedsPractice": "需要练习"
+    "masteryNeedsPractice": "需要练习",
+    "masteryCheckpoint": "阶段测试",
+    "masteryCheckpointStarting": "准备中…"
   },
   "grammar": {
     "title": "语法手册",

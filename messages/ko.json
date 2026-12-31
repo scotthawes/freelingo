@@ -1472,7 +1472,9 @@
     "masteryDescription": "채점된 연습을 문법 포인트별로 묶어 생산이 가장 약한 것부터 표시합니다.",
     "masteryRecognition": "인식",
     "masteryProduction": "생산",
-    "masteryNeedsPractice": "연습 필요"
+    "masteryNeedsPractice": "연습 필요",
+    "masteryCheckpoint": "중간 점검",
+    "masteryCheckpointStarting": "준비 중…"
   },
   "grammar": {
     "title": "문법 참고서",

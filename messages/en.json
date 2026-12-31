@@ -1472,7 +1472,9 @@
     "masteryDescription": "Your scored exercises grouped by grammar point, weakest production first.",
     "masteryRecognition": "Recognition",
     "masteryProduction": "Production",
-    "masteryNeedsPractice": "Needs practice"
+    "masteryNeedsPractice": "Needs practice",
+    "masteryCheckpoint": "Checkpoint",
+    "masteryCheckpointStarting": "Preparing…"
   },
   "grammar": {
     "title": "Grammar Reference",

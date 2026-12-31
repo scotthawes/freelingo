@@ -1472,7 +1472,9 @@
     "masteryDescription": "Exercițiile tale punctate grupate după punctul gramatical, producția cea mai slabă întâi.",
     "masteryRecognition": "Recunoaștere",
     "masteryProduction": "Producție",
-    "masteryNeedsPractice": "Necesită exercițiu"
+    "masteryNeedsPractice": "Necesită exercițiu",
+    "masteryCheckpoint": "Evaluare",
+    "masteryCheckpointStarting": "Se pregătește…"
   },
   "grammar": {
     "title": "Referință gramaticală",

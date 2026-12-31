@@ -1472,7 +1472,9 @@
     "masteryDescription": "Tes exercices notés regroupés par point de grammaire, production la plus faible d'abord.",
     "masteryRecognition": "Reconnaissance",
     "masteryProduction": "Production",
-    "masteryNeedsPractice": "À retravailler"
+    "masteryNeedsPractice": "À retravailler",
+    "masteryCheckpoint": "Contrôle",
+    "masteryCheckpointStarting": "Préparation…"
   },
   "grammar": {
     "title": "Grammaire",

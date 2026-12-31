@@ -1472,7 +1472,9 @@
     "masteryDescription": "Twoje ocenione ćwiczenia pogrupowane według punktu gramatycznego, najsłabsza produkcja najpierw.",
     "masteryRecognition": "Rozpoznawanie",
     "masteryProduction": "Produkcja",
-    "masteryNeedsPractice": "Wymaga ćwiczeń"
+    "masteryNeedsPractice": "Wymaga ćwiczeń",
+    "masteryCheckpoint": "Sprawdzian",
+    "masteryCheckpointStarting": "Przygotowywanie…"
   },
   "grammar": {
     "title": "Podręcznik gramatyki",

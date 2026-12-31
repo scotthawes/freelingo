@@ -1472,7 +1472,9 @@
     "masteryDescription": "Arvioidut harjoituksesi ryhmiteltyinä kieliopin mukaan, heikoin tuotos ensin.",
     "masteryRecognition": "Tunnistaminen",
     "masteryProduction": "Tuottaminen",
-    "masteryNeedsPractice": "Harjoittelua tarvitaan"
+    "masteryNeedsPractice": "Harjoittelua tarvitaan",
+    "masteryCheckpoint": "Väliarviointi",
+    "masteryCheckpointStarting": "Valmistellaan…"
   },
   "grammar": {
     "title": "Kieliopin hakemisto",

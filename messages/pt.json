@@ -1472,7 +1472,9 @@
     "masteryDescription": "Os teus exercícios pontuados agrupados por ponto gramatical, começando pela produção mais fraca.",
     "masteryRecognition": "Reconhecimento",
     "masteryProduction": "Produção",
-    "masteryNeedsPractice": "Precisa de prática"
+    "masteryNeedsPractice": "Precisa de prática",
+    "masteryCheckpoint": "Verificação",
+    "masteryCheckpointStarting": "A preparar…"
   },
   "grammar": {
     "title": "Gramática",

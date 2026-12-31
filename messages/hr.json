@@ -1472,7 +1472,9 @@
     "masteryDescription": "Tvoje ocijenjene vježbe grupirane po gramatičkoj točki, najslabija produkcija prvo.",
     "masteryRecognition": "Prepoznavanje",
     "masteryProduction": "Produkcija",
-    "masteryNeedsPractice": "Treba vježbu"
+    "masteryNeedsPractice": "Treba vježbu",
+    "masteryCheckpoint": "Provjera znanja",
+    "masteryCheckpointStarting": "Priprema se…"
   },
   "grammar": {
     "title": "Gramatički priručnik",

@@ -1472,7 +1472,9 @@
     "masteryDescription": "Puanlanan alıştırmaların dil bilgisi noktasına göre gruplandırılması, en zayıf üretim önce gelir.",
     "masteryRecognition": "Tanıma",
     "masteryProduction": "Üretim",
-    "masteryNeedsPractice": "Pratik gerekli"
+    "masteryNeedsPractice": "Pratik gerekli",
+    "masteryCheckpoint": "Ara kontrol",
+    "masteryCheckpointStarting": "Hazırlanıyor…"
   },
   "grammar": {
     "title": "Dil Bilgisi Başvuru Kaynağı",

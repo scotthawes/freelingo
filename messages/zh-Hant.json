@@ -1472,7 +1472,9 @@
     "masteryDescription": "按語法點分組的已評分練習，生產最弱的排在最前。",
     "masteryRecognition": "識別",
     "masteryProduction": "產出",
-    "masteryNeedsPractice": "需要練習"
+    "masteryNeedsPractice": "需要練習",
+    "masteryCheckpoint": "階段測試",
+    "masteryCheckpointStarting": "準備中…"
   },
   "grammar": {
     "title": "文法手冊",

@@ -1472,7 +1472,9 @@
     "masteryDescription": "Deine bewerteten Übungen, nach Grammatikpunkt gruppiert, schwächste Produktion zuerst.",
     "masteryRecognition": "Erkennen",
     "masteryProduction": "Produktion",
-    "masteryNeedsPractice": "Übung nötig"
+    "masteryNeedsPractice": "Übung nötig",
+    "masteryCheckpoint": "Lernstandskontrolle",
+    "masteryCheckpointStarting": "Wird vorbereitet…"
   },
   "grammar": {
     "title": "Grammatik",

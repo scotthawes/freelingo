@@ -1472,7 +1472,9 @@
     "masteryDescription": "Ваши оценённые упражнения, сгруппированные по грамматическим точкам, сначала самая слабая продукция.",
     "masteryRecognition": "Узнавание",
     "masteryProduction": "Продукция",
-    "masteryNeedsPractice": "Нужна практика"
+    "masteryNeedsPractice": "Нужна практика",
+    "masteryCheckpoint": "Контроль знаний",
+    "masteryCheckpointStarting": "Подготовка…"
   },
   "grammar": {
     "title": "Справочник по грамматике",

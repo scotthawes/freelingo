@@ -1472,7 +1472,9 @@
     "masteryDescription": "Je beoordeelde oefeningen gegroepeerd op grammaticaonderwerp, zwakste productie eerst.",
     "masteryRecognition": "Herkenning",
     "masteryProduction": "Productie",
-    "masteryNeedsPractice": "Oefening nodig"
+    "masteryNeedsPractice": "Oefening nodig",
+    "masteryCheckpoint": "Voortgangstoets",
+    "masteryCheckpointStarting": "Voorbereiden…"
   },
   "grammar": {
     "title": "Grammaticareferentie",

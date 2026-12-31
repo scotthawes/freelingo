@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 
 import { useLocale, useTranslations } from 'next-intl'
+import { useRouter } from 'next/navigation'
 import { PageLoading } from '@/components/ui/page-loading'
 import { apiFetch } from '@/lib/api'
 import { useLanguageStore } from '@/store/language'
@@ -298,6 +299,8 @@ function ProgressContent({
   const [retry, setRetry] = useState(0)
   const [showAllLevels, setShowAllLevels] = useState(false)
   const [mastery, setMastery] = useState<MasteryEntry[] | null>(null)
+  const router = useRouter()
+  const [startingCheckpointFor, setStartingCheckpointFor] = useState<string | null>(null)
 
   useEffect(() => {
     let cancelled = false
@@ -609,6 +612,38 @@ function ProgressContent({
                         {t('masteryNeedsPractice')}
                       </span>
                     )}
+                    {(() => {
+                      const unit = data?.levelUnits.find((u) =>
+                        u.grammar_points?.includes(entry.grammar_ref)
+                      )
+                      if (!unit) return null
+                      return (
+                        <button
+                          type="button"
+                          disabled={startingCheckpointFor !== null}
+                          onClick={async () => {
+                            setStartingCheckpointFor(unit.id)
+                            try {
+                              const res = await apiFetch('/api/lessons/checkpoint', {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify({ unit_id: unit.id }),
+                              })
+                              if (!res.ok) throw new Error(`${res.status}`)
+                              const created = (await res.json()) as { lesson_id: number }
+                              router.push(`/lesson/${created.lesson_id}`)
+                            } catch {
+                              setStartingCheckpointFor(null)
+                            }
+                          }}
+                          className="fl-btn-secondary fl-btn-compact rounded-full disabled:opacity-50"
+                        >
+                          {startingCheckpointFor === unit.id
+                            ? t('masteryCheckpointStarting')
+                            : t('masteryCheckpoint')}
+                        </button>
+                      )
+                    })()}
                   </div>
                   {recPct !== null && (
                     <div className="flex items-center gap-3">

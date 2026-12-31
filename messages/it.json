@@ -1472,7 +1472,9 @@
     "masteryDescription": "I tuoi esercizi valutati raggruppati per punto grammaticale, produzione più debole per prima.",
     "masteryRecognition": "Riconoscimento",
     "masteryProduction": "Produzione",
-    "masteryNeedsPractice": "Da ripassare"
+    "masteryNeedsPractice": "Da ripassare",
+    "masteryCheckpoint": "Verifica",
+    "masteryCheckpointStarting": "Preparazione…"
   },
   "grammar": {
     "title": "Grammatica",

@@ -1472,7 +1472,9 @@
     "masteryDescription": "Dina bedömda övningar grupperade per grammatikpunkt, svagaste produktion först.",
     "masteryRecognition": "Igenkänning",
     "masteryProduction": "Produktion",
-    "masteryNeedsPractice": "Behöver övning"
+    "masteryNeedsPractice": "Behöver övning",
+    "masteryCheckpoint": "Avstämning",
+    "masteryCheckpointStarting": "Förbereder…"
   },
   "grammar": {
     "title": "Grammatikreferens",

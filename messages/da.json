@@ -1472,7 +1472,9 @@
     "masteryDescription": "Dine scorede øvelser grupperet efter grammatikpunkt, svageste produktion først.",
     "masteryRecognition": "Genkendelse",
     "masteryProduction": "Produktion",
-    "masteryNeedsPractice": "Trænger til øvelse"
+    "masteryNeedsPractice": "Trænger til øvelse",
+    "masteryCheckpoint": "Evaluering",
+    "masteryCheckpointStarting": "Forbereder…"
   },
   "grammar": {
     "title": "Grammatikoversigt",

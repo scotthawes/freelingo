@@ -15,6 +15,7 @@ from app.core.analytics import enqueue_analytics
 from app.core.database import get_db
 from app.core.deps import (
     check_subscription_or_freemium_access,
+    get_active_study_plan,
     get_current_user,
     get_redis,
 )
@@ -450,6 +451,75 @@ async def list_my_errors(
         }
         for exercise, title, unit_id in rows
     ]
+
+
+@router.post("/checkpoint")
+@limiter.limit("5/minute")
+async def start_checkpoint(
+    request: Request,
+    current_user: User = Depends(get_current_user),
+    plan: StudyPlan = Depends(get_active_study_plan),
+    db: AsyncSession = Depends(get_db),
+) -> dict:
+    """Generate a checkpoint lesson for a unit and return its lesson id.
+
+    A checkpoint is a review-style generated lesson over the unit's grammar
+    points. Its answers are recorded as ordinary exercise scores, so they
+    feed the same recognition/production tallies used for aid fading.
+    """
+    from app.data.curriculum import get_curriculum_units
+
+    body = await request.json()
+    unit_id = str(body.get("unit_id") or "")
+
+    unit = next(
+        (u for u in get_curriculum_units(plan.cefr_level, plan.target_language)
+         if u.id == unit_id),
+        None,
+    )
+    if unit is None:
+        raise HTTPException(status_code=404, detail="Unknown unit")
+
+    week = (plan.progress_day // plan.days_per_week) + 1
+    day = (plan.progress_day % plan.days_per_week) + 1
+    content = await generate_lesson(
+        cefr_level=plan.cefr_level,
+        lesson_type="review",
+        topic=f"Checkpoint: {unit.title}",
+        week=week,
+        day=day,
+        unit_id=unit.id,
+        grammar_points=unit.grammar_points,
+        vocabulary_set_ids=unit.vocabulary_set_ids,
+        target_language=plan.target_language,
+        native_language=current_user.native_language,
+    )
+    content_dict = content.model_dump()
+    lesson = Lesson(
+        study_plan_id=plan.id,
+        title=f"Checkpoint: {unit.title}",
+        lesson_type="review",
+        cefr_level=plan.cefr_level,
+        week_number=week,
+        day_number=day,
+        unit_id=unit.id,
+        content=content_dict,
+    )
+    db.add(lesson)
+    await db.flush()
+    for item in content_dict.get("exercises") or []:
+        db.add(
+            Exercise(
+                lesson_id=lesson.id,
+                exercise_type=item.get("type", "multiple_choice"),
+                question=item.get("question", ""),
+                options=item.get("options"),
+                correct_answer=item.get("correct", ""),
+                explanation=item.get("explanation"),
+            )
+        )
+    await db.commit()
+    return {"lesson_id": lesson.id, "title": lesson.title}
 
 
 @router.get("/mastery")

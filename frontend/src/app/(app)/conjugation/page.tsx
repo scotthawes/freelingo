@@ -275,12 +275,14 @@ export default function ConjugationPage() {
           negative: target.negative,
         }),
       })
-      if (!res.ok) return
+      if (!res.ok) throw new Error(`${res.status}`)
       const data = (await res.json()) as { options: string[]; stem_hint: string | null }
       setOptions(data.options)
       setStemHintText(data.stem_hint)
     } catch {
-      // Aids are best-effort: the typed form still works without them.
+      // Aids are best-effort: fall back to typed production with no aid
+      // material rather than stranding the learner on an empty MCQ grid.
+      setStage((prev) => (prev === 2 ? 1 : prev))
     }
   }
 
@@ -724,7 +726,7 @@ export default function ConjugationPage() {
               </p>
             )}
 
-            {stage === 2 && !result ? (
+            {stage === 2 && options.length > 0 && !result ? (
               <div className="grid w-full max-w-md grid-cols-2 gap-2">
                 {options.map((option, index) => (
                   <button

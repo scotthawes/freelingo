@@ -269,6 +269,14 @@ interface MasteryEntry {
   production_total: number
 }
 
+interface MasteryEntry {
+  grammar_ref: string
+  recognition_correct: number
+  recognition_total: number
+  production_correct: number
+  production_total: number
+}
+
 interface ProgressData {
   summary: ProgressSummary
   competencies: CompetencyRecord[]
@@ -297,6 +305,24 @@ function ProgressContent({
   const [loadError, setLoadError] = useState(false)
   const [retry, setRetry] = useState(0)
   const [showAllLevels, setShowAllLevels] = useState(false)
+  const [mastery, setMastery] = useState<MasteryEntry[] | null>(null)
+
+  useEffect(() => {
+    let cancelled = false
+    ;(async () => {
+      try {
+        const res = await apiFetch('/api/lessons/mastery')
+        if (!res.ok) throw new Error(`${res.status}`)
+        const masteryData = (await res.json()) as MasteryEntry[]
+        if (!cancelled) setMastery(masteryData)
+      } catch {
+        if (!cancelled) setMastery([])
+      }
+    })()
+    return () => {
+      cancelled = true
+    }
+  }, [])
   const [mastery, setMastery] = useState<MasteryEntry[] | null>(null)
 
   useEffect(() => {
@@ -579,6 +605,74 @@ function ProgressContent({
         </section>
       )}
 
+      {mastery !== null && mastery.length > 0 && (
+        <section className="space-y-3">
+          <h2 className="text-fl-fg text-lg font-semibold">
+            {t('masteryTitle')}
+          </h2>
+          <p className="text-fl-muted-2 text-sm">{t('masteryDescription')}</p>
+          <div className="border-fl-border bg-fl-surface divide-fl-border divide-y border">
+            {mastery.map((entry) => {
+              const recPct = entry.recognition_total
+                ? Math.round((entry.recognition_correct / entry.recognition_total) * 100)
+                : null
+              const prodPct = entry.production_total
+                ? Math.round((entry.production_correct / entry.production_total) * 100)
+                : null
+              const needsPractice =
+                entry.production_total > 0 &&
+                entry.production_correct < entry.production_total
+              const label = entry.grammar_ref
+                .replace(/-/g, ' ')
+                .replace(/^./, (c) => c.toUpperCase())
+              return (
+                <div key={entry.grammar_ref} className="space-y-1.5 px-5 py-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="text-fl-fg text-sm font-semibold">{label}</span>
+                    {needsPractice && (
+                      <span className="border-fl-warning text-fl-warning rounded-full border px-2 py-0.5 text-xs font-semibold">
+                        {t('masteryNeedsPractice')}
+                      </span>
+                    )}
+                  </div>
+                  {recPct !== null && (
+                    <div className="flex items-center gap-3">
+                      <span className="text-fl-muted-1 w-28 text-xs">
+                        {t('masteryRecognition')}
+                      </span>
+                      <div className="bg-fl-border h-1.5 flex-1 rounded-full">
+                        <div
+                          className="bg-fl-tense-a h-full rounded-full"
+                          style={{ width: `${recPct}%` }}
+                        />
+                      </div>
+                      <span className="text-fl-muted-2 w-16 text-right text-xs tabular-nums">
+                        {entry.recognition_correct}/{entry.recognition_total} · {recPct}%
+                      </span>
+                    </div>
+                  )}
+                  {prodPct !== null && (
+                    <div className="flex items-center gap-3">
+                      <span className="text-fl-muted-1 w-28 text-xs">
+                        {t('masteryProduction')}
+                      </span>
+                      <div className="bg-fl-border h-1.5 flex-1 rounded-full">
+                        <div
+                          className="bg-fl-tense-b h-full rounded-full"
+                          style={{ width: `${prodPct}%` }}
+                        />
+                      </div>
+                      <span className="text-fl-muted-2 w-16 text-right text-xs tabular-nums">
+                        {entry.production_correct}/{entry.production_total} · {prodPct}%
+                      </span>
+                    </div>
+                  )}
+                </div>
+              )
+            })}
+          </div>
+        </section>
+      )}
       {/* Skills breakdown */}
       {summary && Object.keys(summary.skills).length > 0 && (
               {mastery !== null && mastery.length > 0 && (

@@ -276,6 +276,25 @@ STRICT CONSTRAINTS:
       free_write without starters.
     - Use the student's actual wrong answers: target the same forms/persons/verbs
       in new sentences so the weakness is practised, not merely avoided.
+16. AID FADING GATE — unaided production is a privilege earned by demonstrated
+    accuracy, because removing aids only reinforces learning once the form is
+    secure; before that it just produces errors and discouragement. Decide from
+    the recognition/production tallies in the performance lines:
+    - Production below 100% (any fill_blank/free_write/pronunciation not fully
+      correct in the most recent lesson on this point): free_write MUST carry
+      tappable sentence starters, and fill_blanks must offer cues (word bank or
+      infinitive in parentheses). Never set free_write options to [].
+    - Production 100% in the most recent lesson AND recognition 100%: fade ONE
+      level — starters become single-word/phrase prompts, fill_blank cues shrink
+      (no word bank, infinitive only).
+    - Production 100% across the last TWO lessons that practise this point (or
+      production 100% with a previously successful supported free_write): the
+      free_write may be UNAIDED — options = [] (or a single topic word). This is
+      the consolidation moment: unsupported recall now strengthens the form.
+    - Never fade aids within the same lesson based on its own first exercises;
+      the gate reads recorded performance from earlier lessons only.
+    - A failed unaided free_write reinstates starters at the next occurrence
+      (handled by the production tally dropping below 100%).
 
 {question_translation_rules}
 

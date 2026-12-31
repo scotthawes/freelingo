@@ -132,6 +132,22 @@ def build_previous_lessons_summary(previous_lessons: list[dict[str, Any]]) -> st
             lines.append(
                 f"  student performance: {correct}/{len(results)} exercises fully correct"
             )
+            # Recognition vs production split: this is the confidence signal for
+            # whether aids (word banks, sentence starters) may be faded, kept,
+            # or must be (re)introduced in the next lesson.
+            def _tally(types: set[str]) -> str:
+                subset = [r for r in results if r.get("exercise_type") in types]
+                if not subset:
+                    return "none attempted"
+                hits = sum(1 for r in subset if float(r["score"]) >= 1)
+                return f"{hits}/{len(subset)} correct"
+
+            lines.append(
+                "  recognition (multiple_choice/listening): "
+                + _tally({"multiple_choice", "listening"})
+                + "; production (fill_blank/free_write/pronunciation): "
+                + _tally({"fill_blank", "free_write", "pronunciation"})
+            )
             failures = []
             for result in results:
                 if float(result["score"]) >= 1:

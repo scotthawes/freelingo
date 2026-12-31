@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Pokušaj ponovno dohvatiti istu ocjenu bez dvostrukog brojanja ponavljanja.",
     "contextChanged": "Jezik ili plan učenja se promijenio. Provjeri skup vokabulara prije ponovnog dodavanja.",
     "exportAnki": "Izvezi u Anki",
-    "exportAnkiError": "Nije moguće izvesti tvoj špil. Pokušaj ponovno."
+    "exportAnkiError": "Nije moguće izvesti tvoj špil. Pokušaj ponovno.",
+    "sessionScope": "Opseg sesije",
+    "sessionScopeAll": "Sve dospjele",
+    "sessionScopeNew": "Samo nove",
+    "sessionScopeGrammar": "Gramatičke pogreške",
+    "sessionUpNext": "Prve na redu",
+    "sessionScopeEmpty": "Nema karata u ovom opsegu — odaberi drugi.",
+    "deckTools": "Alati špila"
   },
   "chat": {
     "title": "Lingu, tvoj učitelj",

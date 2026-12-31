@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Réessaie pour récupérer la même évaluation sans compter deux fois la révision.",
     "contextChanged": "La langue ou le programme a changé. Vérifie la liste de vocabulaire avant de l’ajouter à nouveau.",
     "exportAnki": "Exporter vers Anki",
-    "exportAnkiError": "Impossible d'exporter ton paquet. Réessaie."
+    "exportAnkiError": "Impossible d'exporter ton paquet. Réessaie.",
+    "sessionScope": "Portée de la session",
+    "sessionScopeAll": "Tous les dus",
+    "sessionScopeNew": "Nouveaux seulement",
+    "sessionScopeGrammar": "Erreurs de grammaire",
+    "sessionUpNext": "D'abord",
+    "sessionScopeEmpty": "Aucune carte dans cette sélection — choisis-en une autre.",
+    "deckTools": "Outils du paquet"
   },
   "chat": {
     "title": "Lingu, votre tuteur",

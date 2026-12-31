@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "再試行すると、先ほどの評価で保存できます。復習回数は二重に計上されません。",
     "contextChanged": "言語または学習プランが変更されました。もう一度追加する前に、単語セットを確認してください。",
     "exportAnki": "Ankiにエクスポート",
-    "exportAnkiError": "デッキをエクスポートできませんでした。もう一度お試しください。"
+    "exportAnkiError": "デッキをエクスポートできませんでした。もう一度お試しください。",
+    "sessionScope": "セッション範囲",
+    "sessionScopeAll": "期限のものすべて",
+    "sessionScopeNew": "新規のみ",
+    "sessionScopeGrammar": "文法ミス",
+    "sessionUpNext": "最初に登場",
+    "sessionScopeEmpty": "この範囲にカードがありません。別の範囲を選んでください。",
+    "deckTools": "デッキツール"
   },
   "chat": {
     "title": "あなたのチューター Lingu",

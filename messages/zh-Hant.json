@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "再試一次會保留剛才的評分，不會重複計算這次複習。",
     "contextChanged": "語言或學習計畫已變更。請先確認詞彙集，再重新加入。",
     "exportAnki": "匯出到 Anki",
-    "exportAnkiError": "無法匯出你的牌組。請重試。"
+    "exportAnkiError": "無法匯出你的牌組。請重試。",
+    "sessionScope": "會話範圍",
+    "sessionScopeAll": "全部到期",
+    "sessionScopeNew": "僅新卡",
+    "sessionScopeGrammar": "語法錯誤",
+    "sessionUpNext": "先出現",
+    "sessionScopeEmpty": "此範圍沒有卡片——請選擇其他範圍。",
+    "deckTools": "牌組工具"
   },
   "chat": {
     "title": "你的導師 Lingu",

@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Prøv igen for at hente den samme vurdering uden at tælle repetitionen to gange.",
     "contextChanged": "Sproget eller studieplanen er ændret. Kontrollér ordforrådssættet, før du tilføjer det igen.",
     "exportAnki": "Eksportér til Anki",
-    "exportAnkiError": "Kunne ikke eksportere dit deck. Prøv igen."
+    "exportAnkiError": "Kunne ikke eksportere dit deck. Prøv igen.",
+    "sessionScope": "Sessionsområde",
+    "sessionScopeAll": "Alle forfaldne",
+    "sessionScopeNew": "Kun nye",
+    "sessionScopeGrammar": "Grammatikfejl",
+    "sessionUpNext": "Først",
+    "sessionScopeEmpty": "Ingen kort i dette område — vælg et andet.",
+    "deckTools": "Deck-værktøjer"
   },
   "chat": {
     "title": "Lingu, din sproglærer",

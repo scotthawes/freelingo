@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Reîncearcă pentru a recupera aceeași evaluare fără a număra repetarea de două ori.",
     "contextChanged": "Limba sau planul de studiu s-a schimbat. Verifică setul de vocabular înainte de a-l adăuga din nou.",
     "exportAnki": "Exportă în Anki",
-    "exportAnkiError": "Pachetul nu a putut fi exportat. Încearcă din nou."
+    "exportAnkiError": "Pachetul nu a putut fi exportat. Încearcă din nou.",
+    "sessionScope": "Domeniul sesiunii",
+    "sessionScopeAll": "Toate scadente",
+    "sessionScopeNew": "Doar noi",
+    "sessionScopeGrammar": "Erori de gramatică",
+    "sessionUpNext": "Primii",
+    "sessionScopeEmpty": "Nicio carte în acest domeniu — alege altul.",
+    "deckTools": "Instrumentele pachetului"
   },
   "chat": {
     "title": "Lingu, tutorele tău",

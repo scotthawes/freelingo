@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Retry to recover the same rating without counting the review twice.",
     "contextChanged": "The language or study plan changed. Check the vocabulary set before adding it again.",
     "exportAnki": "Export to Anki",
-    "exportAnkiError": "Could not export your deck. Please try again."
+    "exportAnkiError": "Could not export your deck. Please try again.",
+    "sessionScope": "Session scope",
+    "sessionScopeAll": "All due",
+    "sessionScopeNew": "New only",
+    "sessionScopeGrammar": "Grammar errors",
+    "sessionUpNext": "Up first",
+    "sessionScopeEmpty": "No cards in this scope — pick another.",
+    "deckTools": "Deck tools"
   },
   "chat": {
     "title": "Lingu, your tutor",

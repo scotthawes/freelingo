@@ -30,7 +30,6 @@ import {
 } from '@/components/flashcards/FlashcardBoundary'
 import { PremiumResultOffer } from '@/components/billing/PremiumResultOffer'
 import {
-  BackPreference,
   useBackPreference,
 } from '@/components/flashcards/BackPreference'
 import { SpeakingCard } from '@/components/flashcards/SpeakingCard'
@@ -67,6 +66,7 @@ function FlashcardsContent({
   const [dueCards, setDueCards] = useState<Flashcard[]>([])
   const [stage, setStage] = useState<'setup' | 'review' | 'summary'>('setup')
   const [sessionSize, setSessionSize] = useState('10')
+  const [scope, setScope] = useState<'all' | 'new' | 'grammar'>('all')
   const [sessionTotal, setSessionTotal] = useState(0)
   const [completed, setCompleted] = useState<ReviewResult[]>([])
   const [removed, setRemoved] = useState(0)
@@ -230,11 +230,19 @@ function FlashcardsContent({
     }
   }
 
+  const scopedDue = dueCards.filter((card) =>
+    scope === 'all'
+      ? true
+      : scope === 'new'
+        ? isNewCard(card)
+        : card.source === 'grammar_error'
+  )
+
   function startSession() {
-    if (!isCurrent() || generatingRef.current || !dueCards.length) return
-    const selected = dueCards.slice(
+    if (!isCurrent() || generatingRef.current || !scopedDue.length) return
+    const selected = scopedDue.slice(
       0,
-      sessionSize === 'all' ? dueCards.length : Number(sessionSize)
+      sessionSize === 'all' ? scopedDue.length : Number(sessionSize)
     )
     setCards(selected)
     setSessionTotal(selected.length)
@@ -341,54 +349,6 @@ function FlashcardsContent({
           <p className="text-fl-muted-2 mt-2 text-sm tabular-nums">
             {total} {t('total')} · {dueCards.length} {t('due')}
           </p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <Link href="/flashcards/vocabulary" className="fl-btn-secondary">
-            <BookOpen className="size-4 shrink-0" aria-hidden="true" />
-            {t('myVocabularyBtn')}
-          </Link>
-          <button
-            type="button"
-            className="fl-btn-secondary"
-            onClick={async () => {
-              try {
-                const res = await apiFetch('/api/flashcards/anki-export')
-                if (!res.ok) throw new Error(`${res.status}`)
-                const blob = await res.blob()
-                const url = URL.createObjectURL(blob)
-                const anchor = document.createElement('a')
-                anchor.href = url
-                anchor.download = 'freelingo.apkg'
-                anchor.click()
-                URL.revokeObjectURL(url)
-              } catch {
-                setExportError(true)
-              }
-            }}
-          >
-            {t('exportAnki')}
-          </button>
-          {exportError && (
-            <p role="alert" className="text-fl-error-fg w-full text-sm">
-              {t('exportAnkiError')}
-            </p>
-          )}
-          <button
-            disabled={reviewing || managing || recording || generating}
-            onClick={() => {
-              setShowGenerate(!showGenerate)
-            }}
-            aria-expanded={showGenerate}
-            aria-controls="flashcard-generate-panel"
-            className="fl-btn-secondary"
-          >
-            {showGenerate ? (
-              <Minus className="size-4 shrink-0" aria-hidden="true" />
-            ) : (
-              <Plus className="size-4 shrink-0" aria-hidden="true" />
-            )}
-            {t('generateBtn')}
-          </button>
         </div>
       </div>
 
@@ -553,7 +513,7 @@ function FlashcardsContent({
 
       {stage === 'setup' && dueCards.length > 0 && (
         <section
-          className="border-fl-accent/35 border-l-fl-accent bg-fl-surface space-y-6 border border-l-4 min-h-0 flex-1 overflow-y-auto p-5 sm:p-8"
+          className="border-fl-accent/35 border-l-fl-accent bg-fl-surface space-y-5 border border-l-4 min-h-0 flex-1 overflow-y-auto p-5 sm:p-8"
           aria-labelledby="flashcard-session-title"
         >
           <div className="flex flex-wrap items-start justify-between gap-5">
@@ -571,23 +531,60 @@ function FlashcardsContent({
                 })}
               </p>
             </div>
-            <div className="bg-fl-accent/10 text-fl-accent min-w-24 px-4 py-3 text-center">
-              <p className="text-3xl font-semibold tabular-nums">
-                {dueCards.length}
+            <div className="bg-fl-accent/10 text-fl-accent min-w-24 px-4 py-3 text-center rounded-xl">
+              <p className="text-4xl font-bold tabular-nums">
+                {scopedDue.length}
               </p>
               <p className="mt-1 text-sm">{t('due')}</p>
             </div>
           </div>
+
           <fieldset disabled={generating}>
-            <legend className="text-fl-muted-1 mb-3 text-sm font-medium">
+            <legend className="text-fl-muted-1 mb-2 text-sm font-medium">
+              {t('sessionScope')}
+            </legend>
+            <div className="grid grid-cols-3 gap-2">
+              {(
+                [
+                  ['all', dueCards.length],
+                  ['new', dueCards.filter(isNewCard).length],
+                  [
+                    'grammar',
+                    dueCards.filter((c) => c.source === 'grammar_error').length,
+                  ],
+                ] as const
+              ).map(([value, count]) => (
+                <label key={value}>
+                  <input
+                    type="radio"
+                    name="flashcard-scope"
+                    value={value}
+                    checked={scope === value}
+                    onChange={() => setScope(value)}
+                    className="peer sr-only"
+                  />
+                  <span className="border-fl-border text-fl-muted-1 peer-checked:border-fl-accent peer-checked:bg-fl-accent/10 peer-checked:text-fl-fg peer-focus-visible:outline-fl-accent hover:bg-fl-surface-2 flex min-h-12 cursor-pointer flex-col items-center justify-center border rounded-xl px-2 py-2 text-center text-sm font-medium transition-colors peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2">
+                    {t(
+                      value === 'all'
+                        ? 'sessionScopeAll'
+                        : value === 'new'
+                          ? 'sessionScopeNew'
+                          : 'sessionScopeGrammar'
+                    )}
+                    <span className="text-xs tabular-nums opacity-70">{count}</span>
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset disabled={generating}>
+            <legend className="text-fl-muted-1 mb-2 text-sm font-medium">
               {t('sessionSize')}
             </legend>
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
-              {['5', '10', 'all'].map((size) => (
-                <label
-                  key={size}
-                  className={size === 'all' ? 'col-span-2 sm:col-span-1' : ''}
-                >
+            <div className="grid grid-cols-4 gap-2">
+              {['5', '10', '20', 'all'].map((size) => (
+                <label key={size}>
                   <input
                     type="radio"
                     name="flashcard-session-size"
@@ -596,68 +593,150 @@ function FlashcardsContent({
                     onChange={(event) => setSessionSize(event.target.value)}
                     className="peer sr-only"
                   />
-                  <span className="border-fl-border text-fl-muted-1 peer-checked:border-fl-accent peer-checked:bg-fl-accent/10 peer-checked:text-fl-fg peer-focus-visible:outline-fl-accent hover:bg-fl-surface-2 flex min-h-12 cursor-pointer items-center justify-center border px-3 py-3 text-center text-sm font-medium transition-colors peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-disabled:cursor-not-allowed peer-disabled:opacity-40">
-                    {size === 'all' ? t('sessionAll') : `${size} ${t('cards')}`}
+                  <span className="border-fl-border text-fl-muted-1 peer-checked:border-fl-accent peer-checked:bg-fl-accent/10 peer-checked:text-fl-fg peer-focus-visible:outline-fl-accent hover:bg-fl-surface-2 flex min-h-12 cursor-pointer items-center justify-center border rounded-xl px-2 py-2 text-center text-sm font-medium transition-colors peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2">
+                    {size === 'all' ? t('sessionAll') : size}
                   </span>
                 </label>
               ))}
             </div>
           </fieldset>
-                    <div className="border-fl-border bg-fl-surface flex shrink-0 flex-wrap items-end justify-between gap-2 border px-3 py-2">
-                      {/* Mode toggle */}
-                      <div
-                        role="group"
-                        aria-label={t('reviewMode')}
-                        className="border-fl-border flex max-w-full flex-wrap gap-1 border p-1"
-                      >
-                        <button
-                          aria-pressed={!speakingMode}
-                          disabled={
-                            reviewing ||
-                            reviewError ||
-                            managing ||
-                            recording ||
-                            generating
-                          }
-                          onClick={() => {
-                            setSpeakingMode(false)
-                            setFlipped(false)
-                          }}
-                          className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-                        >
-                          <BookOpen className="size-4 shrink-0" aria-hidden="true" />
-                          <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
-                        </button>
-                        <button
-                          aria-pressed={speakingMode}
-                          disabled={
-                            reviewing ||
-                            reviewError ||
-                            managing ||
-                            recording ||
-                            generating
-                          }
-                          onClick={() => {
-                            setSpeakingMode(true)
-                            setFlipped(false)
-                          }}
-                          className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-                        >
-                          <Mic className="size-4 shrink-0" aria-hidden="true" />
-                          <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
-                        </button>
-                      </div>
-                      {!speakingMode && <BackPreference preference={preference} />}
-                    </div>
+
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div
+              role="group"
+              aria-label={t('reviewMode')}
+              className="border-fl-border flex max-w-full flex-wrap gap-1 rounded-full border p-1"
+            >
+              <button
+                aria-pressed={!speakingMode}
+                disabled={generating}
+                onClick={() => {
+                  setSpeakingMode(false)
+                  setFlipped(false)
+                }}
+                className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+              >
+                <BookOpen className="size-4 shrink-0" aria-hidden="true" />
+                <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
+              </button>
+              <button
+                aria-pressed={speakingMode}
+                disabled={generating}
+                onClick={() => {
+                  setSpeakingMode(true)
+                  setFlipped(false)
+                }}
+                className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+              >
+                <Mic className="size-4 shrink-0" aria-hidden="true" />
+                <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
+              </button>
+            </div>
+            {!speakingMode && (
+              <div
+                role="group"
+                aria-label={t('backPreference')}
+                className="border-fl-border flex max-w-full flex-wrap gap-1 rounded-full border p-1"
+              >
+                {(['translation', 'definition'] as const).map((value) => (
+                  <button
+                    key={value}
+                    type="button"
+                    aria-pressed={preference.value === value}
+                    disabled={preference.loading || !preference.loaded}
+                    onClick={() => void preference.save(value)}
+                    className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${preference.value === value ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+                  >
+                    {t(value === 'translation' ? 'field_translation' : 'field_definition')}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {scopedDue.length > 0 ? (
+            <div>
+              <p className="text-fl-muted-1 mb-2 text-sm font-medium">
+                {t('sessionUpNext')}
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {scopedDue.slice(0, 3).map((card) => (
+                  <span
+                    key={card.id}
+                    className="border-fl-border bg-fl-surface-2 rounded-full border px-3 py-1 text-sm font-medium"
+                  >
+                    <TargetLanguageText
+                      languageCode={targetLanguageCode}
+                      className="text-fl-fg"
+                    >
+                      {card.word}
+                    </TargetLanguageText>
+                  </span>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <p className="text-fl-muted-1 text-sm">{t('sessionScopeEmpty')}</p>
+          )}
 
           <button
-            disabled={generating}
+            disabled={generating || scopedDue.length === 0}
             onClick={startSession}
-            className="fl-btn-primary w-full sm:w-auto"
+            className="fl-btn-primary min-h-14 w-full rounded-full text-base disabled:opacity-50"
           >
-            <BookOpen className="size-4" aria-hidden="true" />
+            <BookOpen className="size-5 shrink-0" aria-hidden="true" />
             {t('sessionStart')}
           </button>
+
+          <div className="border-fl-border flex flex-wrap gap-2 border-t pt-4">
+            <span className="text-fl-muted-2 w-full text-xs font-semibold tracking-widest uppercase">
+              {t('deckTools')}
+            </span>
+            <Link href="/flashcards/vocabulary" className="fl-btn-secondary">
+              <BookOpen className="size-4 shrink-0" aria-hidden="true" />
+              {t('myVocabularyBtn')}
+            </Link>
+            <button
+              type="button"
+              className="fl-btn-secondary"
+              onClick={async () => {
+                try {
+                  const res = await apiFetch('/api/flashcards/anki-export')
+                  if (!res.ok) throw new Error(`${res.status}`)
+                  const blob = await res.blob()
+                  const url = URL.createObjectURL(blob)
+                  const anchor = document.createElement('a')
+                  anchor.href = url
+                  anchor.download = 'ohlala.apkg'
+                  anchor.click()
+                  URL.revokeObjectURL(url)
+                } catch {
+                  setExportError(true)
+                }
+              }}
+            >
+              {t('exportAnki')}
+            </button>
+            <button
+              disabled={generating}
+              onClick={() => setShowGenerate(!showGenerate)}
+              aria-expanded={showGenerate}
+              aria-controls="flashcard-generate-panel"
+              className="fl-btn-secondary"
+            >
+              {showGenerate ? (
+                <Minus className="size-4 shrink-0" aria-hidden="true" />
+              ) : (
+                <Plus className="size-4 shrink-0" aria-hidden="true" />
+              )}
+              {t('generateBtn')}
+            </button>
+            {exportError && (
+              <p role="alert" className="text-fl-error-fg w-full text-sm">
+                {t('exportAnkiError')}
+              </p>
+            )}
+          </div>
         </section>
       )}
 

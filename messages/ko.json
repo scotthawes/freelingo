@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "다시 저장하면 같은 평가가 복구되며 복습 횟수는 중복으로 기록되지 않습니다.",
     "contextChanged": "학습 언어나 학습 계획이 변경되었습니다. 단어 세트를 확인한 후 다시 추가해 주세요.",
     "exportAnki": "Anki로 내보내기",
-    "exportAnkiError": "덱을 내보낼 수 없었습니다. 다시 시도해 주세요."
+    "exportAnkiError": "덱을 내보낼 수 없었습니다. 다시 시도해 주세요.",
+    "sessionScope": "세션 범위",
+    "sessionScopeAll": "기한 도래 전체",
+    "sessionScopeNew": "새 카드만",
+    "sessionScopeGrammar": "문법 오류",
+    "sessionUpNext": "먼저 등장",
+    "sessionScopeEmpty": "이 범위에 카드가 없습니다. 다른 범위를 선택하세요.",
+    "deckTools": "덱 도구"
   },
   "chat": {
     "title": "나의 튜터 Lingu",

@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Versuche es erneut, um dieselbe Bewertung abzurufen, ohne die Wiederholung doppelt zu zählen.",
     "contextChanged": "Die Sprache oder der Lernplan hat sich geändert. Prüfe das Vokabelset, bevor du es erneut hinzufügst.",
     "exportAnki": "Nach Anki exportieren",
-    "exportAnkiError": "Dein Deck konnte nicht exportiert werden. Bitte erneut versuchen."
+    "exportAnkiError": "Dein Deck konnte nicht exportiert werden. Bitte erneut versuchen.",
+    "sessionScope": "Sitzungsbereich",
+    "sessionScopeAll": "Alle fälligen",
+    "sessionScopeNew": "Nur neue",
+    "sessionScopeGrammar": "Grammatikfehler",
+    "sessionUpNext": "Zuerst dran",
+    "sessionScopeEmpty": "Keine Karten in diesem Bereich — wähle einen anderen.",
+    "deckTools": "Deck-Werkzeuge"
   },
   "chat": {
     "title": "Lingu, dein Tutor",

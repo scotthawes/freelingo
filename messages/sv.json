@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Försök igen för att hämta samma bedömning utan att räkna repetitionen två gånger.",
     "contextChanged": "Språket eller studieplanen har ändrats. Kontrollera ordlistan innan du lägger till den igen.",
     "exportAnki": "Exportera till Anki",
-    "exportAnkiError": "Kunde inte exportera din lek. Försök igen."
+    "exportAnkiError": "Kunde inte exportera din lek. Försök igen.",
+    "sessionScope": "Sessionsomfång",
+    "sessionScopeAll": "Alla förfallna",
+    "sessionScopeNew": "Endast nya",
+    "sessionScopeGrammar": "Grammatikfel",
+    "sessionUpNext": "Först ut",
+    "sessionScopeEmpty": "Inga kort i detta omfång — välj ett annat.",
+    "deckTools": "Lekverktyg"
   },
   "chat": {
     "title": "Lingu, din handledare",

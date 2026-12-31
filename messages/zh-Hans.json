@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "重试会保留刚才的评分，不会重复计算这次复习。",
     "contextChanged": "语言或学习计划已更改。请确认词汇集后再重新添加。",
     "exportAnki": "导出到 Anki",
-    "exportAnkiError": "无法导出你的牌组。请重试。"
+    "exportAnkiError": "无法导出你的牌组。请重试。",
+    "sessionScope": "会话范围",
+    "sessionScopeAll": "全部到期",
+    "sessionScopeNew": "仅新卡",
+    "sessionScopeGrammar": "语法错误",
+    "sessionUpNext": "先出现",
+    "sessionScopeEmpty": "此范围没有卡片——请选择其他范围。",
+    "deckTools": "牌组工具"
   },
   "chat": {
     "title": "你的导师 Lingu",

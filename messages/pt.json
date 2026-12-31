@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Tenta novamente para recuperar a mesma avaliação sem contar a revisão duas vezes.",
     "contextChanged": "O idioma ou o plano mudou. Confirma o conjunto de vocabulário antes de o adicionares novamente.",
     "exportAnki": "Exportar para o Anki",
-    "exportAnkiError": "Não foi possível exportar o teu baralho. Tenta novamente."
+    "exportAnkiError": "Não foi possível exportar o teu baralho. Tenta novamente.",
+    "sessionScope": "Âmbito da sessão",
+    "sessionScopeAll": "Todos os devidos",
+    "sessionScopeNew": "Só novas",
+    "sessionScopeGrammar": "Erros de gramática",
+    "sessionUpNext": "Primeiro",
+    "sessionScopeEmpty": "Sem cartões neste âmbito — escolhe outro.",
+    "deckTools": "Ferramentas do baralho"
   },
   "chat": {
     "title": "Lingu, o seu tutor",

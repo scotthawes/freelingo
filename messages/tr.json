@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Tekrarı iki kez saymadan aynı değerlendirmeyi almak için yeniden dene.",
     "contextChanged": "Dil veya çalışma planı değişti. Tekrar eklemeden önce kelime setini kontrol et.",
     "exportAnki": "Anki'ye aktar",
-    "exportAnkiError": "Desten aktarılamadı. Lütfen tekrar dene."
+    "exportAnkiError": "Desten aktarılamadı. Lütfen tekrar dene.",
+    "sessionScope": "Oturum kapsamı",
+    "sessionScopeAll": "Tüm vadesi gelenler",
+    "sessionScopeNew": "Yalnız yeniler",
+    "sessionScopeGrammar": "Dil bilgisi hataları",
+    "sessionUpNext": "Önce",
+    "sessionScopeEmpty": "Bu kapsamda kart yok — başka birini seç.",
+    "deckTools": "Deste araçları"
   },
   "chat": {
     "title": "Lingu, eğitmeniniz",

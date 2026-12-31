@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Zkuste uložení znovu. Vaše hodnocení zůstane stejné a opakování se započítá jen jednou.",
     "contextChanged": "Jazyk nebo studijní plán se změnil. Před dalším přidáním zkontrolujte sadu slov.",
     "exportAnki": "Exportovat do Anki",
-    "exportAnkiError": "Balíček se nepodařilo exportovat. Zkuste to prosím znovu."
+    "exportAnkiError": "Balíček se nepodařilo exportovat. Zkuste to prosím znovu.",
+    "sessionScope": "Rozsah relace",
+    "sessionScopeAll": "Vše splatné",
+    "sessionScopeNew": "Jen nové",
+    "sessionScopeGrammar": "Gramatické chyby",
+    "sessionUpNext": "První na řadě",
+    "sessionScopeEmpty": "V tomto rozsahu nejsou karty — vyberte jiný.",
+    "deckTools": "Nástroje balíčku"
   },
   "chat": {
     "title": "Lingu, váš lektor",

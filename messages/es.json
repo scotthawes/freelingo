@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Reintenta para recuperar la misma valoración sin contabilizar dos veces el repaso.",
     "contextChanged": "El idioma o el plan ha cambiado. Revisa el conjunto de vocabulario antes de volver a añadirlo.",
     "exportAnki": "Exportar a Anki",
-    "exportAnkiError": "No se pudo exportar tu mazo. Inténtalo de nuevo."
+    "exportAnkiError": "No se pudo exportar tu mazo. Inténtalo de nuevo.",
+    "sessionScope": "Alcance de la sesión",
+    "sessionScopeAll": "Todos los pendientes",
+    "sessionScopeNew": "Solo nuevos",
+    "sessionScopeGrammar": "Errores de gramática",
+    "sessionUpNext": "Primero",
+    "sessionScopeEmpty": "Sin tarjetas en esta selección: elige otra.",
+    "deckTools": "Herramientas del mazo"
   },
   "chat": {
     "title": "Lingu, tu tutor",

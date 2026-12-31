@@ -1419,7 +1419,14 @@
     "reviewRetryHint": "Probeer opnieuw om dezelfde beoordeling op te halen zonder de herhaling dubbel te tellen.",
     "contextChanged": "De taal of het leerplan is gewijzigd. Controleer de woordenschatset voordat je die opnieuw toevoegt.",
     "exportAnki": "Naar Anki exporteren",
-    "exportAnkiError": "Je deck kon niet worden geëxporteerd. Probeer het opnieuw."
+    "exportAnkiError": "Je deck kon niet worden geëxporteerd. Probeer het opnieuw.",
+    "sessionScope": "Sessiebereik",
+    "sessionScopeAll": "Alle verschuldigde",
+    "sessionScopeNew": "Alleen nieuwe",
+    "sessionScopeGrammar": "Grammaticafouten",
+    "sessionUpNext": "Eerst aan de beurt",
+    "sessionScopeEmpty": "Geen kaarten in dit bereik — kies een andere.",
+    "deckTools": "Decktools"
   },
   "chat": {
     "title": "Lingu, jouw tutor",

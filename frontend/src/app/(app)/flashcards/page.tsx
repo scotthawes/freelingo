@@ -88,7 +88,6 @@ function FlashcardsContent({
   const [speakingMode, setSpeakingMode] = useState(false)
   const [reviewing, setReviewing] = useState(false)
   const reviewingRef = useRef(false)
-  const swipeStartX = useRef<number | null>(null)
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (stage !== 'review' || speakingMode) return
@@ -114,8 +113,6 @@ function FlashcardsContent({
     return () => window.removeEventListener('keydown', onKey)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stage, speakingMode, flipped, current])
-  const [dragX, setDragX] = useState(0)
-  const dragMovedRef = useRef(false)
   const reviewAttempt = useRef<{
     cardId: number
     word: string
@@ -810,55 +807,8 @@ function FlashcardsContent({
                   aria-hidden="true"
                   className="border-fl-border bg-fl-surface-2 absolute inset-0 translate-y-1.5 rotate-[0.5deg] rounded-2xl border"
                 />
-              <div
-                style={{
-                  transform: dragX
-                    ? `translateX(${dragX}px) rotate(${dragX / 40}deg)`
-                    : undefined,
-                }}
-                className="border-fl-accent/35 bg-fl-surface relative z-10 flex min-h-0 flex-1 cursor-grab flex-col overflow-hidden rounded-2xl border shadow-sm touch-none active:cursor-grabbing"
-                onPointerDown={(event) => {
-                  swipeStartX.current = event.clientX
-                  dragMovedRef.current = false
-                }}
-                onPointerMove={(event) => {
-                  if (swipeStartX.current !== null && !window.matchMedia('(pointer: fine)').matches) {
-                    setDragX(event.clientX - swipeStartX.current)
-                  }
-                }}
-                onPointerUp={(event) => {
-                  const startX = swipeStartX.current
-                  swipeStartX.current = null
-                  const delta = startX !== null ? event.clientX - startX : 0
-                  dragMovedRef.current =
-                    Math.abs(delta) > 10 &&
-                    !window.matchMedia('(pointer: fine)').matches
-                  setDragX(0)
-                  if (window.matchMedia('(pointer: fine)').matches) return
-                  if (startX === null || reviewing || reviewError) return
-                  if (delta < -80 && flipped) void reviewCard(0)
-                  else if (delta > 80 && flipped) void reviewCard(4)
-                  else if (delta > 60 && !flipped) setFlipped(true)
-                }}
-                onPointerCancel={() => {
-                  swipeStartX.current = null
-                  setDragX(0)
-                }}
-              >
+              <div className="border-fl-accent/35 bg-fl-surface relative z-10 flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border shadow-sm">
                 <div
-                  aria-hidden="true"
-                  className="border-fl-error-fg text-fl-error-fg pointer-events-none absolute top-3 left-3 z-20 hidden max-sm:flex rounded-full border-2 px-3 py-1 font-bold"
-                  style={{ opacity: dragX < 0 ? Math.min(1, -dragX / 80) : 0 }}
-                >
-                  {t('again')}
-                </div>
-                <div
-                  aria-hidden="true"
-                  className="border-fl-success text-fl-success pointer-events-none absolute top-3 right-3 z-20 hidden max-sm:flex rounded-full border-2 px-3 py-1 font-bold"
-                  style={{ opacity: dragX > 0 ? Math.min(1, dragX / 80) : 0 }}
-                >
-                  {t('good')}
-                </div>
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
                   <div className="flex items-center gap-2">
                     <span className="text-fl-muted-1 text-sm font-medium">
@@ -884,13 +834,7 @@ function FlashcardsContent({
                   aria-expanded={flipped}
                   aria-label={flipped ? t('tapToHide') : t('tapToReveal')}
                   disabled={reviewing || reviewError || managing || generating}
-                  onClick={() => {
-                    if (dragMovedRef.current) {
-                      dragMovedRef.current = false
-                      return
-                    }
-                    setFlipped(!flipped)
-                  }}
+                  onClick={() => setFlipped(!flipped)}
                   className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-2.5 overflow-hidden p-4 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
                   key={`${cards[current].id}-${flipped}`}
                 >
@@ -942,7 +886,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('again')}
                       onClick={() => void reviewCard(0)}
-                      className="border-fl-error-fg/70 text-fl-error-fg bg-fl-error-fg/15 absolute bottom-3 left-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="border-fl-error-fg/70 text-fl-error-fg bg-fl-error-fg/15 absolute bottom-3 left-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
                     >
                       <X className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('again')}</span>
@@ -951,7 +895,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('hard')}
                       onClick={() => void reviewCard(3)}
-                      className="border-fl-warning/70 text-fl-warning bg-fl-warning/15 absolute top-3 left-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="border-fl-warning/70 text-fl-warning bg-fl-warning/15 absolute top-3 left-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
                     >
                       <Minus className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('hard')}</span>
@@ -960,7 +904,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('easy')}
                       onClick={() => void reviewCard(5)}
-                      className="border-fl-accent text-fl-accent-fg bg-fl-accent absolute top-3 right-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2"
+                      className="border-fl-accent text-fl-accent-fg bg-fl-accent absolute top-3 right-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2"
                     >
                       <Star className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('easy')}</span>
@@ -969,7 +913,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('good')}
                       onClick={() => void reviewCard(4)}
-                      className="border-fl-success/70 text-fl-success bg-fl-success/15 absolute right-3 bottom-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="border-fl-success/70 text-fl-success bg-fl-success/15 absolute right-3 bottom-3 z-20 hidden max-sm:flex flex min-h-16 min-w-24 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
                     >
                       <Check className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('good')}</span>
@@ -978,9 +922,6 @@ function FlashcardsContent({
                 )}
               </div>
               </div>
-              <p className="text-fl-muted-2 text-center text-xs sm:hidden">
-                {t('swipeHint')}
-              </p>
 
             </>
           )}

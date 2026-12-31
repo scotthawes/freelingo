@@ -989,19 +989,23 @@ function FlashcardsContent({
                     role="group"
                     aria-label={t('ratingTitle')}
                     className="border-fl-border flex overflow-hidden rounded-full border shadow-sm"
+                    style={{
+                      background:
+                        'linear-gradient(90deg, #ef4444, #f59e0b, #22c55e, #2f7d94)',
+                    }}
                   >
                     {[
-                      { key: 'again', q: 0, label: '1', classes: 'bg-red-500 text-white hover:bg-red-400' },
-                      { key: 'hard', q: 3, label: '2', classes: 'bg-amber-400 text-black hover:bg-amber-300' },
-                      { key: 'good', q: 4, label: '3', classes: 'bg-green-500 text-white hover:bg-green-400' },
-                      { key: 'easy', q: 5, label: '4', classes: 'bg-fl-accent text-fl-accent-fg hover:opacity-90' },
-                    ].map(({ key, q, label, classes }) => (
+                      { key: 'again', q: 0, label: '1' },
+                      { key: 'hard', q: 3, label: '2' },
+                      { key: 'good', q: 4, label: '3' },
+                      { key: 'easy', q: 5, label: '4' },
+                    ].map(({ key, q, label }) => (
                       <button
                         key={key}
                         type="button"
                         disabled={reviewing || reviewError || managing || generating}
                         onClick={() => void reviewCard(q)}
-                        className={`${classes} flex flex-1 items-center justify-center gap-2 py-3 text-sm font-semibold transition-colors disabled:opacity-40`}
+                        className="flex flex-1 items-center justify-center gap-2 border-l border-white/40 py-3 text-sm font-bold text-white transition-opacity first:border-l-0 hover:opacity-85 disabled:opacity-40 [text-shadow:0_1px_3px_rgba(0,0,0,0.5)]"
                       >
                         <kbd className="rounded border border-current px-1.5 py-0.5 text-[10px] leading-none opacity-80">
                           {label}

@@ -116,9 +116,8 @@ export default function ConjugationPage() {
   const [phase, setPhase] = useState<Phase>('setup')
   const [focusedTense, setFocusedTense] = useState<Tense | null>(null)
   const [focusedVerb, setFocusedVerb] = useState<string | null>(null)
-  const [negative, setNegative] = useState(false)
-  const [sessionLength, setSessionLength] = useState(10)
-  const [prompt, setPrompt] = useState<{ infinitive: string; tense: Tense; person: number } | null>(null)
+  const SESSION_LENGTH = 10
+  const [prompt, setPrompt] = useState<{ infinitive: string; tense: Tense; person: number; negative: boolean } | null>(null)
   const [answer, setAnswer] = useState('')
   const [result, setResult] = useState<CheckResult | null>(null)
   const [checking, setChecking] = useState(false)
@@ -196,6 +195,7 @@ export default function ConjugationPage() {
             infinitive: verb.infinitive,
             tense: tenseValue,
             person: randomItem(allowedPersons(tenseValue)),
+            negative: Math.random() < 0.25,
           }
         }
       }
@@ -206,6 +206,7 @@ export default function ConjugationPage() {
       infinitive: verb.infinitive,
       tense: tenseValue,
       person: randomItem(allowedPersons(tenseValue)),
+      negative: Math.random() < 0.25,
     }
   }
 
@@ -247,7 +248,7 @@ export default function ConjugationPage() {
           tense: prompt.tense,
           person: prompt.person,
           answer: answer.trim(),
-          negative,
+          negative: prompt.negative,
         }),
       })
       if (!res.ok) throw new Error(`${res.status}`)
@@ -263,7 +264,7 @@ export default function ConjugationPage() {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            word: `${prompt.infinitive} — ${prompt.tense} — ${PERSONS[prompt.person]}${negative ? ' — ne…pas' : ''}`.slice(0, 100),
+            word: `${prompt.infinitive} — ${prompt.tense} — ${PERSONS[prompt.person]}${prompt.negative ? ' — ne…pas' : ''}`.slice(0, 100),
             definition: TENSE_RULES[prompt.tense],
             example_sentence: data.example_sentence,
             translation: data.expected,
@@ -278,7 +279,7 @@ export default function ConjugationPage() {
   }
 
   const advance = () => {
-    if (score.total >= sessionLength) {
+    if (score.total >= SESSION_LENGTH) {
       finishSession()
       return
     }
@@ -342,40 +343,6 @@ export default function ConjugationPage() {
               : t('goalAuto')}
           </p>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              aria-pressed={negative}
-              onClick={() => setNegative((value) => !value)}
-              className={cn(
-                'rounded-full border px-3 py-1.5 text-sm font-semibold',
-                negative
-                  ? 'border-fl-error-fg bg-fl-error-fg/10 text-fl-error-fg'
-                  : 'border-fl-border text-fl-muted-1 hover:text-fl-fg'
-              )}
-            >
-              ne…pas
-            </button>
-            <div className="flex gap-1.5" role="group" aria-label={t('sessionLength')}>
-              {[5, 10, 20].map((length) => (
-                <button
-                  key={length}
-                  type="button"
-                  aria-pressed={sessionLength === length}
-                  onClick={() => setSessionLength(length)}
-                  className={cn(
-                    'min-h-11 rounded-full border px-3.5 py-1.5 text-sm font-semibold tabular-nums',
-                    sessionLength === length
-                      ? 'border-fl-accent bg-fl-accent text-fl-accent-fg'
-                      : 'border-fl-border text-fl-muted-1 hover:text-fl-fg'
-                  )}
-                >
-                  {length}
-                </button>
-              ))}
-            </div>
-          </div>
-
           <button
             type="button"
             onClick={() => {
@@ -406,7 +373,7 @@ export default function ConjugationPage() {
                   {PERSONS[prompt.person]}
                 </span>
               )}
-              {negative && (
+              {prompt.negative && (
                 <span className="border-fl-error-fg text-fl-error-fg rounded-full border px-2.5 py-0.5 text-xs font-semibold">
                   ne…pas
                 </span>
@@ -485,7 +452,7 @@ export default function ConjugationPage() {
                   onClick={advance}
                   className="fl-btn-brand min-h-12 rounded-full px-6"
                 >
-                  {score.total >= sessionLength ? t('summaryTitle') : t('next')}
+                  {score.total >= SESSION_LENGTH ? t('summaryTitle') : t('next')}
                 </button>
               </div>
             )}

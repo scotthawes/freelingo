@@ -672,7 +672,8 @@
     "shadowing": "Upprepning",
     "readingDiet": "Graduerad läsning",
     "dictation": "Diktering",
-    "cognates": "Kognater"
+    "cognates": "Kognater",
+    "journal": "Dagbok"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique på franska motsvarar ofta -ic på engelska (ibland med ett u: public).",
     "explFalse": "Dessa ord ser engelska ut men betyder något annat — klassiska fallgropar.",
     "explChunks": "Lär dig hela fraser, inte ord för ord — modersmålstalare hämtar block, inte enskilda ord."
+  },
+  "journal": {
+    "title": "Veckodagbok",
+    "instruction": "Skriv fritt på målspråket. Utan hjälpmedel — mentorn rättar efteråt.",
+    "entryTitle": "Rubrik (valfritt)",
+    "placeholder": "Skriv om din vecka…",
+    "yourText": "Din text",
+    "words": "ord",
+    "submit": "Spara inlägg",
+    "submitError": "Mentorn är inte tillgänglig just nu. Försök igen.",
+    "loadError": "Kunde inte ladda din dagbok. Försök igen.",
+    "empty": "Inga inlägg ännu — skriv ditt första ovan.",
+    "untitled": "Inlägg utan rubrik"
   }
 }

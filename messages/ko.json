@@ -672,7 +672,8 @@
     "shadowing": "따라 말하기",
     "readingDiet": "수준별 읽기",
     "dictation": "받아쓰기",
-    "cognates": "동족어"
+    "cognates": "동족어",
+    "journal": "일기"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "프랑스어 -ique는 종종 영어 -ic에 해당합니다 (가끔 u 포함: public).",
     "explFalse": "이 단어들은 영어처럼 보이지만 뜻이 다릅니다 — 고전적인 함정입니다.",
     "explChunks": "단어 하나하나가 아니라 표현 전체를 배우세요. 원어민은 낱개 단어가 아니라 덩어리로 꺼냅니다."
+  },
+  "journal": {
+    "title": "주간 일기",
+    "instruction": "목표 언어로 자유롭게 쓰세요. 도움 없이 쓰면 튜터가 나중에 교정합니다.",
+    "entryTitle": "항목 제목 (선택)",
+    "placeholder": "이번 주에 대해 쓰세요…",
+    "yourText": "내 글",
+    "words": "단어",
+    "submit": "항목 저장",
+    "submitError": "튜터가 지금 이용할 수 없습니다. 다시 시도해 주세요.",
+    "loadError": "일기를 불러올 수 없습니다. 다시 시도해 주세요.",
+    "empty": "아직 항목이 없습니다. 위에서 첫 항목을 쓰세요.",
+    "untitled": "제목 없는 항목"
   }
 }

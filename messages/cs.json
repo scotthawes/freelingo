@@ -672,7 +672,8 @@
     "shadowing": "Opakování",
     "readingDiet": "Čtení podle úrovně",
     "dictation": "Diktát",
-    "cognates": "Kognáty"
+    "cognates": "Kognáty",
+    "journal": "Deník"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "Francouzské -ique často odpovídá anglickému -ic (někdy s u: public).",
     "explFalse": "Tato slova vypadají jako anglická, ale znamenají něco jiného — klasické pasti.",
     "explChunks": "Učte se celé fráze, ne slovo po slovu — rodilí mluvčí si vybavují celky, ne jednotlivá slova."
+  },
+  "journal": {
+    "title": "Týdenní deník",
+    "instruction": "Pište volně v cílovém jazyce. Bez pomůcek — tutor opraví poté.",
+    "entryTitle": "Název záznamu (volitelné)",
+    "placeholder": "Napište něco o svém týdnu…",
+    "yourText": "Váš text",
+    "words": "slov",
+    "submit": "Uložit záznam",
+    "submitError": "Tutor je právě nedostupný. Zkuste to prosím znovu.",
+    "loadError": "Váš deník se nepodařilo načíst. Zkuste to prosím znovu.",
+    "empty": "Zatím žádné záznamy — napište první výše.",
+    "untitled": "Záznam bez názvu"
   }
 }

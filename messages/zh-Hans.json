@@ -672,7 +672,8 @@
     "shadowing": "跟读",
     "readingDiet": "分级阅读",
     "dictation": "听写",
-    "cognates": "同源词"
+    "cognates": "同源词",
+    "journal": "日记"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "法语的 -ique 常对应英语的 -ic（有时带 u：public）。",
     "explFalse": "这些词看起来像英语单词，意思却完全不同——经典陷阱。",
     "explChunks": "学习完整的表达，而不是逐词记忆——母语者提取的是词块，而不是孤立的单词。"
+  },
+  "journal": {
+    "title": "每周日记",
+    "instruction": "用目标语言自由写作。没有辅助——导师之后会批改。",
+    "entryTitle": "条目标题（可选）",
+    "placeholder": "写写你这一周……",
+    "yourText": "你的文字",
+    "words": "单词",
+    "submit": "保存条目",
+    "submitError": "导师暂时不可用。请重试。",
+    "loadError": "无法加载日记。请重试。",
+    "empty": "还没有条目——在上方写第一篇。",
+    "untitled": "无标题条目"
   }
 }

@@ -672,7 +672,8 @@
     "shadowing": "跟讀",
     "readingDiet": "分級閱讀",
     "dictation": "聽寫",
-    "cognates": "同源詞"
+    "cognates": "同源詞",
+    "journal": "日記"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,16 @@
     "explIc": "法語的 -ique 常對應英語的 -ic（有時帶 u：public）。",
     "explFalse": "這些詞看起來像英語單字，意思卻完全不同——經典陷阱。",
     "explChunks": "學習完整的表達，而不是逐字記憶——母語者提取的是詞塊，而不是孤立的單字。"
+  },
+  "journal": {
+    "title": "每週日記",
+    "instruction": "用目標語言自由寫作。沒有輔助——導師之後會批改。",
+    "entryTitle": "條目標題（可選）",
+    "placeholder": "寫寫你這一週……",
+    "yourText": "你的文字",
+    "words": "單字",
+    "submit": "儲存條目",
+    "submitError": "導師暫時不可用。請重試。",
+    "loadError": "無法載入日記。請重試。"
   }
 }

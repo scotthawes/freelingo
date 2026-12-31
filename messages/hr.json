@@ -672,7 +672,8 @@
     "shadowing": "Ponovljanje",
     "readingDiet": "Čitanje po razini",
     "dictation": "Diktat",
-    "cognates": "Kognati"
+    "cognates": "Kognati",
+    "journal": "Dnevnik"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "Francuski -ique često odgovara engleskom -ic (ponekad s u: public).",
     "explFalse": "Ove riječi izgledaju kao engleske, ali znače nešto drugo — klasične zamke.",
     "explChunks": "Uči cijele izraze, ne riječ po riječ — izvorni govornici prizivaju blokove, a ne pojedinačne riječi."
+  },
+  "journal": {
+    "title": "Tjedni dnevnik",
+    "instruction": "Piši slobodno na ciljnom jeziku. Bez pomagala — mentor će ispraviti nakon toga.",
+    "entryTitle": "Naslov unosa (neobavezno)",
+    "placeholder": "Napiši nešto o svom tjednu…",
+    "yourText": "Tvoj tekst",
+    "words": "riječi",
+    "submit": "Spremi unos",
+    "submitError": "Mentor trenutno nije dostupan. Pokušaj ponovno.",
+    "loadError": "Nije moguće učitati tvoj dnevnik. Pokušaj ponovno.",
+    "empty": "Još nema unosa — napiši prvi gore.",
+    "untitled": "Unos bez naslova"
   }
 }

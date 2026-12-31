@@ -672,7 +672,8 @@
     "shadowing": "Nachsprechen",
     "readingDiet": "Lesestoff",
     "dictation": "Diktat",
-    "cognates": "Kognaten"
+    "cognates": "Kognaten",
+    "journal": "Tagebuch"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique entspricht oft -ic (manchmal mit u: public).",
     "explFalse": "Diese Wörter sehen wie englische aus, bedeuten aber etwas anderes — klassische Fallen.",
     "explChunks": "Lerne ganze Wendungen, nicht Wort für Wort — Muttersprachler greifen auf Bausteine zurück, nicht auf Einzelwörter."
+  },
+  "journal": {
+    "title": "Wöchentliches Tagebuch",
+    "instruction": "Schreibe frei in der Zielsprache. Ohne Hilfen — der Tutor korrigiert danach.",
+    "entryTitle": "Eintragstitel (optional)",
+    "placeholder": "Schreibe über deine Woche…",
+    "yourText": "Dein Text",
+    "words": "Wörter",
+    "submit": "Eintrag speichern",
+    "submitError": "Der Tutor ist gerade nicht verfügbar. Bitte erneut versuchen.",
+    "loadError": "Dein Tagebuch konnte nicht geladen werden. Bitte erneut versuchen.",
+    "empty": "Noch keine Einträge — schreibe deinen ersten oben.",
+    "untitled": "Ohne Titel"
   }
 }

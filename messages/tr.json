@@ -672,7 +672,8 @@
     "shadowing": "Sesli tekrar",
     "readingDiet": "Seviyeye göre okuma",
     "dictation": "Yazma Dinleme",
-    "cognates": "Eşsesliler"
+    "cognates": "Eşsesliler",
+    "journal": "Günlük"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "Fransızcada -ique genellikle İngilizcede -ic'ye karşılık gelir (bazen u ile: public).",
     "explFalse": "Bu kelimeler İngilizce gibi görünür ama başka anlama gelir — klasik tuzaklar.",
     "explChunks": "Kelimeleri tek tek değil, tam ifadeleri öğren — ana dili konuşanlar tek kelimeleri değil blokları çağırır."
+  },
+  "journal": {
+    "title": "Haftalık günlük",
+    "instruction": "Hedef dilde özgürce yaz. Yardım olmadan — eğitmen sonra düzeltir.",
+    "entryTitle": "Girdi başlığı (isteğe bağlı)",
+    "placeholder": "Haftan hakkında bir şeyler yaz…",
+    "yourText": "Metnin",
+    "words": "kelime",
+    "submit": "Girdiyi kaydet",
+    "submitError": "Eğitmen şu an müsait değil. Lütfen tekrar dene.",
+    "loadError": "Günlüğün yüklenemedi. Lütfen tekrar dene.",
+    "empty": "Henüz girdi yok — ilkini yukarıda yaz.",
+    "untitled": "Başlıksız girdi"
   }
 }

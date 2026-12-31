@@ -672,7 +672,8 @@
     "shadowing": "Efterligning",
     "readingDiet": "Læsning efter niveau",
     "dictation": "Diktat",
-    "cognates": "Kognater"
+    "cognates": "Kognater",
+    "journal": "Dagbog"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique på fransk svarer ofte til -ic på engelsk (nogle gange med et u: public).",
     "explFalse": "Disse ord ligner engelske, men betyder noget andet — klassiske fælder.",
     "explChunks": "Lær hele vendinger, ikke ord for ord — modersmålstalende genkalder blokke, ikke enkeltord."
+  },
+  "journal": {
+    "title": "Ugentlig dagbog",
+    "instruction": "Skriv frit på målsproget. Uden hjælp — tutoren retter bagefter.",
+    "entryTitle": "Titel på indlægget (valgfrit)",
+    "placeholder": "Skriv om din uge…",
+    "yourText": "Din tekst",
+    "words": "ord",
+    "submit": "Gem indlæg",
+    "submitError": "Tutoren er ikke tilgængelig lige nu. Prøv igen.",
+    "loadError": "Kunne ikke indlæse din dagbog. Prøv igen.",
+    "empty": "Ingen indlæg endnu — skriv det første ovenfor.",
+    "untitled": "Indlæg uden titel"
   }
 }

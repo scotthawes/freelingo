@@ -672,7 +672,8 @@
     "shadowing": "Meespreken",
     "readingDiet": "Lezen op niveau",
     "dictation": "Dictee",
-    "cognates": "Cognaten"
+    "cognates": "Cognaten",
+    "journal": "Dagboek"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique in het Frans komt vaak overeen met -ic in het Engels (soms met een u: public).",
     "explFalse": "Deze woorden lijken Engels maar betekenen iets anders — klassieke valkuilen.",
     "explChunks": "Leer hele uitdrukkingen, niet woord voor woord — moedertaalsprekers halen brokken op, geen losse woorden."
+  },
+  "journal": {
+    "title": "Wekelijks dagboek",
+    "instruction": "Schrijf vrij in de doeltaal. Zonder hulpmiddelen — de tutor corrigeert daarna.",
+    "entryTitle": "Titel van de vermelding (optioneel)",
+    "placeholder": "Schrijf over je week…",
+    "yourText": "Jouw tekst",
+    "words": "woorden",
+    "submit": "Vermelding opslaan",
+    "submitError": "De tutor is momenteel niet beschikbaar. Probeer het opnieuw.",
+    "loadError": "Je dagboek kon niet worden geladen. Probeer het opnieuw.",
+    "empty": "Nog geen vermeldingen — schrijf de eerste hierboven.",
+    "untitled": "Vermelding zonder titel"
   }
 }

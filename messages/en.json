@@ -672,7 +672,8 @@
     "shadowing": "Shadowing",
     "readingDiet": "Reading diet",
     "dictation": "Dictation",
-    "cognates": "Cognates"
+    "cognates": "Cognates",
+    "journal": "Journal"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique in French often matches -ic in English (sometimes with a u: public).",
     "explFalse": "These look like English words but mean something else — classic traps.",
     "explChunks": "Learn phrases whole, not word by word — fluent speakers retrieve chunks, not single words."
+  },
+  "journal": {
+    "title": "Weekly journal",
+    "instruction": "Write freely in the target language. No starters, no options — the tutor will correct it afterwards.",
+    "entryTitle": "Entry title (optional)",
+    "placeholder": "Write about your week…",
+    "yourText": "Your text",
+    "words": "words",
+    "submit": "Save entry",
+    "submitError": "The tutor is unavailable right now. Please try again.",
+    "loadError": "Could not load your journal. Please try again.",
+    "empty": "No entries yet — write your first one above.",
+    "untitled": "Untitled entry"
   }
 }

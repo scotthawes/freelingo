@@ -672,7 +672,8 @@
     "shadowing": "Powtarzanie",
     "readingDiet": "Czytanie według poziomu",
     "dictation": "Dyktando",
-    "cognates": "Kognaty"
+    "cognates": "Kognaty",
+    "journal": "Dziennik"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "Francuskie -ique często odpowiada angielskiemu -ic (czasem z u: public).",
     "explFalse": "Te słowa wyglądają na angielskie, ale znaczą coś innego — klasyczne pułapki.",
     "explChunks": "Ucz się całych fraz, nie słowo po słowie — native speakerzy przywołują całe fragmenty, a nie pojedyncze słowa."
+  },
+  "journal": {
+    "title": "Tygodniowy dziennik",
+    "instruction": "Pisz swobodnie w języku docelowym. Bez pomocy — tutor poprawi później.",
+    "entryTitle": "Tytuł wpisu (opcjonalnie)",
+    "placeholder": "Napisz coś o swoim tygodniu…",
+    "yourText": "Twój tekst",
+    "words": "słów",
+    "submit": "Zapisz wpis",
+    "submitError": "Tutor jest teraz niedostępny. Spróbuj ponownie.",
+    "loadError": "Nie udało się wczytać dziennika. Spróbuj ponownie.",
+    "empty": "Brak wpisów — napisz pierwszy powyżej.",
+    "untitled": "Wpis bez tytułu"
   }
 }

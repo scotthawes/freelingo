@@ -672,7 +672,8 @@
     "shadowing": "Répétition",
     "readingDiet": "Lectures graduées",
     "dictation": "Dictée",
-    "cognates": "Cognats"
+    "cognates": "Cognats",
+    "journal": "Journal"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique en français correspond souvent à -ic en anglais (parfois avec un u : public).",
     "explFalse": "Ces mots ressemblent à des mots anglais mais signifient autre chose — des pièges classiques.",
     "explChunks": "Apprends les expressions entières, pas mot à mot — les locuteurs natifs récupèrent des blocs, pas des mots isolés."
+  },
+  "journal": {
+    "title": "Journal hebdomadaire",
+    "instruction": "Écris librement dans la langue cible. Sans aide — le tuteur corrigera ensuite.",
+    "entryTitle": "Titre de l'entrée (optionnel)",
+    "placeholder": "Écris quelque chose sur ta semaine…",
+    "yourText": "Ton texte",
+    "words": "mots",
+    "submit": "Enregistrer",
+    "submitError": "Le tuteur est indisponible pour le moment. Réessaie.",
+    "loadError": "Impossible de charger ton journal. Réessaie.",
+    "empty": "Pas encore d'entrées — écris la première ci-dessus.",
+    "untitled": "Entrée sans titre"
   }
 }

@@ -672,7 +672,8 @@
     "shadowing": "Repetare orală",
     "readingDiet": "Lectură gradată",
     "dictation": "Dictare",
-    "cognates": "Cognate"
+    "cognates": "Cognate",
+    "journal": "Jurnal"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique în franceză corespunde adesea lui -ic în engleză (uneori cu u: public).",
     "explFalse": "Aceste cuvinte arată ca englezești, dar înseamnă altceva — capcane clasice.",
     "explChunks": "Învață expresii întregi, nu cuvânt cu cuvânt — vorbitorii nativi recuperează blocuri, nu cuvinte izolate."
+  },
+  "journal": {
+    "title": "Jurnal săptămânal",
+    "instruction": "Scrie liber în limba țintă. Fără ajutoare — tutorele va corecta apoi.",
+    "entryTitle": "Titlul intrării (opțional)",
+    "placeholder": "Scrie ceva despre săptămâna ta…",
+    "yourText": "Textul tău",
+    "words": "cuvinte",
+    "submit": "Salvează intrarea",
+    "submitError": "Tutorele nu este disponibil acum. Încearcă din nou.",
+    "loadError": "Jurnalul nu a putut fi încărcat. Încearcă din nou.",
+    "empty": "Nicio intrare încă — scrie-o pe prima mai sus.",
+    "untitled": "Intrare fără titlu"
   }
 }

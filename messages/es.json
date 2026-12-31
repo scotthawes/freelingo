@@ -672,7 +672,8 @@
     "shadowing": "Repetición oral",
     "readingDiet": "Lecturas graduadas",
     "dictation": "Dictado",
-    "cognates": "Cognados"
+    "cognates": "Cognados",
+    "journal": "Diario"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "-ique en francés suele corresponder a -ic en inglés (a veces con u: public).",
     "explFalse": "Estas palabras parecen inglesas pero significan otra cosa: trampas clásicas.",
     "explChunks": "Aprende expresiones enteras, no palabra a palabra: los hablantes nativos recuperan bloques, no palabras sueltas."
+  },
+  "journal": {
+    "title": "Diario semanal",
+    "instruction": "Escribe libremente en el idioma objetivo. Sin ayudas: el tutor lo corregirá después.",
+    "entryTitle": "Título de la entrada (opcional)",
+    "placeholder": "Escribe sobre tu semana…",
+    "yourText": "Tu texto",
+    "words": "palabras",
+    "submit": "Guardar entrada",
+    "submitError": "El tutor no está disponible ahora. Inténtalo de nuevo.",
+    "loadError": "No se pudo cargar tu diario. Inténtalo de nuevo.",
+    "empty": "Aún no hay entradas: escribe la primera arriba.",
+    "untitled": "Entrada sin título"
   }
 }

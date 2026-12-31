@@ -45,6 +45,7 @@ from app.routers import (
     grammar,
     grammar_practice,
     languages,
+    journal,
     lessons,
     listening,
     memories,
@@ -180,6 +181,7 @@ app.include_router(admin_marketing_content.router)
 app.include_router(assessment.router)
 app.include_router(study_plan.router)
 app.include_router(lessons.router)
+app.include_router(journal.router)
 app.include_router(flashcards.router)
 app.include_router(grammar.router)
 app.include_router(chat.router)

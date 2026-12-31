@@ -672,7 +672,8 @@
     "shadowing": "Toistaminen",
     "readingDiet": "Tasoitettu lukeminen",
     "dictation": "Sanelu",
-    "cognates": "Kognatit"
+    "cognates": "Kognatit",
+    "journal": "Päiväkirja"
   },
   "auth": {
     "login": {
@@ -2737,5 +2738,18 @@
     "explIc": "Ranskan -ique vastaa usein englannin -iciä (joskus u-kirjaimella: public).",
     "explFalse": "Nämä sanat näyttävät englannilta mutta tarkoittavat jotain muuta — klassisia ansa.",
     "explChunks": "Opit kokonaisia ilmauksia, et sana sanalta — äidinkielen puhujat hakevat kokonaisuuksia, eivät yksittäisiä sanoja."
+  },
+  "journal": {
+    "title": "Viikoittainen päiväkirja",
+    "instruction": "Kirjoita vapaasti kohdekielellä. Ilman apuja — ohjaaja korjaa jälkeenpäin.",
+    "entryTitle": "Merkinnän otsikko (valinnainen)",
+    "placeholder": "Kirjoita viikostasi…",
+    "yourText": "Tekstisi",
+    "words": "sanaa",
+    "submit": "Tallenna merkintä",
+    "submitError": "Ohjaaja ei ole juuri nyt tavoitettavissa. Yritä uudelleen.",
+    "loadError": "Päiväkirjaasi ei voitu ladata. Yritä uudelleen.",
+    "empty": "Ei vielä merkintöjä — kirjoita ensimmäinen yllä.",
+    "untitled": "Nimetön merkintä"
   }
 }

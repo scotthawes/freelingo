@@ -488,6 +488,7 @@ function LessonContent() {
   const [nativeExplanationError, setNativeExplanationError] = useState(false)
   const [nativeExplanationOpen, setNativeExplanationOpen] = useState(false)
   const [lessonStep, setLessonStep] = useState(0)
+  const exerciseSwipeStartX = useRef<number | null>(null)
   useEffect(() => {
     setLessonStep(0)
   }, [id])
@@ -1031,7 +1032,7 @@ function LessonContent() {
           <div
             role="tablist"
             aria-label={t('label')}
-            className="border-fl-border bg-fl-surface flex rounded-xl border p-1"
+            className="border-fl-border bg-fl-surface sticky top-3 z-10 flex rounded-xl border p-1 shadow-sm"
           >
             {[
               { step: 0, label: t('label'), Icon: BookOpen },
@@ -1602,7 +1603,26 @@ function LessonContent() {
         )}
         {/* Exercise */}
         {showStep(1) && exercise && (
-          <div className="border-fl-border bg-fl-surface rounded-xl border shadow-sm">
+          <div
+            className="border-fl-border bg-fl-surface rounded-xl border shadow-sm"
+            onTouchStart={(event) => {
+              exerciseSwipeStartX.current = event.touches[0].clientX
+            }}
+            onTouchEnd={(event) => {
+              const startX = exerciseSwipeStartX.current
+              exerciseSwipeStartX.current = null
+              if (startX == null || lessonStep !== 1) return
+              if (!isEvaluated && !isReview) return
+              const target = event.target as HTMLElement
+              if (
+                target.closest('button, input, label, textarea, a')
+              ) {
+                return
+              }
+              const delta = event.changedTouches[0].clientX - startX
+              if (delta < -60) setLessonStep(2)
+            }}
+          >
             <div className="border-fl-border flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">
               <div className="flex items-center gap-2">
                 <span className="text-fl-label text-fl-muted-2">●</span>

@@ -391,6 +391,21 @@ export default function ConjugationPage() {
     nextPrompt()
   }
 
+  // Desktop: Enter advances once the correct form is showing.
+  useEffect(() => {
+    if (!result?.correct || phase !== 'drill') return
+    const handler = (event: KeyboardEvent) => {
+      if (event.code !== 'Enter') return
+      // A focused button already activates on Enter natively.
+      if ((document.activeElement?.tagName ?? '') === 'BUTTON') return
+      event.preventDefault()
+      advance()
+    }
+    window.addEventListener('keydown', handler)
+    return () => window.removeEventListener('keydown', handler)
+  })
+
+
 
   const [expectedStem, expectedEnding] = result
     ? splitStemEnding(result.expected)

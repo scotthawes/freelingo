@@ -878,15 +878,6 @@ function FlashcardsContent({
                           {cards[current].definition}
                         </TargetLanguageText>
                       )}
-                      {backContent === 'translation' &&
-                        cards[current].translation.trim() && (
-                          <TargetLanguageText
-                            languageCode={targetLanguageCode}
-                            className="text-fl-muted-1"
-                          >
-                            {cards[current].definition}
-                          </TargetLanguageText>
-                        )}
                       {cards[current].example_sentence && (
                         <TargetLanguageText
                           as="span"
@@ -896,12 +887,6 @@ function FlashcardsContent({
                           {cards[current].example_sentence}
                         </TargetLanguageText>
                       )}
-                      {backContent === 'definition' &&
-                        cards[current].translation && (
-                          <span className="text-fl-muted-1 border-fl-border mt-1 border-t pt-3 font-sans text-sm leading-relaxed">
-                            {cards[current].translation}
-                          </span>
-                        )}
                     </>
                   )}
                   <span className="text-fl-muted-2 mt-3 inline-flex items-center gap-2 text-sm">

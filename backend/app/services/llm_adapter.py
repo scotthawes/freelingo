@@ -951,7 +951,7 @@ class LLMAdapter:
         deadline: float | None = None,
         light: bool = False,
     ) -> BaseModel:
-        if light and light_llm_adapter is not self:
+        if light and light_llm_adapter is not None and light_llm_adapter is not self:
             try:
                 return await light_llm_adapter._structured_via_json(messages, schema, deadline=deadline)
             except Exception:
@@ -1180,8 +1180,14 @@ class LLMAdapter:
 llm_adapter = LLMAdapter()
 
 
-def _make_light_adapter() -> LLMAdapter:
-    """Second adapter pinned to the configured light (local) model."""
+def _make_light_adapter() -> LLMAdapter | None:
+    """Second adapter pinned to the configured light (local) model.
+
+    Returns None when LIGHT_LLM_MODEL is unset: light calls then use the
+    main adapter/model (single-model deployment).
+    """
+    if not (settings.LIGHT_LLM_MODEL or "").strip():
+        return None
     adapter = LLMAdapter()
     provider = (settings.LIGHT_LLM_PROVIDER or "").strip().lower()
     if provider in {"ollama", "openai", "anthropic", "deepseek"}:

@@ -2777,6 +2777,15 @@
     "next": "Nästa",
     "streak": "Svit",
     "score": "Poäng",
-    "loadError": "Kunde inte ladda verb. Försök igen."
+    "loadError": "Kunde inte ladda verb. Försök igen.",
+    "tense_subjonctif": "Konjunktiv",
+    "tense_imperatif": "Imperativ",
+    "tense_plus_que_parfait": "Plusquamperfekt",
+    "tense_futur_anterieur": "Futurum perfekt",
+    "tense_conditionnel_passe": "Villkorlig perfekt",
+    "tense_subjonctif_passe": "Konjunktiv perfekt",
+    "tense_infinitif_passe": "Infinitiv perfekt",
+    "tense_passe_simple": "Historisk preteritum",
+    "tense_participe_present": "Presensparticip"
   }
 }

@@ -2777,6 +2777,15 @@
     "next": "다음",
     "streak": "연속 정답",
     "score": "점수",
-    "loadError": "동사를 불러올 수 없습니다. 다시 시도해 주세요."
+    "loadError": "동사를 불러올 수 없습니다. 다시 시도해 주세요.",
+    "tense_subjonctif": "접속법",
+    "tense_imperatif": "명령법",
+    "tense_plus_que_parfait": "과거완료",
+    "tense_futur_anterieur": "미래완료",
+    "tense_conditionnel_passe": "조건법 과거",
+    "tense_subjonctif_passe": "접속법 과거",
+    "tense_infinitif_passe": "부정사 과거",
+    "tense_passe_simple": "단순과거 (문어)",
+    "tense_participe_present": "현재분사"
   }
 }

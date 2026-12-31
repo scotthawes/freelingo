@@ -2777,6 +2777,15 @@
     "next": "Sonraki",
     "streak": "Seri",
     "score": "Puan",
-    "loadError": "Fiiller yüklenemedi. Lütfen tekrar dene."
+    "loadError": "Fiiller yüklenemedi. Lütfen tekrar dene.",
+    "tense_subjonctif": "Dilek kipi",
+    "tense_imperatif": "Emir kipi",
+    "tense_plus_que_parfait": "Mișli geçmiş zaman",
+    "tense_futur_anterieur": "Gelecek zamanın hikâyesi",
+    "tense_conditionnel_passe": "Şart geçmiş zaman",
+    "tense_subjonctif_passe": "Dilek geçmiş zaman",
+    "tense_infinitif_passe": "Geçmiş mastar",
+    "tense_passe_simple": "Geçmiş zaman (edebi)",
+    "tense_participe_present": "Şimdiki zaman ortacı"
   }
 }

@@ -2775,6 +2775,15 @@
     "next": "下一個",
     "streak": "連續正確",
     "score": "得分",
-    "loadError": "無法載入動詞。請重試。"
+    "loadError": "無法載入動詞。請重試。",
+    "tense_subjonctif": "虛擬式",
+    "tense_imperatif": "祈使式",
+    "tense_plus_que_parfait": "過去完成時",
+    "tense_futur_anterieur": "將來完成時",
+    "tense_conditionnel_passe": "過去條件式",
+    "tense_subjonctif_passe": "過去虛擬式",
+    "tense_infinitif_passe": "過去不定式",
+    "tense_passe_simple": "簡單過去時",
+    "tense_participe_present": "現在分詞"
   }
 }

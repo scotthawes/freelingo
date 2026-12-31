@@ -8,13 +8,38 @@ import { useLanguageStore } from '@/store/language'
 import { cn } from '@/lib/utils'
 
 const PERSONS = ['je', 'tu', 'il', 'nous', 'vous', 'ils'] as const
-const TENSES = ['present', 'imparfait', 'futur', 'conditionnel', 'passe_compose'] as const
+const TENSES = [
+  'present',
+  'imparfait',
+  'futur',
+  'conditionnel',
+  'passe_compose',
+  'subjonctif',
+  'imperatif',
+  'plus_que_parfait',
+  'futur_anterieur',
+  'conditionnel_passe',
+  'subjonctif_passe',
+  'infinitif_passe',
+  'passe_simple',
+  'participe_present',
+] as const
+
+const PERSONLESS_TENSES: string[] = ['infinitif_passe', 'participe_present']
+
+function allowedPersons(tense: string): number[] {
+  if (tense === 'imperatif') return [1, 3, 4]
+  if (PERSONLESS_TENSES.includes(tense)) return [0]
+  return [0, 1, 2, 3, 4, 5]
+}
 
 type Tense = (typeof TENSES)[number]
 
 interface VerbOption {
   infinitive: string
   group: string
+  reflexive?: boolean
+  display?: string
 }
 
 interface CheckResult {
@@ -30,6 +55,15 @@ const TENSE_RULES: Record<Tense, string> = {
   futur: 'futur simple : infinitif (ou radical irrégulier) + -ai, -as, -a, -ons, -ez, -ont',
   conditionnel: 'conditionnel présent : radical du futur + terminaisons de l’imparfait',
   passe_compose: 'passé composé : auxiliaire avoir/être au présent + participe passé',
+  subjonctif: 'subjonctif présent : radical des formes « ils » au présent + -e, -es, -e, -ent (nous/vous sur le radical « nous »)',
+  imperatif: 'impératif : présent tu (sans -s pour les -ER), nous et vous',
+  plus_que_parfait: 'plus-que-parfait : auxiliaire à l’imparfait + participe passé',
+  futur_anterieur: 'futur antérieur : auxiliaire au futur + participe passé',
+  conditionnel_passe: 'conditionnel passé : auxiliaire au conditionnel + participe passé',
+  subjonctif_passe: 'subjonctif passé : auxiliaire au subjonctif + participe passé',
+  infinitif_passe: 'infinitif passé : avoir/être + participe passé',
+  passe_simple: 'passé simple (écrit/littéraire) : -ai/-as/-a/-âmes/-âtes/-èrent pour les -ER',
+  participe_present: 'participe présent : radical de « nous » + -ant (en parlant)',
 }
 
 function randomItem<T>(items: readonly T[]): T {
@@ -42,6 +76,7 @@ export default function ConjugationPage() {
   const [verbs, setVerbs] = useState<VerbOption[] | null>(null)
   const [failed, setFailed] = useState(false)
   const [tense, setTense] = useState<Tense>('present')
+  const [negative, setNegative] = useState(false)
   const [selectedVerb, setSelectedVerb] = useState<string>('all')
   const [prompt, setPrompt] = useState<{ infinitive: string; person: number } | null>(null)
   const [answer, setAnswer] = useState('')
@@ -73,7 +108,7 @@ export default function ConjugationPage() {
       selectedVerb === 'all'
         ? randomItem(verbs).infinitive
         : selectedVerb
-    setPrompt({ infinitive, person: Math.floor(Math.random() * PERSONS.length) })
+    setPrompt({ infinitive, person: randomItem(allowedPersons(tense)) })
     setAnswer('')
     setResult(null)
   }
@@ -81,7 +116,7 @@ export default function ConjugationPage() {
   useEffect(() => {
     if (verbs?.length && !prompt) nextPrompt()
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [verbs])
+  }, [verbs, prompt, tense, selectedVerb])
 
   const check = async () => {
     if (!prompt || checking || !answer.trim()) return
@@ -95,6 +130,7 @@ export default function ConjugationPage() {
           tense,
           person: prompt.person,
           answer: answer.trim(),
+          negative,
         }),
       })
       if (!res.ok) throw new Error(`${res.status}`)
@@ -111,7 +147,7 @@ export default function ConjugationPage() {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            word: `${prompt.infinitive} — ${tense} — ${PERSONS[prompt.person]}`.slice(0, 100),
+            word: `${prompt.infinitive} — ${tense} — ${PERSONS[prompt.person]}${negative ? ' — ne…pas' : ''}`.slice(0, 100),
             definition: TENSE_RULES[tense],
             example_sentence: data.example_sentence,
             translation: data.expected,
@@ -141,6 +177,7 @@ export default function ConjugationPage() {
             onClick={() => {
               setTense(value)
               setResult(null)
+              setPrompt(null)
             }}
             className={cn(
               'rounded-full border px-3 py-1.5 text-sm font-semibold',
@@ -154,6 +191,25 @@ export default function ConjugationPage() {
         ))}
       </div>
 
+      <div className="flex shrink-0 flex-wrap gap-1.5">
+        <button
+          type="button"
+          aria-pressed={negative}
+          onClick={() => {
+            setNegative((value) => !value)
+            setResult(null)
+          }}
+          className={cn(
+            'rounded-full border px-3 py-1.5 text-sm font-semibold',
+            negative
+              ? 'border-fl-error-fg bg-fl-error-fg/10 text-fl-error-fg'
+              : 'border-fl-border text-fl-muted-1 hover:text-fl-fg'
+          )}
+        >
+          ne…pas
+        </button>
+      </div>
+
       <label className="text-fl-muted-1 flex shrink-0 flex-col gap-1 text-sm">
         {t('verb')}
         <select
@@ -164,7 +220,7 @@ export default function ConjugationPage() {
           <option value="all">{t('allVerbs')}</option>
           {verbs?.map((verb) => (
             <option key={verb.infinitive} value={verb.infinitive}>
-              {verb.infinitive}
+              {verb.display ?? verb.infinitive}
             </option>
           ))}
         </select>
@@ -182,16 +238,19 @@ export default function ConjugationPage() {
             <span className="border-fl-accent text-fl-accent rounded-full border px-2.5 py-0.5 text-xs font-semibold">
               {t(`tense_${tense}`)}
             </span>
-            <span className="border-fl-tense-b text-fl-tense-b rounded-full border px-2.5 py-0.5 text-xs font-semibold">
-              {PERSONS[prompt.person]}
-            </span>
+            {!PERSONLESS_TENSES.includes(tense) && (
+              <span className="border-fl-tense-b text-fl-tense-b rounded-full border px-2.5 py-0.5 text-xs font-semibold">
+                {PERSONS[prompt.person]}
+              </span>
+            )}
           </div>
           <TargetLanguageText
             as="p"
             languageCode={activeLanguage?.code ?? 'fr-FR'}
             className="text-fl-fg py-8 text-center text-4xl font-bold sm:text-5xl"
           >
-            {prompt.infinitive}
+            {verbs?.find((v) => v.infinitive === prompt.infinitive)?.display ??
+              prompt.infinitive}
           </TargetLanguageText>
 
           {!result ? (

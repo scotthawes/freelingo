@@ -2777,6 +2777,15 @@
     "next": "Avanti",
     "streak": "Serie",
     "score": "Punteggio",
-    "loadError": "Impossibile caricare i verbi. Riprova."
+    "loadError": "Impossibile caricare i verbi. Riprova.",
+    "tense_subjonctif": "Congiuntivo",
+    "tense_imperatif": "Imperativo",
+    "tense_plus_que_parfait": "Trapassato",
+    "tense_futur_anterieur": "Trapassato futuro",
+    "tense_conditionnel_passe": "Condizionale passato",
+    "tense_subjonctif_passe": "Congiuntivo passato",
+    "tense_infinitif_passe": "Infinito passato",
+    "tense_passe_simple": "Passato remoto",
+    "tense_participe_present": "Gerundio"
   }
 }

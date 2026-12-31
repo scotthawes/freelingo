@@ -2777,6 +2777,15 @@
     "next": "Sljedeće",
     "streak": "Niz",
     "score": "Bodovi",
-    "loadError": "Nije moguće učitati glagole. Pokušaj ponovno."
+    "loadError": "Nije moguće učitati glagole. Pokušaj ponovno.",
+    "tense_subjonctif": "Konjunktiv",
+    "tense_imperatif": "Imperativ",
+    "tense_plus_que_parfait": "Plusquamperfekt",
+    "tense_futur_anterieur": "Futur drugi",
+    "tense_conditionnel_passe": "Kondicional prošli",
+    "tense_subjonctif_passe": "Konjunktiv perfekta",
+    "tense_infinitif_passe": "Infinitiv prošli",
+    "tense_passe_simple": "Aorist (književni)",
+    "tense_participe_present": "Prezentni particip"
   }
 }

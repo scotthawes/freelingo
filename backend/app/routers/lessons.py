@@ -625,7 +625,12 @@ async def list_conjugation_verbs(
     from app.data.conjugation import VERBS
 
     return [
-        {"infinitive": infinitive, "group": entry["group"]}
+        {
+            "infinitive": infinitive,
+            "group": entry["group"],
+            "reflexive": bool(entry.get("reflexive")),
+            "display": f"se {infinitive}" if entry.get("reflexive") else infinitive,
+        }
         for infinitive, entry in sorted(VERBS.items())
     ]
 
@@ -637,7 +642,7 @@ async def check_conjugation(
     current_user: User = Depends(get_current_user),
 ) -> dict:
     """Deterministically check one conjugated form (no LLM involved)."""
-    from app.data.conjugation import PERSONS, VERBS, conjugate
+    from app.data.conjugation import PERSONS, TENSES, VERBS, conjugate
 
     body = await request.json()
     infinitive = str(body.get("infinitive") or "")
@@ -647,16 +652,16 @@ async def check_conjugation(
     except (TypeError, ValueError):
         raise HTTPException(status_code=422, detail="person must be an integer 0-5") from None
     answer = str(body.get("answer") or "")
-    if infinitive not in VERBS or tense not in {
-        "present",
-        "imparfait",
-        "futur",
-        "conditionnel",
-        "passe_compose",
-    } or not (0 <= person <= 5):
+    negative = bool(body.get("negative"))
+    if (
+        infinitive not in VERBS
+        or tense not in TENSES
+        or not (0 <= person <= 5)
+        or (tense == "imperatif" and person not in (1, 3, 4))
+    ):
         raise HTTPException(status_code=422, detail="Invalid verb, tense or person")
 
-    expected = conjugate(infinitive, tense, person)
+    expected = conjugate(infinitive, tense, person, negative=negative)
 
     def _norm(text: str) -> str:
         normalized = unicodedata.normalize("NFC", text).strip().lower()
@@ -664,8 +669,12 @@ async def check_conjugation(
         return " ".join(normalized.strip(".,!?;:").split())
 
     pronoun = PERSONS[person]
-    if pronoun == "je" and expected[:1] in "aeiouàâéèêëîïoôùû":
+    if tense in ("infinitif_passe", "participe_present"):
+        example = expected[:1].upper() + expected[1:] + "."
+    elif pronoun == "je" and expected[:1] in "aeiouàâéèêëîïoôùû":
         example = f"j'{expected}."
+    elif negative and expected.startswith("ne "):
+        example = f"{pronoun} {expected}."
     else:
         example = f"{pronoun} {expected}."
     return {

@@ -2777,6 +2777,15 @@
     "next": "Далее",
     "streak": "Серия",
     "score": "Счёт",
-    "loadError": "Не удалось загрузить глаголы. Попробуйте ещё раз."
+    "loadError": "Не удалось загрузить глаголы. Попробуйте ещё раз.",
+    "tense_subjonctif": "Сослагательное наклонение",
+    "tense_imperatif": "Повелительное наклонение",
+    "tense_plus_que_parfait": "Плюсквамперфект",
+    "tense_futur_anterieur": "Будущее завершённое",
+    "tense_conditionnel_passe": "Условное прошедшее",
+    "tense_subjonctif_passe": "Сослагательное прошедшее",
+    "tense_infinitif_passe": "Прошедший инфинитив",
+    "tense_passe_simple": "Простое прошедшее (книжн.)",
+    "tense_participe_present": "Причастие настоящего времени"
   }
 }

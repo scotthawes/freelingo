@@ -808,7 +808,6 @@ function FlashcardsContent({
                   className="border-fl-border bg-fl-surface-2 absolute inset-0 translate-y-1.5 rotate-[0.5deg] rounded-2xl border"
                 />
               <div className="border-fl-accent/35 bg-fl-surface relative z-10 flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border shadow-sm">
-                <div
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
                   <div className="flex items-center gap-2">
                     <span className="text-fl-muted-1 text-sm font-medium">

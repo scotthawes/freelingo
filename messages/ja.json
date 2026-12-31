@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "レベル診断を完了すると、スキルの習得状況を記録できます。",
     "vocabularyHeader": "{level} の語彙",
     "currentLevelOnly": "現在のレベルのみ",
-    "allLevels": "すべてのレベル"
+    "allLevels": "すべてのレベル",
+    "masteryTitle": "文法ポイント別の習熟度",
+    "masteryDescription": "採点された練習を文法ポイントごとにまとめ、最も弱い生産から表示します。",
+    "masteryRecognition": "認識",
+    "masteryProduction": "産出",
+    "masteryNeedsPractice": "練習が必要"
   },
   "grammar": {
     "title": "文法ガイド",

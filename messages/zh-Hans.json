@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "完成测评后，即可开始追踪各项技能的学习进度。",
     "vocabularyHeader": "{level} 词汇",
     "currentLevelOnly": "仅当前级别",
-    "allLevels": "所有级别"
+    "allLevels": "所有级别",
+    "masteryTitle": "按语法点掌握程度",
+    "masteryDescription": "按语法点分组的已评分练习，生产最弱的排在最前。",
+    "masteryRecognition": "识别",
+    "masteryProduction": "产出",
+    "masteryNeedsPractice": "需要练习"
   },
   "grammar": {
     "title": "语法手册",

@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Ukończ ocenę poziomu, aby zacząć śledzić umiejętności.",
     "vocabularyHeader": "Słownictwo {level}",
     "currentLevelOnly": "Tylko bieżący poziom",
-    "allLevels": "Wszystkie poziomy"
+    "allLevels": "Wszystkie poziomy",
+    "masteryTitle": "Opanowanie według punktu gramatycznego",
+    "masteryDescription": "Twoje ocenione ćwiczenia pogrupowane według punktu gramatycznego, najsłabsza produkcja najpierw.",
+    "masteryRecognition": "Rozpoznawanie",
+    "masteryProduction": "Produkcja",
+    "masteryNeedsPractice": "Wymaga ćwiczeń"
   },
   "grammar": {
     "title": "Podręcznik gramatyki",

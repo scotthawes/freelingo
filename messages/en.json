@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Complete the assessment to start tracking your skills.",
     "vocabularyHeader": "{level} Vocabulary",
     "currentLevelOnly": "Current level only",
-    "allLevels": "All levels"
+    "allLevels": "All levels",
+    "masteryTitle": "Mastery by grammar point",
+    "masteryDescription": "Your scored exercises grouped by grammar point, weakest production first.",
+    "masteryRecognition": "Recognition",
+    "masteryProduction": "Production",
+    "masteryNeedsPractice": "Needs practice"
   },
   "grammar": {
     "title": "Grammar Reference",

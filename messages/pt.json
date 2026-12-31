@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Faça a avaliação para começar a rastrear suas habilidades.",
     "vocabularyHeader": "Vocabulário {level}",
     "currentLevelOnly": "Apenas nível atual",
-    "allLevels": "Todos os níveis"
+    "allLevels": "Todos os níveis",
+    "masteryTitle": "Domínio por ponto gramatical",
+    "masteryDescription": "Os teus exercícios pontuados agrupados por ponto gramatical, começando pela produção mais fraca.",
+    "masteryRecognition": "Reconhecimento",
+    "masteryProduction": "Produção",
+    "masteryNeedsPractice": "Precisa de prática"
   },
   "grammar": {
     "title": "Gramática",

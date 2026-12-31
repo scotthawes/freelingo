@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Faites l'évaluation pour commencer à suivre vos compétences.",
     "vocabularyHeader": "Vocabulaire {level}",
     "currentLevelOnly": "Niveau actuel uniquement",
-    "allLevels": "Tous les niveaux"
+    "allLevels": "Tous les niveaux",
+    "masteryTitle": "Maîtrise par point de grammaire",
+    "masteryDescription": "Tes exercices notés regroupés par point de grammaire, production la plus faible d'abord.",
+    "masteryRecognition": "Reconnaissance",
+    "masteryProduction": "Production",
+    "masteryNeedsPractice": "À retravailler"
   },
   "grammar": {
     "title": "Grammaire",

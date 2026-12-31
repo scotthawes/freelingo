@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Dovrši procjenu kako bi počeo pratiti svoje vještine.",
     "vocabularyHeader": "Rječnik razine {level}",
     "currentLevelOnly": "Samo trenutačna razina",
-    "allLevels": "Sve razine"
+    "allLevels": "Sve razine",
+    "masteryTitle": "Ovladanost po gramatičkoj točki",
+    "masteryDescription": "Tvoje ocijenjene vježbe grupirane po gramatičkoj točki, najslabija produkcija prvo.",
+    "masteryRecognition": "Prepoznavanje",
+    "masteryProduction": "Produkcija",
+    "masteryNeedsPractice": "Treba vježbu"
   },
   "grammar": {
     "title": "Gramatički priručnik",

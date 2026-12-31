@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Finalizează evaluarea pentru a urmări abilitățile.",
     "vocabularyHeader": "Vocabular {level}",
     "currentLevelOnly": "Doar nivelul curent",
-    "allLevels": "Toate nivelurile"
+    "allLevels": "Toate nivelurile",
+    "masteryTitle": "Stăpânire pe punct gramatical",
+    "masteryDescription": "Exercițiile tale punctate grupate după punctul gramatical, producția cea mai slabă întâi.",
+    "masteryRecognition": "Recunoaștere",
+    "masteryProduction": "Producție",
+    "masteryNeedsPractice": "Necesită exercițiu"
   },
   "grammar": {
     "title": "Referință gramaticală",

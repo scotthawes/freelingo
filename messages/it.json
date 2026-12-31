@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Fai la valutazione per iniziare a monitorare le tue abilità.",
     "vocabularyHeader": "Vocabolario {level}",
     "currentLevelOnly": "Solo livello corrente",
-    "allLevels": "Tutti i livelli"
+    "allLevels": "Tutti i livelli",
+    "masteryTitle": "Padronanza per punto grammaticale",
+    "masteryDescription": "I tuoi esercizi valutati raggruppati per punto grammaticale, produzione più debole per prima.",
+    "masteryRecognition": "Riconoscimento",
+    "masteryProduction": "Produzione",
+    "masteryNeedsPractice": "Da ripassare"
   },
   "grammar": {
     "title": "Grammatica",

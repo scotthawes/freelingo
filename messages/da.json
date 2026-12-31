@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Tag niveauvurderingen for at begynde at følge dine færdigheder.",
     "vocabularyHeader": "Ordforråd for {level}",
     "currentLevelOnly": "Kun aktuelt niveau",
-    "allLevels": "Alle niveauer"
+    "allLevels": "Alle niveauer",
+    "masteryTitle": "Beherskelse efter grammatikpunkt",
+    "masteryDescription": "Dine scorede øvelser grupperet efter grammatikpunkt, svageste produktion først.",
+    "masteryRecognition": "Genkendelse",
+    "masteryProduction": "Produktion",
+    "masteryNeedsPractice": "Trænger til øvelse"
   },
   "grammar": {
     "title": "Grammatikoversigt",

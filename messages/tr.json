@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Becerilerinizi takip etmeye başlamak için seviye tespitini tamamlayın.",
     "vocabularyHeader": "{level} Kelime Bilgisi",
     "currentLevelOnly": "Yalnızca mevcut seviye",
-    "allLevels": "Tüm seviyeler"
+    "allLevels": "Tüm seviyeler",
+    "masteryTitle": "Dil bilgisi noktasına göre hâkimiyet",
+    "masteryDescription": "Puanlanan alıştırmaların dil bilgisi noktasına göre gruplandırılması, en zayıf üretim önce gelir.",
+    "masteryRecognition": "Tanıma",
+    "masteryProduction": "Üretim",
+    "masteryNeedsPractice": "Pratik gerekli"
   },
   "grammar": {
     "title": "Dil Bilgisi Başvuru Kaynağı",

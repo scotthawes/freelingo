@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "完成評量後，即可開始追蹤各項技能的學習進度。",
     "vocabularyHeader": "{level} 詞彙",
     "currentLevelOnly": "僅目前等級",
-    "allLevels": "所有等級"
+    "allLevels": "所有等級",
+    "masteryTitle": "按語法點掌握程度",
+    "masteryDescription": "按語法點分組的已評分練習，生產最弱的排在最前。",
+    "masteryRecognition": "識別",
+    "masteryProduction": "產出",
+    "masteryNeedsPractice": "需要練習"
   },
   "grammar": {
     "title": "文法手冊",

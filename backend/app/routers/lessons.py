@@ -452,6 +452,61 @@ async def list_my_errors(
     ]
 
 
+@router.get("/mastery")
+async def list_grammar_mastery(
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+) -> list[dict]:
+    """Per-grammar-point recognition/production tallies from scored exercises."""
+    rows = (
+        await db.execute(
+            select(Lesson.content, Exercise.exercise_type, Exercise.score)
+            .join(StudyPlan, Lesson.study_plan_id == StudyPlan.id)
+            .join(Exercise, Exercise.lesson_id == Lesson.id)
+            .where(
+                StudyPlan.user_id == current_user.id,
+                Exercise.score.is_not(None),
+            )
+        )
+    ).all()
+
+    recognition_types = {"multiple_choice", "listening"}
+    production_types = {"fill_blank", "free_write", "pronunciation"}
+    by_ref: dict[str, dict] = {}
+    for content, exercise_type, score in rows:
+        if not isinstance(content, dict):
+            continue
+        refs = content.get("grammar_refs") or []
+        for ref in refs:
+            bucket = by_ref.setdefault(
+                ref,
+                {
+                    "grammar_ref": ref,
+                    "recognition_correct": 0,
+                    "recognition_total": 0,
+                    "production_correct": 0,
+                    "production_total": 0,
+                },
+            )
+            if exercise_type in recognition_types:
+                bucket["recognition_total"] += 1
+                if float(score) >= 1:
+                    bucket["recognition_correct"] += 1
+            elif exercise_type in production_types:
+                bucket["production_total"] += 1
+                if float(score) >= 1:
+                    bucket["production_correct"] += 1
+
+    def _production_pct(entry: dict) -> float:
+        total = entry["production_total"]
+        return (entry["production_correct"] / total) if total else 1.0
+
+    return sorted(
+        by_ref.values(),
+        key=lambda e: (_production_pct(e), -(e["production_total"] + e["recognition_total"])),
+    )
+
+
 @router.get("/shadowing-sentences")
 async def list_shadowing_sentences(
     current_user: User = Depends(get_current_user),

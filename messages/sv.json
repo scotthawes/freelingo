@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Gör nivåbedömningen för att börja följa dina färdigheter.",
     "vocabularyHeader": "Ordförråd för {level}",
     "currentLevelOnly": "Endast aktuell nivå",
-    "allLevels": "Alla nivåer"
+    "allLevels": "Alla nivåer",
+    "masteryTitle": "Behärskning per grammatikpunkt",
+    "masteryDescription": "Dina bedömda övningar grupperade per grammatikpunkt, svagaste produktion först.",
+    "masteryRecognition": "Igenkänning",
+    "masteryProduction": "Produktion",
+    "masteryNeedsPractice": "Behöver övning"
   },
   "grammar": {
     "title": "Grammatikreferens",

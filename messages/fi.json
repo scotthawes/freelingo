@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Tee tasoarvio aloittaaksesi taitojesi seurannan.",
     "vocabularyHeader": "Tason {level} sanasto",
     "currentLevelOnly": "Vain nykyinen taso",
-    "allLevels": "Kaikki tasot"
+    "allLevels": "Kaikki tasot",
+    "masteryTitle": "Hallinta kielioppikohtaisesti",
+    "masteryDescription": "Arvioidut harjoituksesi ryhmiteltyinä kieliopin mukaan, heikoin tuotos ensin.",
+    "masteryRecognition": "Tunnistaminen",
+    "masteryProduction": "Tuottaminen",
+    "masteryNeedsPractice": "Harjoittelua tarvitaan"
   },
   "grammar": {
     "title": "Kieliopin hakemisto",

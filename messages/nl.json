@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Voltooi de beoordeling om je vaardigheden bij te houden.",
     "vocabularyHeader": "{level} woordenschat",
     "currentLevelOnly": "Alleen huidig niveau",
-    "allLevels": "Alle niveaus"
+    "allLevels": "Alle niveaus",
+    "masteryTitle": "Beheersing per grammaticaonderwerp",
+    "masteryDescription": "Je beoordeelde oefeningen gegroepeerd op grammaticaonderwerp, zwakste productie eerst.",
+    "masteryRecognition": "Herkenning",
+    "masteryProduction": "Productie",
+    "masteryNeedsPractice": "Oefening nodig"
   },
   "grammar": {
     "title": "Grammaticareferentie",

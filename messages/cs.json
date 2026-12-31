@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Dokončete rozřazovací test a začněte sledovat své dovednosti.",
     "vocabularyHeader": "Slovní zásoba pro úroveň {level}",
     "currentLevelOnly": "Pouze aktuální úroveň",
-    "allLevels": "Všechny úrovně"
+    "allLevels": "Všechny úrovně",
+    "masteryTitle": "Zvládnutí podle gramatického bodu",
+    "masteryDescription": "Vaše hodnocená cvičení seskupená podle gramatického bodu, nejslabší produkce jako první.",
+    "masteryRecognition": "Rozpoznávání",
+    "masteryProduction": "Produkce",
+    "masteryNeedsPractice": "Potřebuje procvičit"
   },
   "grammar": {
     "title": "Gramatická příručka",

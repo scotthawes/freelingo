@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Mache die Bewertung, um deine Fähigkeiten zu verfolgen.",
     "vocabularyHeader": "Vokabular {level}",
     "currentLevelOnly": "Nur aktuelle Stufe",
-    "allLevels": "Alle Stufen"
+    "allLevels": "Alle Stufen",
+    "masteryTitle": "Beherrschung nach Grammatikpunkt",
+    "masteryDescription": "Deine bewerteten Übungen, nach Grammatikpunkt gruppiert, schwächste Produktion zuerst.",
+    "masteryRecognition": "Erkennen",
+    "masteryProduction": "Produktion",
+    "masteryNeedsPractice": "Übung nötig"
   },
   "grammar": {
     "title": "Grammatik",

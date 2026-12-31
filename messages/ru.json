@@ -1467,7 +1467,12 @@
     "noActivePlanDesc": "Завершите оценку для отслеживания навыков.",
     "vocabularyHeader": "Словарный запас {level}",
     "currentLevelOnly": "Только текущий уровень",
-    "allLevels": "Все уровни"
+    "allLevels": "Все уровни",
+    "masteryTitle": "Владение по грамматическим точкам",
+    "masteryDescription": "Ваши оценённые упражнения, сгруппированные по грамматическим точкам, сначала самая слабая продукция.",
+    "masteryRecognition": "Узнавание",
+    "masteryProduction": "Продукция",
+    "masteryNeedsPractice": "Нужна практика"
   },
   "grammar": {
     "title": "Справочник по грамматике",

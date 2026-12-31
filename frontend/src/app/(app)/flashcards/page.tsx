@@ -859,47 +859,7 @@ function FlashcardsContent({
                   aria-hidden="true"
                   className="border-fl-border bg-fl-surface-2 absolute inset-0 translate-y-1.5 rotate-[0.5deg] rounded-2xl border"
                 />
-              <div
-                aria-hidden="true"
-                className="absolute right-16 bottom-1 left-16 z-0 hidden h-2.5 rounded-full max-sm:block"
-                style={{
-                  background:
-                    'linear-gradient(90deg, #ef4444, #f59e0b, #22c55e, #2f7d94)',
-                }}
-              />
-              <button
-                type="button"
-                aria-label={t('again')}
-                onClick={() => (flipped ? void reviewCard(0) : setFlipped(true))}
-                className="absolute -bottom-2 -left-2 z-0 hidden h-[52%] w-[52%] flex-col items-start justify-end rounded-2xl bg-red-500/85 pb-3 pl-3 text-white max-sm:flex"
-              >
-                <span className="text-xs font-bold">{t('again')}</span>
-              </button>
-              <button
-                type="button"
-                aria-label={t('hard')}
-                onClick={() => (flipped ? void reviewCard(3) : setFlipped(true))}
-                className="absolute -top-2 -left-2 z-0 hidden h-[52%] w-[52%] flex-col items-start justify-start rounded-2xl bg-amber-400/85 pt-3 pl-3 text-black max-sm:flex"
-              >
-                <span className="text-xs font-bold">{t('hard')}</span>
-              </button>
-              <button
-                type="button"
-                aria-label={t('easy')}
-                onClick={() => (flipped ? void reviewCard(5) : setFlipped(true))}
-                className="text-fl-accent-fg bg-fl-accent absolute -top-2 -right-2 z-0 hidden h-[52%] w-[52%] flex-col items-end justify-start rounded-2xl pt-3 pr-3 max-sm:flex"
-              >
-                <span className="text-xs font-bold">{t('easy')}</span>
-              </button>
-              <button
-                type="button"
-                aria-label={t('good')}
-                onClick={() => (flipped ? void reviewCard(4) : setFlipped(true))}
-                className="absolute -right-2 -bottom-2 z-0 hidden h-[52%] w-[52%] flex-col items-end justify-end rounded-2xl bg-green-500/85 pr-3 pb-3 text-white max-sm:flex"
-              >
-                <span className="text-xs font-bold">{t('good')}</span>
-              </button>
-              <div className="border-fl-accent/35 bg-fl-surface relative z-10 mx-9 my-10 flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border shadow-sm sm:mx-12 sm:my-12">
+              <div className="border-fl-accent/35 bg-fl-surface relative z-10 mx-2 flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border shadow-sm sm:mx-8">
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
                   <div className="flex items-center gap-2">
                     <span className="text-fl-muted-1 text-sm font-medium">
@@ -972,6 +932,42 @@ function FlashcardsContent({
                   </span>
                 </button>
               </div>
+              {flipped && (
+                <div className="relative z-10 mx-2 grid grid-cols-4 sm:mx-8">
+              <button
+                type="button"
+                aria-label={t('again')}
+                onClick={() => (flipped ? void reviewCard(0) : setFlipped(true))}
+                className="flex h-28 flex-col items-center justify-center rounded-l-2xl bg-red-500/85 text-white max-sm:flex"
+              >
+                <span className="text-xs font-bold">{t('again')}</span>
+              </button>
+              <button
+                type="button"
+                aria-label={t('hard')}
+                onClick={() => (flipped ? void reviewCard(3) : setFlipped(true))}
+                className="flex h-28 flex-col items-center justify-center bg-amber-400/85 text-black max-sm:flex"
+              >
+                <span className="text-xs font-bold">{t('hard')}</span>
+              </button>
+              <button
+                type="button"
+                aria-label={t('easy')}
+                onClick={() => (flipped ? void reviewCard(5) : setFlipped(true))}
+                className="text-fl-accent-fg bg-fl-accent flex h-28 flex-col items-center justify-center max-sm:flex"
+              >
+                <span className="text-xs font-bold">{t('easy')}</span>
+              </button>
+              <button
+                type="button"
+                aria-label={t('good')}
+                onClick={() => (flipped ? void reviewCard(4) : setFlipped(true))}
+                className="flex h-28 flex-col items-center justify-center rounded-r-2xl bg-green-500/85 text-white max-sm:flex"
+              >
+                <span className="text-xs font-bold">{t('good')}</span>
+              </button>
+                </div>
+              )}
               </div>
 
               {flipped && (

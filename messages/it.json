@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Non proprio — il colpevole era:",
     "interrogationCulprit": "Il colpevole era:",
     "interrogationAgain": "Nuovo caso",
-    "interrogationError": "L'ospite non è disponibile al momento. Riprova."
+    "interrogationError": "L'ospite non è disponibile al momento. Riprova.",
+    "treasureTitle": "Caccia al tesoro",
+    "treasureDescription": "Segui le indicazioni in francese sulla mappa per trovare il tesoro.",
+    "treasureHowTo": "Leggi o ascolta ogni istruzione, poi usa le frecce per seguire il percorso.",
+    "treasureDone": "Tesoro trovato!",
+    "treasureMoves": "Mosse:",
+    "treasurePlayAgain": "Nuovo tesoro"
   },
   "nav": {
     "situations": "Situazioni quotidiane",

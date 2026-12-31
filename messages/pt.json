@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Não exatamente — o culpado era:",
     "interrogationCulprit": "O culpado era:",
     "interrogationAgain": "Novo caso",
-    "interrogationError": "O anfitrião está indisponível de momento. Tenta novamente."
+    "interrogationError": "O anfitrião está indisponível de momento. Tenta novamente.",
+    "treasureTitle": "Caça ao tesouro",
+    "treasureDescription": "Segue as indicações em francês no mapa para encontrar o tesouro.",
+    "treasureHowTo": "Lê ou ouve cada instrução e usa as setas para seguir o percurso.",
+    "treasureDone": "Tesouro encontrado!",
+    "treasureMoves": "Movimentos:",
+    "treasurePlayAgain": "Novo tesouro"
   },
   "nav": {
     "situations": "Situações do dia a dia",

@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Ne tak docela — viník byl:",
     "interrogationCulprit": "Viník byl:",
     "interrogationAgain": "Nový případ",
-    "interrogationError": "Hostitel je právě nedostupný. Zkuste to prosím znovu."
+    "interrogationError": "Hostitel je právě nedostupný. Zkuste to prosím znovu.",
+    "treasureTitle": "Hledání pokladu",
+    "treasureDescription": "Postupujte podle francouzských pokynů na mapě a najděte poklad.",
+    "treasureHowTo": "Přečtěte si nebo poslechněte každý pokyn a pomocí šipek projděte trasu.",
+    "treasureDone": "Poklad nalezen!",
+    "treasureMoves": "Tahy:",
+    "treasurePlayAgain": "Nový poklad"
   },
   "nav": {
     "situations": "Každodenní situace",

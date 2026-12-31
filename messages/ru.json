@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Не совсем — виновным был:",
     "interrogationCulprit": "Виновным был:",
     "interrogationAgain": "Новое дело",
-    "interrogationError": "Ведущий сейчас недоступен. Попробуйте ещё раз."
+    "interrogationError": "Ведущий сейчас недоступен. Попробуйте ещё раз.",
+    "treasureTitle": "Поиск сокровищ",
+    "treasureDescription": "Следуйте французским указаниям на карте, чтобы найти сокровище.",
+    "treasureHowTo": "Прочитайте или прослушайте каждую инструкцию и используйте стрелки, чтобы пройти маршрут.",
+    "treasureDone": "Сокровище найдено!",
+    "treasureMoves": "Ходы:",
+    "treasurePlayAgain": "Новое сокровище"
   },
   "nav": {
     "situations": "Повседневные ситуации",

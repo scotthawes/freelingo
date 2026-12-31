@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Nije baš — krivac je bio:",
     "interrogationCulprit": "Krivac je bio:",
     "interrogationAgain": "Novi slučaj",
-    "interrogationError": "Domaćin trenutno nije dostupan. Pokušaj ponovno."
+    "interrogationError": "Domaćin trenutno nije dostupan. Pokušaj ponovno.",
+    "treasureTitle": "Lov na blago",
+    "treasureDescription": "Prati francuske upute na karti kako bi pronašao blago.",
+    "treasureHowTo": "Pročitaj ili poslušaj svaku uputu i koristi strelice za kretanje rutom.",
+    "treasureDone": "Blago pronađeno!",
+    "treasureMoves": "Potezi:",
+    "treasurePlayAgain": "Novo blago"
   },
   "nav": {
     "situations": "Svakodnevne situacije",

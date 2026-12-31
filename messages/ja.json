@@ -600,7 +600,13 @@
     "interrogationNotSolved": "残念、正解は：",
     "interrogationCulprit": "犯人は：",
     "interrogationAgain": "新しい事件",
-    "interrogationError": "ホストは現在利用できません。もう一度お試しください。"
+    "interrogationError": "ホストは現在利用できません。もう一度お試しください。",
+    "treasureTitle": "宝探し",
+    "treasureDescription": "地図上のフランス語の指示に従って宝を見つけてください。",
+    "treasureHowTo": "各指示を読んだり聞いたりして、矢印でルートを進んでください。",
+    "treasureDone": "宝を見つけました！",
+    "treasureMoves": "手数：",
+    "treasurePlayAgain": "新しい宝"
   },
   "nav": {
     "situations": "場面別会話",

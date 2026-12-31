@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Inte riktigt — gärningsmannen var:",
     "interrogationCulprit": "Gärningsmannen var:",
     "interrogationAgain": "Nytt fall",
-    "interrogationError": "Värden är inte tillgänglig just nu. Försök igen."
+    "interrogationError": "Värden är inte tillgänglig just nu. Försök igen.",
+    "treasureTitle": "Skattjakt",
+    "treasureDescription": "Följ de franska anvisningarna på kartan för att hitta skatten.",
+    "treasureHowTo": "Läs eller lyssna på varje instruktion och använd pilarna för att följa rutten.",
+    "treasureDone": "Skatten hittad!",
+    "treasureMoves": "Drag:",
+    "treasurePlayAgain": "Ny skatt"
   },
   "nav": {
     "situations": "Vardagssituationer",

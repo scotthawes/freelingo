@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Nie do końca — sprawcą był:",
     "interrogationCulprit": "Sprawcą był:",
     "interrogationAgain": "Nowa sprawa",
-    "interrogationError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie."
+    "interrogationError": "Gospodarz jest teraz niedostępny. Spróbuj ponownie.",
+    "treasureTitle": "Polowanie na skarb",
+    "treasureDescription": "Podążaj za francuskimi wskazówkami na mapie, aby znaleźć skarb.",
+    "treasureHowTo": "Przeczytaj lub posłuchaj każdej instrukcji i użyj strzałek, aby przejść trasę.",
+    "treasureDone": "Skarb znaleziony!",
+    "treasureMoves": "Ruchy:",
+    "treasurePlayAgain": "Nowy skarb"
   },
   "nav": {
     "situations": "Codzienne sytuacje",

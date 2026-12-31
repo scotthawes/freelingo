@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Nu chiar — vinovatul era:",
     "interrogationCulprit": "Vinovatul era:",
     "interrogationAgain": "Caz nou",
-    "interrogationError": "Gazda nu este disponibilă acum. Încearcă din nou."
+    "interrogationError": "Gazda nu este disponibilă acum. Încearcă din nou.",
+    "treasureTitle": "Vânătoare de comori",
+    "treasureDescription": "Urmează indicațiile în franceză pe hartă pentru a găsi comoara.",
+    "treasureHowTo": "Citește sau ascultă fiecare instrucțiune, apoi folosește săgețile pentru a urma traseul.",
+    "treasureDone": "Comoară găsită!",
+    "treasureMoves": "Mutări:",
+    "treasurePlayAgain": "Comoară nouă"
   },
   "nav": {
     "situations": "Situații cotidiene",

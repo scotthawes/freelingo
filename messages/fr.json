@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Pas tout à fait — le coupable était :",
     "interrogationCulprit": "Le coupable était :",
     "interrogationAgain": "Nouvelle affaire",
-    "interrogationError": "L'hôte est indisponible pour le moment. Réessaie."
+    "interrogationError": "L'hôte est indisponible pour le moment. Réessaie.",
+    "treasureTitle": "Chasse au trésor",
+    "treasureDescription": "Suis les indications en français sur la carte pour trouver le trésor.",
+    "treasureHowTo": "Lis ou écoute chaque indication, puis utilise les flèches pour suivre le parcours.",
+    "treasureDone": "Trésor trouvé !",
+    "treasureMoves": "Déplacements :",
+    "treasurePlayAgain": "Nouveau trésor"
   },
   "nav": {
     "situations": "Situations du quotidien",

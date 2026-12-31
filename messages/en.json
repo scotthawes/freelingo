@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Not quite — the culprit was:",
     "interrogationCulprit": "The culprit was:",
     "interrogationAgain": "New case",
-    "interrogationError": "The host is unavailable right now. Please try again."
+    "interrogationError": "The host is unavailable right now. Please try again.",
+    "treasureTitle": "Treasure Hunt",
+    "treasureDescription": "Follow French directions across the map to find the treasure.",
+    "treasureHowTo": "Read or listen to each instruction, then use the arrows to walk the route.",
+    "treasureDone": "Treasure found!",
+    "treasureMoves": "Moves:",
+    "treasurePlayAgain": "New treasure"
   },
   "nav": {
     "situations": "Everyday situations",

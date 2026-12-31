@@ -600,7 +600,13 @@
     "interrogationNotSolved": "아닙니다 — 범인은:",
     "interrogationCulprit": "범인은:",
     "interrogationAgain": "새 사건",
-    "interrogationError": "사회자가 지금 이용할 수 없습니다. 다시 시도해 주세요."
+    "interrogationError": "사회자가 지금 이용할 수 없습니다. 다시 시도해 주세요.",
+    "treasureTitle": "보물 찾기",
+    "treasureDescription": "지도에서 프랑스어 안내를 따라 보물을 찾으세요.",
+    "treasureHowTo": "각 지침을 읽거나 듣고 화살표로 경로를 이동하세요.",
+    "treasureDone": "보물을 찾았습니다!",
+    "treasureMoves": "이동 횟수:",
+    "treasurePlayAgain": "새 보물"
   },
   "nav": {
     "situations": "상황별 회화",

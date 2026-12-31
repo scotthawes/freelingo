@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Ei ihan — syyllinen oli:",
     "interrogationCulprit": "Syyllinen oli:",
     "interrogationAgain": "Uusi tapaus",
-    "interrogationError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen."
+    "interrogationError": "Isäntä ei ole juuri nyt tavoitettavissa. Yritä uudelleen.",
+    "treasureTitle": "Aarteenetsintä",
+    "treasureDescription": "Seuraa ranskalaisia ohjeita kartalla löytääksesi aarteen.",
+    "treasureHowTo": "Lue tai kuuntele jokainen ohje ja käytä nuolia reitin kulkemiseen.",
+    "treasureDone": "Aarre löytyi!",
+    "treasureMoves": "Siirrot:",
+    "treasurePlayAgain": "Uusi aarre"
   },
   "nav": {
     "situations": "Arjen tilanteet",

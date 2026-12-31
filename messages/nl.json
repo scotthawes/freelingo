@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Niet helemaal — de dader was:",
     "interrogationCulprit": "De dader was:",
     "interrogationAgain": "Nieuwe zaak",
-    "interrogationError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw."
+    "interrogationError": "De gastheer is momenteel niet beschikbaar. Probeer het opnieuw.",
+    "treasureTitle": "Schatjacht",
+    "treasureDescription": "Volg de Franse aanwijzingen op de kaart om de schat te vinden.",
+    "treasureHowTo": "Lees of luister naar elke instructie en gebruik de pijlen om de route te volgen.",
+    "treasureDone": "Schat gevonden!",
+    "treasureMoves": "Zetten:",
+    "treasurePlayAgain": "Nieuwe schat"
   },
   "nav": {
     "situations": "Alledaagse situaties",

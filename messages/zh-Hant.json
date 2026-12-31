@@ -600,7 +600,13 @@
     "interrogationNotSolved": "不太對——兇手是：",
     "interrogationCulprit": "兇手是：",
     "interrogationAgain": "新案件",
-    "interrogationError": "主持人暫時不可用。請重試。"
+    "interrogationError": "主持人暫時不可用。請重試。",
+    "treasureTitle": "尋寶",
+    "treasureDescription": "按照地圖上的法語指示找到寶藏。",
+    "treasureHowTo": "閱讀或收聽每條指令，然後用箭頭沿路線行走。",
+    "treasureDone": "找到寶藏了！",
+    "treasureMoves": "步數：",
+    "treasurePlayAgain": "新寶藏"
   },
   "nav": {
     "situations": "生活情境對話",

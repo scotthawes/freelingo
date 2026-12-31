@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Nicht ganz — der Täter war:",
     "interrogationCulprit": "Der Täter war:",
     "interrogationAgain": "Neuer Fall",
-    "interrogationError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen."
+    "interrogationError": "Der Gastgeber ist gerade nicht verfügbar. Bitte erneut versuchen.",
+    "treasureTitle": "Schatzsuche",
+    "treasureDescription": "Folge französischen Wegbeschreibungen auf der Karte, um den Schatz zu finden.",
+    "treasureHowTo": "Lies oder höre jede Anweisung und gehe dann mit den Pfeilen die Route.",
+    "treasureDone": "Schatz gefunden!",
+    "treasureMoves": "Züge:",
+    "treasurePlayAgain": "Neuer Schatz"
   },
   "nav": {
     "situations": "Alltagssituationen",

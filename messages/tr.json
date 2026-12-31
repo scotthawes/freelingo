@@ -600,7 +600,13 @@
     "interrogationNotSolved": "Tam değil — suçlu şuydu:",
     "interrogationCulprit": "Suçlu şuydu:",
     "interrogationAgain": "Yeni dava",
-    "interrogationError": "Sunucu şu an müsait değil. Lütfen tekrar dene."
+    "interrogationError": "Sunucu şu an müsait değil. Lütfen tekrar dene.",
+    "treasureTitle": "Hazine Avı",
+    "treasureDescription": "Hazineyi bulmak için harita üzerindeki Fransızca yönergeleri takip et.",
+    "treasureHowTo": "Her yönergeyi oku veya dinle, rotayı izlemek için okları kullan.",
+    "treasureDone": "Hazine bulundu!",
+    "treasureMoves": "Hamleler:",
+    "treasurePlayAgain": "Yeni hazine"
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

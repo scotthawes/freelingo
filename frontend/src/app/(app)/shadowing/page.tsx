@@ -27,7 +27,9 @@ function similarity(expected: string, heard: string): number {
 
 export default function ShadowingPage() {
   const t = useTranslations('shadowing')
-  const activePlan = useLanguageStore((state) => state.activePlan)
+  const activePlan = useLanguageStore(
+    (state) => state.userLanguages.find((l) => l.is_active)?.plan
+  )
   const activeLanguage = useLanguageStore((state) => state.activeLanguage)
   const [sentences, setSentences] = useState<string[] | null>(null)
   const [failed, setFailed] = useState(false)

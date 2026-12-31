@@ -90,6 +90,7 @@ function FlashcardsContent({
   const [speakingMode, setSpeakingMode] = useState(false)
   const [reviewing, setReviewing] = useState(false)
   const reviewingRef = useRef(false)
+  const swipeStartX = useRef<number | null>(null)
   const reviewAttempt = useRef<{
     cardId: number
     word: string
@@ -735,7 +736,7 @@ function FlashcardsContent({
               aria-valuenow={sessionProcessed}
               aria-valuemin={0}
               aria-valuemax={sessionTotal}
-              className="bg-fl-border h-1.5 overflow-hidden"
+              className="bg-fl-border h-2 overflow-hidden rounded-full"
             >
               <div
                 className="bg-fl-accent h-full transition-[width] duration-300 motion-reduce:transition-none"
@@ -795,7 +796,21 @@ function FlashcardsContent({
           {/* ── Standard mode ── */}
           {!speakingMode && (
             <>
-              <div className="border-fl-accent/35 bg-fl-surface border">
+              <div
+                className="border-fl-accent/35 bg-fl-surface shadow-sm rounded-2xl border overflow-hidden touch-pan-y"
+                onTouchStart={(event) => {
+                  swipeStartX.current = event.touches[0].clientX
+                }}
+                onTouchEnd={(event) => {
+                  const startX = swipeStartX.current
+                  swipeStartX.current = null
+                  if (startX === null || reviewing || reviewError) return
+                  const delta = event.changedTouches[0].clientX - startX
+                  if (delta < -60 && flipped) void reviewCard(0)
+                  else if (delta > 60 && flipped) void reviewCard(4)
+                  else if (delta > 60 && !flipped) setFlipped(true)
+                }}
+              >
                 <div className="border-fl-border flex items-center justify-between gap-3 border-b px-6 py-4">
                   <div className="flex items-center gap-2">
                     <span className="text-fl-muted-1 text-sm font-medium">
@@ -822,11 +837,13 @@ function FlashcardsContent({
                   aria-label={flipped ? t('tapToHide') : t('tapToReveal')}
                   disabled={reviewing || reviewError || managing || generating}
                   onClick={() => setFlipped(!flipped)}
-                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent flex min-h-[240px] w-full flex-col items-center justify-center gap-5 p-6 text-center transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:min-h-[280px] sm:p-10"
+                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-[240px] w-full flex-col items-center justify-center gap-5 p-6 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:min-h-[280px] sm:p-10"
+                  key={`${cards[current].id}-${flipped}`}
                 >
                   {!flipped ? (
                     <TargetLanguageText
                       as="span"
+                      key="front"
                       languageCode={targetLanguageCode}
                       className="text-fl-fg max-w-full text-3xl font-semibold [overflow-wrap:anywhere] break-words sm:text-4xl"
                     >
@@ -903,11 +920,31 @@ function FlashcardsContent({
                   </div>
                   <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                     {[
-                      { key: 'again', q: 0, color: 'var(--fl-muted-1)' },
-                      { key: 'hard', q: 3, color: 'var(--fl-muted-1)' },
-                      { key: 'good', q: 4, color: 'var(--fl-muted-0)' },
-                      { key: 'easy', q: 5, color: 'var(--fl-fg)' },
-                    ].map(({ key, q, color }) => (
+                      {
+                        key: 'again',
+                        q: 0,
+                        classes:
+                          'border-fl-error-fg/60 text-fl-error-fg bg-fl-error-fg/10 hover:bg-fl-error-fg/20',
+                      },
+                      {
+                        key: 'hard',
+                        q: 3,
+                        classes:
+                          'border-fl-warning/60 text-fl-warning bg-fl-warning/10 hover:bg-fl-warning/20',
+                      },
+                      {
+                        key: 'good',
+                        q: 4,
+                        classes:
+                          'border-fl-success/60 text-fl-success bg-fl-success/10 hover:bg-fl-success/20',
+                      },
+                      {
+                        key: 'easy',
+                        q: 5,
+                        classes:
+                          'border-fl-accent text-fl-accent-fg bg-fl-accent hover:opacity-90',
+                      },
+                    ].map(({ key, q, classes }) => (
                       <div key={q} className="space-y-2 text-center">
                         <button
                           disabled={
@@ -915,8 +952,7 @@ function FlashcardsContent({
                           }
                           onClick={() => reviewCard(q)}
                           aria-describedby={`flashcard-rating-${key}-hint`}
-                          className="border-fl-border hover:border-fl-border-2 hover:bg-fl-surface-2 focus-visible:outline-fl-accent min-h-11 w-full border px-2 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40"
-                          style={{ color }}
+                          className={`${classes} focus-visible:outline-fl-accent min-h-12 w-full rounded-full border px-2 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40`}
                         >
                           {t(key)}
                         </button>

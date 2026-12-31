@@ -670,7 +670,8 @@
     "switchLanguage": "Skift sprog",
     "myErrors": "Mine fejl",
     "shadowing": "Efterligning",
-    "readingDiet": "Læsning efter niveau"
+    "readingDiet": "Læsning efter niveau",
+    "dictation": "Diktat"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "kendte ord",
     "open": "Åbn",
     "loadError": "Kunne ikke indlæse anbefalinger. Prøv igen."
+  },
+  "dictation": {
+    "title": "Diktat & dictogloss",
+    "modeDictation": "Diktat",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Lyt til sætningen og skriv præcis det, du hører.",
+    "dictoglossHowTo": "Lyt til den korte tekst, og skriv den derefter så præcist som muligt efter hukommelsen.",
+    "typeWhatYouHear": "Skriv det, du hører…",
+    "check": "Kontrollér",
+    "score": "Point:",
+    "next": "Næste",
+    "tryAgain": "Prøv igen",
+    "empty": "Ingen sætninger endnu — gennemfør en lektion først.",
+    "loadError": "Kunne ikke indlæse sætninger. Prøv igen."
   }
 }

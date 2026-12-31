@@ -670,7 +670,8 @@
     "switchLanguage": "Switch language",
     "myErrors": "My errors",
     "shadowing": "Shadowing",
-    "readingDiet": "Reading diet"
+    "readingDiet": "Reading diet",
+    "dictation": "Dictation"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "words you know",
     "open": "Open",
     "loadError": "Could not load recommendations. Please try again."
+  },
+  "dictation": {
+    "title": "Dictation & Dictogloss",
+    "modeDictation": "Dictation",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Listen to the sentence and type exactly what you hear.",
+    "dictoglossHowTo": "Listen to the short text, then write it again from memory as accurately as you can.",
+    "typeWhatYouHear": "Type what you hear…",
+    "check": "Check",
+    "score": "Score:",
+    "next": "Next",
+    "tryAgain": "Try again",
+    "empty": "No sentences yet — complete a lesson first.",
+    "loadError": "Could not load sentences. Please try again."
   }
 }

@@ -670,7 +670,8 @@
     "switchLanguage": "Zmień język",
     "myErrors": "Moje błędy",
     "shadowing": "Powtarzanie",
-    "readingDiet": "Czytanie według poziomu"
+    "readingDiet": "Czytanie według poziomu",
+    "dictation": "Dyktando"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "znane słowa",
     "open": "Otwórz",
     "loadError": "Nie udało się wczytać rekomendacji. Spróbuj ponownie."
+  },
+  "dictation": {
+    "title": "Dyktando i dictogloss",
+    "modeDictation": "Dyktando",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Posłuchaj zdania i wpisz dokładnie to, co słyszysz.",
+    "dictoglossHowTo": "Posłuchaj krótkiego tekstu, a następnie odtwórz go z pamięci możliwie najwierniej.",
+    "typeWhatYouHear": "Wpisz, co słyszysz…",
+    "check": "Sprawdź",
+    "score": "Wynik:",
+    "next": "Dalej",
+    "tryAgain": "Spróbuj ponownie",
+    "empty": "Brak zdań — najpierw ukończ lekcję.",
+    "loadError": "Nie udało się wczytać zdań. Spróbuj ponownie."
   }
 }

@@ -670,7 +670,8 @@
     "switchLanguage": "切換語言",
     "myErrors": "我的錯誤",
     "shadowing": "跟讀",
-    "readingDiet": "分級閱讀"
+    "readingDiet": "分級閱讀",
+    "dictation": "聽寫"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "你認識的單字",
     "open": "打開",
     "loadError": "無法載入推薦。請重試。"
+  },
+  "dictation": {
+    "title": "聽寫與複述重構",
+    "modeDictation": "聽寫",
+    "modeDictogloss": "複述重構",
+    "dictationHowTo": "聽句子，準確輸入你聽到的內容。",
+    "dictoglossHowTo": "聽短文，然後憑記憶盡可能準確地複述出來。",
+    "typeWhatYouHear": "輸入你聽到的內容…",
+    "check": "檢查",
+    "score": "得分：",
+    "next": "下一個",
+    "tryAgain": "再試一次",
+    "empty": "還沒有句子——先完成一節課。",
+    "loadError": "無法載入句子。請重試。"
   }
 }

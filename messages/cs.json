@@ -670,7 +670,8 @@
     "switchLanguage": "Přepnout jazyk",
     "myErrors": "Moje chyby",
     "shadowing": "Opakování",
-    "readingDiet": "Čtení podle úrovně"
+    "readingDiet": "Čtení podle úrovně",
+    "dictation": "Diktát"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "známá slova",
     "open": "Otevřít",
     "loadError": "Doporučení se nepodařilo načíst. Zkuste to prosím znovu."
+  },
+  "dictation": {
+    "title": "Diktát a dictogloss",
+    "modeDictation": "Diktát",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Poslechněte si větu a napište přesně to, co slyšíte.",
+    "dictoglossHowTo": "Poslechněte si krátký text a pak ho napište z paměti co nejpřesněji.",
+    "typeWhatYouHear": "Napište, co slyšíte…",
+    "check": "Zkontrolovat",
+    "score": "Skóre:",
+    "next": "Další",
+    "tryAgain": "Zkusit znovu",
+    "empty": "Zatím žádné věty — nejprve dokončete lekci.",
+    "loadError": "Věty se nepodařilo načíst. Zkuste to prosím znovu."
   }
 }

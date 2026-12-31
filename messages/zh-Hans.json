@@ -670,7 +670,8 @@
     "switchLanguage": "切换语言",
     "myErrors": "我的错误",
     "shadowing": "跟读",
-    "readingDiet": "分级阅读"
+    "readingDiet": "分级阅读",
+    "dictation": "听写"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "你认识的单词",
     "open": "打开",
     "loadError": "无法加载推荐。请重试。"
+  },
+  "dictation": {
+    "title": "听写与复述重构",
+    "modeDictation": "听写",
+    "modeDictogloss": "复述重构",
+    "dictationHowTo": "听句子，准确输入你听到的内容。",
+    "dictoglossHowTo": "听短文，然后凭记忆尽可能准确地复述出来。",
+    "typeWhatYouHear": "输入你听到的内容…",
+    "check": "检查",
+    "score": "得分：",
+    "next": "下一个",
+    "tryAgain": "再试一次",
+    "empty": "还没有句子——先完成一节课。",
+    "loadError": "无法加载句子。请重试。"
   }
 }

@@ -670,7 +670,8 @@
     "switchLanguage": "Schimbă limba",
     "myErrors": "Greșelile mele",
     "shadowing": "Repetare orală",
-    "readingDiet": "Lectură gradată"
+    "readingDiet": "Lectură gradată",
+    "dictation": "Dictare"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "cuvinte cunoscute",
     "open": "Deschide",
     "loadError": "Recomandările nu au putut fi încărcate. Încearcă din nou."
+  },
+  "dictation": {
+    "title": "Dictare și dictogloss",
+    "modeDictation": "Dictare",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Ascultă propoziția și scrie exact ce auzi.",
+    "dictoglossHowTo": "Ascultă textul scurt, apoi rescrie-l din memorie cât mai exact posibil.",
+    "typeWhatYouHear": "Scrie ce auzi…",
+    "check": "Verifică",
+    "score": "Scor:",
+    "next": "Înainte",
+    "tryAgain": "Încearcă din nou",
+    "empty": "Nicio propoziție încă — finalizează mai întâi o lecție.",
+    "loadError": "Propozițiile nu au putut fi încărcate. Încearcă din nou."
   }
 }

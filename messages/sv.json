@@ -670,7 +670,8 @@
     "switchLanguage": "Byt språk",
     "myErrors": "Mina fel",
     "shadowing": "Upprepning",
-    "readingDiet": "Graduerad läsning"
+    "readingDiet": "Graduerad läsning",
+    "dictation": "Diktering"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "kända ord",
     "open": "Öppna",
     "loadError": "Kunde inte ladda rekommendationer. Försök igen."
+  },
+  "dictation": {
+    "title": "Diktering & dictogloss",
+    "modeDictation": "Diktering",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Lyssna på meningen och skriv exakt det du hör.",
+    "dictoglossHowTo": "Lyssna på den korta texten och skriv den sedan ur minnet så exakt som möjligt.",
+    "typeWhatYouHear": "Skriv det du hör…",
+    "check": "Kontrollera",
+    "score": "Poäng:",
+    "next": "Nästa",
+    "tryAgain": "Försök igen",
+    "empty": "Inga meningar ännu — slutför en lektion först.",
+    "loadError": "Kunde inte ladda meningar. Försök igen."
   }
 }

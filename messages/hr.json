@@ -670,7 +670,8 @@
     "switchLanguage": "Promijeni jezik",
     "myErrors": "Moje pogreške",
     "shadowing": "Ponovljanje",
-    "readingDiet": "Čitanje po razini"
+    "readingDiet": "Čitanje po razini",
+    "dictation": "Diktat"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "poznate riječi",
     "open": "Otvori",
     "loadError": "Nije moguće učitati preporuke. Pokušaj ponovno."
+  },
+  "dictation": {
+    "title": "Diktat i dictogloss",
+    "modeDictation": "Diktat",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Poslušaj rečenicu i upiši točno ono što čuješ.",
+    "dictoglossHowTo": "Poslušaj kratki tekst, zatim ga napiši iz sjećanja što točnije možeš.",
+    "typeWhatYouHear": "Upiši što čuješ…",
+    "check": "Provjeri",
+    "score": "Bodovi:",
+    "next": "Sljedeće",
+    "tryAgain": "Pokušaj ponovno",
+    "empty": "Još nema rečenica — prvo završi lekciju.",
+    "loadError": "Nije moguće učitati rečenice. Pokušaj ponovno."
   }
 }

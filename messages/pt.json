@@ -670,7 +670,8 @@
     "switchLanguage": "Mudar idioma",
     "myErrors": "Meus erros",
     "shadowing": "Repetição oral",
-    "readingDiet": "Leituras graduadas"
+    "readingDiet": "Leituras graduadas",
+    "dictation": "Ditado"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "palavras conhecidas",
     "open": "Abrir",
     "loadError": "Não foi possível carregar as recomendações. Tenta novamente."
+  },
+  "dictation": {
+    "title": "Ditado e dictogloss",
+    "modeDictation": "Ditado",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Ouve a frase e escreve exatamente o que ouves.",
+    "dictoglossHowTo": "Ouve o texto curto e depois reescreve-o de memória com a maior exatidão possível.",
+    "typeWhatYouHear": "Escreve o que ouves…",
+    "check": "Verificar",
+    "score": "Pontuação:",
+    "next": "Seguinte",
+    "tryAgain": "Tentar novamente",
+    "empty": "Ainda sem frases — conclui uma lição primeiro.",
+    "loadError": "Não foi possível carregar as frases. Tenta novamente."
   }
 }

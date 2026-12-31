@@ -670,7 +670,8 @@
     "switchLanguage": "Cambia lingua",
     "myErrors": "I miei errori",
     "shadowing": "Ripetizione",
-    "readingDiet": "Letture graduate"
+    "readingDiet": "Letture graduate",
+    "dictation": "Dettato"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "parole conosciute",
     "open": "Apri",
     "loadError": "Impossibile caricare i consigli. Riprova."
+  },
+  "dictation": {
+    "title": "Dettato e dictogloss",
+    "modeDictation": "Dettato",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Ascolta la frase e scrivi esattamente ciò che senti.",
+    "dictoglossHowTo": "Ascolta il breve testo, poi riscrivila a memoria nel modo più accurato possibile.",
+    "typeWhatYouHear": "Scrivi ciò che senti…",
+    "check": "Controlla",
+    "score": "Punteggio:",
+    "next": "Avanti",
+    "tryAgain": "Riprova",
+    "empty": "Nessuna frase ancora: completa prima una lezione.",
+    "loadError": "Impossibile caricare le frasi. Riprova."
   }
 }

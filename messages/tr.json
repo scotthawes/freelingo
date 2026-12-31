@@ -670,7 +670,8 @@
     "switchLanguage": "Dil değiştir",
     "myErrors": "Hatalarım",
     "shadowing": "Sesli tekrar",
-    "readingDiet": "Seviyeye göre okuma"
+    "readingDiet": "Seviyeye göre okuma",
+    "dictation": "Yazma Dinleme"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "bildiğin kelimeler",
     "open": "Aç",
     "loadError": "Öneriler yüklenemedi. Lütfen tekrar dene."
+  },
+  "dictation": {
+    "title": "Dikte ve Dictogloss",
+    "modeDictation": "Dikte",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Cümleyi dinle ve duyduğunu aynen yaz.",
+    "dictoglossHowTo": "Kısa metni dinle, sonra elinden geldiğince aynısını bellekten yaz.",
+    "typeWhatYouHear": "Duyduğunu yaz…",
+    "check": "Kontrol et",
+    "score": "Puan:",
+    "next": "Sonraki",
+    "tryAgain": "Tekrar dene",
+    "empty": "Henüz cümle yok — önce bir dersi tamamla.",
+    "loadError": "Cümleler yüklenemedi. Lütfen tekrar dene."
   }
 }

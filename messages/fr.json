@@ -670,7 +670,8 @@
     "switchLanguage": "Changer de langue",
     "myErrors": "Mes erreurs",
     "shadowing": "Répétition",
-    "readingDiet": "Lectures graduées"
+    "readingDiet": "Lectures graduées",
+    "dictation": "Dictée"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "mots connus",
     "open": "Ouvrir",
     "loadError": "Impossible de charger les recommandations. Réessaie."
+  },
+  "dictation": {
+    "title": "Dictée et dictogloss",
+    "modeDictation": "Dictée",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Écoute la phrase et tape exactement ce que tu entends.",
+    "dictoglossHowTo": "Écoute le court texte, puis réécris-le de mémoire aussi précisément que possible.",
+    "typeWhatYouHear": "Tape ce que tu entends…",
+    "check": "Vérifier",
+    "score": "Score :",
+    "next": "Suivant",
+    "tryAgain": "Réessayer",
+    "empty": "Pas encore de phrases — termine une leçon d'abord.",
+    "loadError": "Impossible de charger les phrases. Réessaie."
   }
 }

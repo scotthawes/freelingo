@@ -670,7 +670,8 @@
     "switchLanguage": "Taal wijzigen",
     "myErrors": "Mijn fouten",
     "shadowing": "Meespreken",
-    "readingDiet": "Lezen op niveau"
+    "readingDiet": "Lezen op niveau",
+    "dictation": "Dictee"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "bekende woorden",
     "open": "Openen",
     "loadError": "Aanbevelingen konden niet worden geladen. Probeer het opnieuw."
+  },
+  "dictation": {
+    "title": "Dictee & dictogloss",
+    "modeDictation": "Dictee",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Luister naar de zin en typ precies wat je hoort.",
+    "dictoglossHowTo": "Luister naar de korte tekst en schrijf hem daarna zo nauwkeurig mogelijk uit geheugen op.",
+    "typeWhatYouHear": "Typ wat je hoort…",
+    "check": "Controleren",
+    "score": "Score:",
+    "next": "Volgende",
+    "tryAgain": "Opnieuw proberen",
+    "empty": "Nog geen zinnen — voltooi eerst een les.",
+    "loadError": "Zinnen konden niet worden geladen. Probeer het opnieuw."
   }
 }

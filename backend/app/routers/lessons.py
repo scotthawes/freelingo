@@ -460,16 +460,16 @@ async def list_shadowing_sentences(
 ) -> list[dict]:
     """Example sentences from completed lessons, for shadowing practice."""
     result = await db.execute(
-        select(Lesson.content)
+        select(Lesson.content, Lesson.title)
         .join(StudyPlan, Lesson.study_plan_id == StudyPlan.id)
         .where(StudyPlan.user_id == current_user.id, Lesson.is_completed.is_(True))
         .order_by(
             Lesson.week_number.desc(), Lesson.day_number.desc(), Lesson.id.desc()
         )
     )
-    sentences: list[str] = []
+    sentences: list[dict] = []
     seen: set[str] = set()
-    for (content,) in result.all():
+    for content, lesson_title in result.all():
         if not isinstance(content, dict):
             continue
         candidates: list[str] = []
@@ -484,12 +484,12 @@ async def list_shadowing_sentences(
             key = sentence.strip().casefold()
             if key and key not in seen:
                 seen.add(key)
-                sentences.append(sentence.strip())
+                sentences.append(
+                    {"text": sentence.strip(), "lesson_title": lesson_title}
+                )
         if len(sentences) >= max(1, min(limit, 30)):
             break
-    return [
-        {"text": sentence} for sentence in sentences[: max(1, min(limit, 30))]
-    ]
+    return sentences[: max(1, min(limit, 30))]
 
 
 @router.get("/reading-diet")

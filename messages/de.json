@@ -670,7 +670,8 @@
     "switchLanguage": "Sprache wechseln",
     "myErrors": "Meine Fehler",
     "shadowing": "Nachsprechen",
-    "readingDiet": "Lesestoff"
+    "readingDiet": "Lesestoff",
+    "dictation": "Diktat"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "bekannte Wörter",
     "open": "Öffnen",
     "loadError": "Empfehlungen konnten nicht geladen werden. Bitte erneut versuchen."
+  },
+  "dictation": {
+    "title": "Diktat & Dictogloss",
+    "modeDictation": "Diktat",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Höre dir den Satz an und tippe exakt das, was du hörst.",
+    "dictoglossHowTo": "Höre dir den kurzen Text an und schreibe ihn dann aus dem Gedächtnis so genau wie möglich nach.",
+    "typeWhatYouHear": "Tippe, was du hörst…",
+    "check": "Prüfen",
+    "score": "Punkte:",
+    "next": "Weiter",
+    "tryAgain": "Nochmal versuchen",
+    "empty": "Noch keine Sätze — absolviere zuerst eine Lektion.",
+    "loadError": "Sätze konnten nicht geladen werden. Bitte erneut versuchen."
   }
 }

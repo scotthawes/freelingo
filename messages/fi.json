@@ -670,7 +670,8 @@
     "switchLanguage": "Vaihda kieli",
     "myErrors": "Virheeni",
     "shadowing": "Toistaminen",
-    "readingDiet": "Tasoitettu lukeminen"
+    "readingDiet": "Tasoitettu lukeminen",
+    "dictation": "Sanelu"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "tuntemasi sanat",
     "open": "Avaa",
     "loadError": "Suosituksia ei voitu ladata. Yritä uudelleen."
+  },
+  "dictation": {
+    "title": "Sanelu & dictogloss",
+    "modeDictation": "Sanelu",
+    "modeDictogloss": "Dictogloss",
+    "dictationHowTo": "Kuuntele lause ja kirjoita täsmälleen se, mitä kuulet.",
+    "dictoglossHowTo": "Kuuntele lyhyt teksti ja kirjoita se sitten muistinvaraisesti mahdollisimman tarkasti.",
+    "typeWhatYouHear": "Kirjoita kuulemasi…",
+    "check": "Tarkista",
+    "score": "Pisteet:",
+    "next": "Seuraava",
+    "tryAgain": "Yritä uudelleen",
+    "empty": "Ei vielä lauseita — suorita ensin oppitunti.",
+    "loadError": "Lauseita ei voitu ladata. Yritä uudelleen."
   }
 }

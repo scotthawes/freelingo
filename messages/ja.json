@@ -670,7 +670,8 @@
     "switchLanguage": "言語を切り替える",
     "myErrors": "私の間違い",
     "shadowing": "シャドーイング",
-    "readingDiet": "レベル別リーディング"
+    "readingDiet": "レベル別リーディング",
+    "dictation": "書き取り"
   },
   "auth": {
     "login": {
@@ -2700,5 +2701,19 @@
     "knownWords": "知っている単語",
     "open": "開く",
     "loadError": "おすすめを読み込めませんでした。もう一度お試しください。"
+  },
+  "dictation": {
+    "title": "書き取りとディクトグロス",
+    "modeDictation": "書き取り",
+    "modeDictogloss": "ディクトグロス",
+    "dictationHowTo": "文を聞いて、聞こえた通りに正確に入力してください。",
+    "dictoglossHowTo": "短い文章を聞いて、その後記憶からできるだけ正確に書き直してください。",
+    "typeWhatYouHear": "聞こえたまま入力…",
+    "check": "確認",
+    "score": "スコア：",
+    "next": "次へ",
+    "tryAgain": "もう一度試す",
+    "empty": "まだ文がありません。まずレッスンを終えてください。",
+    "loadError": "文を読み込めませんでした。もう一度お試しください。"
   }
 }

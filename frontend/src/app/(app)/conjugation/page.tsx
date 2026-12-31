@@ -166,7 +166,12 @@ export default function ConjugationPage() {
   const masteryFor = (infinitive: string, tenseValue: string) =>
     mastery.find((m) => m.infinitive === infinitive && m.tense === tenseValue)
 
-  const pickCombo = (): { infinitive: string; tense: Tense; person: number } | null => {
+  const pickCombo = (): {
+    infinitive: string
+    tense: Tense
+    person: number
+    negative: boolean
+  } | null => {
     if (!verbs?.length) return null
     const verbPool = focusedVerb
       ? verbs.filter((v) => v.infinitive === focusedVerb)

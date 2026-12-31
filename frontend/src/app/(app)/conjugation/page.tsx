@@ -122,8 +122,6 @@ export default function ConjugationPage() {
   const [answer, setAnswer] = useState('')
   const [result, setResult] = useState<CheckResult | null>(null)
   const [checking, setChecking] = useState(false)
-  const [streak, setStreak] = useState(0)
-  const [bestStreak, setBestStreak] = useState(0)
   const [score, setScore] = useState({ correct: 0, total: 0 })
   const [showHint, setShowHint] = useState(false)
   const [deepLinked, setDeepLinked] = useState(false)
@@ -205,8 +203,6 @@ export default function ConjugationPage() {
 
   const startSession = () => {
     setScore({ correct: 0, total: 0 })
-    setStreak(0)
-    setBestStreak(0)
     setPrompt(null)
     setPhase('drill')
   }
@@ -238,11 +234,6 @@ export default function ConjugationPage() {
         correct: prev.correct + (data.correct ? 1 : 0),
         total: prev.total + 1,
       }))
-      setStreak((prev) => {
-        const nextStreak = data.correct ? prev + 1 : 0
-        setBestStreak((best) => Math.max(best, nextStreak))
-        return nextStreak
-      })
       void loadMastery()
       if (!data.correct) {
         void apiFetch('/api/flashcards', {
@@ -311,9 +302,6 @@ export default function ConjugationPage() {
           {t('goal')}: <span className="text-fl-fg font-semibold">{goalLabel}</span>
         </p>
         <div className="flex items-center gap-3">
-          <span className="text-fl-muted-2 text-sm tabular-nums">
-            🔥 {streak}
-          </span>
           {phase === 'drill' && (
             <button
               type="button"
@@ -326,15 +314,6 @@ export default function ConjugationPage() {
           )}
         </div>
       </div>
-      <div className="bg-fl-border h-1.5 shrink-0 overflow-hidden rounded-full">
-        <div
-          className="bg-fl-accent h-full transition-all"
-          style={{
-            width: `${Math.min(100, (score.total / Math.max(1, sessionLength)) * 100)}%`,
-          }}
-        />
-      </div>
-
       {failed && (
         <p role="alert" className="text-fl-error-fg shrink-0">
           {t('loadError')}
@@ -430,7 +409,7 @@ export default function ConjugationPage() {
                   >
                     <span className="text-fl-fg font-semibold">{entry.infinitive}</span>{' '}
                     <span className="text-fl-muted-1">
-                      {t(`tense_${entry.tense}`)} · {entry.correct}/{entry.total}
+                      {t(`tense_${entry.tense}`)}
                     </span>
                   </button>
                 ))}
@@ -442,8 +421,6 @@ export default function ConjugationPage() {
             type="button"
             onClick={() => {
               setScore({ correct: 0, total: 0 })
-              setStreak(0)
-              setBestStreak(0)
               setPrompt(null)
               setPhase('drill')
             }}
@@ -459,7 +436,7 @@ export default function ConjugationPage() {
       )}
 
       {phase === 'drill' && prompt && (
-        <div className="grid min-h-0 flex-1 gap-4 lg:grid-cols-[1fr_300px]">
+        <div className="flex min-h-0 flex-1 flex-col">
           <div className="border-fl-border bg-fl-surface flex min-h-0 flex-col items-center justify-center gap-4 rounded-2xl border p-6 shadow-sm">
             <div className="flex flex-wrap items-center justify-center gap-1.5">
               <span className="border-fl-accent text-fl-accent rounded-full border px-2.5 py-0.5 text-xs font-semibold">
@@ -575,55 +552,12 @@ export default function ConjugationPage() {
             )}
           </div>
 
-          <aside className="border-fl-border bg-fl-surface hidden min-h-0 overflow-y-auto rounded-2xl border p-4 lg:block">
-            <h2 className="text-fl-label text-fl-muted-2 mb-3 font-mono tracking-widest uppercase">
-              {t('weakestTitle')}
-            </h2>
-            <div className="space-y-1.5">
-              {weakest.map((entry) => {
-                const pct = Math.round((entry.correct / entry.total) * 100)
-                return (
-                  <button
-                    key={`${entry.infinitive}-${entry.tense}`}
-                    type="button"
-                    onClick={() => practiceCombo(entry)}
-                    className="border-fl-border bg-fl-surface-2 flex w-full items-center justify-between rounded-xl border px-3 py-2 text-sm"
-                  >
-                    <span>
-                      <span className="text-fl-fg font-semibold">{entry.infinitive}</span>{' '}
-                      <span className="text-fl-muted-1">{t(`tense_${entry.tense}`)}</span>
-                    </span>
-                    <span
-                      className={cn(
-                        'font-bold tabular-nums',
-                        pct >= 80
-                          ? 'text-fl-success'
-                          : pct >= 50
-                            ? 'text-fl-warning'
-                            : 'text-fl-error-fg'
-                      )}
-                    >
-                      {entry.correct}/{entry.total}
-                    </span>
-                  </button>
-                )
-              })}
-              {weakest.length === 0 && (
-                <p className="text-fl-muted-1 text-sm">{t('noMasteryYet')}</p>
-              )}
-            </div>
-          </aside>
         </div>
       )}
 
       {phase === 'summary' && (
         <div className="border-fl-border bg-fl-surface flex min-h-0 flex-1 flex-col items-center justify-center gap-3 overflow-y-auto rounded-2xl border p-6 text-center shadow-sm">
-          <p className="text-fl-fg text-3xl font-bold">
-            {score.total ? Math.round((score.correct / score.total) * 100) : 0}%
-          </p>
-          <p className="text-fl-muted-1 text-sm">
-            {score.correct}/{score.total} · 🔥 {bestStreak}
-          </p>
+          <p className="text-fl-fg text-2xl font-bold">{t('summaryTitle')}</p>
           {weakest.length > 0 && (
             <div className="flex flex-wrap justify-center gap-1.5">
               {weakest.slice(0, 3).map((entry) => (
@@ -643,8 +577,6 @@ export default function ConjugationPage() {
               type="button"
               onClick={() => {
                 setScore({ correct: 0, total: 0 })
-                setStreak(0)
-                setBestStreak(0)
                 setPrompt(null)
                 setPhase('drill')
               }}

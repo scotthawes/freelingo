@@ -451,6 +451,46 @@ async def list_my_errors(
     ]
 
 
+@router.get("/shadowing-sentences")
+async def list_shadowing_sentences(
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+    limit: int = 10,
+) -> list[dict]:
+    """Example sentences from completed lessons, for shadowing practice."""
+    result = await db.execute(
+        select(Lesson.content)
+        .join(StudyPlan, Lesson.study_plan_id == StudyPlan.id)
+        .where(StudyPlan.user_id == current_user.id, Lesson.is_completed.is_(True))
+        .order_by(
+            Lesson.week_number.desc(), Lesson.day_number.desc(), Lesson.id.desc()
+        )
+    )
+    sentences: list[str] = []
+    seen: set[str] = set()
+    for (content,) in result.all():
+        if not isinstance(content, dict):
+            continue
+        candidates: list[str] = []
+        explanation = content.get("explanation") or {}
+        for example in explanation.get("examples") or []:
+            if isinstance(example, dict) and example.get("sentence"):
+                candidates.append(str(example["sentence"]))
+        for item in content.get("vocabulary") or []:
+            if isinstance(item, dict) and item.get("example"):
+                candidates.append(str(item["example"]))
+        for sentence in candidates:
+            key = sentence.strip().casefold()
+            if key and key not in seen:
+                seen.add(key)
+                sentences.append(sentence.strip())
+        if len(sentences) >= max(1, min(limit, 30)):
+            break
+    return [
+        {"text": sentence} for sentence in sentences[: max(1, min(limit, 30))]
+    ]
+
+
 @router.post("/exercises/{exercise_id}/reset", response_model=ExerciseResponse)
 async def reset_exercise(
     exercise_id: int,

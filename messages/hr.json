@@ -588,7 +588,8 @@
     "reviews": "Recenzije",
     "writeReview": "Napiši recenziju",
     "switchLanguage": "Promijeni jezik",
-    "myErrors": "Moje pogreške"
+    "myErrors": "Moje pogreške",
+    "shadowing": "Ponovljanje"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Održavanje",
     "title": "Održavanje u tijeku",
     "description": "Ovaj je odjeljak privremeno nedostupan zbog održavanja. Vrati se poslije."
+  },
+  "shadowing": {
+    "title": "Ponovljanje",
+    "instruction": "Poslušaj rečenicu, ponovi je naglas i snimi se.",
+    "empty": "Još nema rečenica — završi lekciju i njezine primjeri rečenica pojavit će se ovdje.",
+    "loadError": "Nije moguće učitati rečenice. Pokušaj ponovno.",
+    "youSaid": "Rekao si",
+    "match": "Podudaranje",
+    "next": "Sljedeće"
   }
 }

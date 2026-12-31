@@ -588,7 +588,8 @@
     "reviews": "Recenzii",
     "writeReview": "Scrie o recenzie",
     "switchLanguage": "Schimbă limba",
-    "myErrors": "Greșelile mele"
+    "myErrors": "Greșelile mele",
+    "shadowing": "Repetare orală"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Întreținere",
     "title": "În mentenanță",
     "description": "Această secțiune este temporar indisponibilă pentru lucrări de întreținere. Încearcă din nou mai târziu."
+  },
+  "shadowing": {
+    "title": "Repetare orală",
+    "instruction": "Ascultă propoziția, repetă-o cu voce tare și înregistrează-te.",
+    "empty": "Nicio propoziție încă — finalizează o lecție și exemplele ei vor apărea aici.",
+    "loadError": "Propozițiile nu au putut fi încărcate. Încearcă din nou.",
+    "youSaid": "Ai spus",
+    "match": "Potrivire",
+    "next": "Înainte"
   }
 }

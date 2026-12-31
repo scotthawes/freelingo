@@ -588,7 +588,8 @@
     "reviews": "Recensioni",
     "writeReview": "Scrivi una recensione",
     "switchLanguage": "Cambia lingua",
-    "myErrors": "I miei errori"
+    "myErrors": "I miei errori",
+    "shadowing": "Ripetizione"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Manutenzione",
     "title": "In manutenzione",
     "description": "Questa sezione è temporaneamente non disponibile per manutenzione. Riprova più tardi."
+  },
+  "shadowing": {
+    "title": "Ripetizione",
+    "instruction": "Ascolta la frase, ripetila ad alta voce e registrati.",
+    "empty": "Nessuna frase ancora: completa una lezione e le frasi di esempio appariranno qui.",
+    "loadError": "Impossibile caricare le frasi. Riprova.",
+    "youSaid": "Hai detto",
+    "match": "Corrispondenza",
+    "next": "Avanti"
   }
 }

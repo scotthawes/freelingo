@@ -588,7 +588,8 @@
     "reviews": "Omdömen",
     "writeReview": "Skriv ett omdöme",
     "switchLanguage": "Byt språk",
-    "myErrors": "Mina fel"
+    "myErrors": "Mina fel",
+    "shadowing": "Upprepning"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Underhåll",
     "title": "Underhåll pågår",
     "description": "Det här avsnittet är tillfälligt otillgängligt medan vi utför underhåll. Kom tillbaka senare."
+  },
+  "shadowing": {
+    "title": "Upprepning",
+    "instruction": "Lyssna på meningen, säg den högt och spela in dig själv.",
+    "empty": "Inga meningar ännu — slutför en lektion så visas dess exempelmeningar här.",
+    "loadError": "Kunde inte ladda meningar. Försök igen.",
+    "youSaid": "Du sa",
+    "match": "Överensstämmelse",
+    "next": "Nästa"
   }
 }

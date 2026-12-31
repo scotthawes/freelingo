@@ -588,7 +588,8 @@
     "reviews": "Reseñas",
     "writeReview": "Escribir una reseña",
     "switchLanguage": "Cambiar idioma",
-    "myErrors": "Mis errores"
+    "myErrors": "Mis errores",
+    "shadowing": "Repetición oral"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Mantenimiento",
     "title": "En mantenimiento",
     "description": "Esta sección no está disponible temporalmente por tareas de mantenimiento. Vuelve más tarde."
+  },
+  "shadowing": {
+    "title": "Repetición oral",
+    "instruction": "Escucha la frase, repítela en voz alta y grábate.",
+    "empty": "Aún no hay frases: completa una lección y sus frases de ejemplo aparecerán aquí.",
+    "loadError": "No se pudieron cargar las frases. Inténtalo de nuevo.",
+    "youSaid": "Dijiste",
+    "match": "Coincidencia",
+    "next": "Siguiente"
   }
 }

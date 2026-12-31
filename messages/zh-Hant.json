@@ -588,7 +588,8 @@
     "reviews": "使用者評價",
     "writeReview": "撰寫評價",
     "switchLanguage": "切換語言",
-    "myErrors": "我的錯誤"
+    "myErrors": "我的錯誤",
+    "shadowing": "跟讀"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "維護",
     "title": "維護中",
     "description": "此功能正在維護，暫時無法使用。請稍後再來。"
+  },
+  "shadowing": {
+    "title": "跟讀",
+    "instruction": "聽一遍句子，然後大聲跟讀並錄音。",
+    "empty": "還沒有句子 — 先完成一節課，其例句將出現在這裡。",
+    "loadError": "無法載入句子。請重試。",
+    "youSaid": "你說的",
+    "match": "匹配度",
+    "next": "下一步"
   }
 }

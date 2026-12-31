@@ -588,7 +588,8 @@
     "reviews": "Bewertungen",
     "writeReview": "Eine Bewertung schreiben",
     "switchLanguage": "Sprache wechseln",
-    "myErrors": "Meine Fehler"
+    "myErrors": "Meine Fehler",
+    "shadowing": "Nachsprechen"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Wartung",
     "title": "Wartungsarbeiten",
     "description": "Dieser Bereich ist wegen Wartungsarbeiten vorübergehend nicht verfügbar. Bitte versuche es später erneut."
+  },
+  "shadowing": {
+    "title": "Nachsprechen",
+    "instruction": "Höre dir den Satz an, sprich ihn dann laut nach und nimm dich auf.",
+    "empty": "Noch keine Sätze — absolviere zuerst eine Lektion, dann erscheinen ihre Beispielsätze hier.",
+    "loadError": "Sätze konnten nicht geladen werden. Bitte erneut versuchen.",
+    "youSaid": "Du hast gesagt",
+    "match": "Übereinstimmung",
+    "next": "Weiter"
   }
 }

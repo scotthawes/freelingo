@@ -588,7 +588,8 @@
     "reviews": "Reviews",
     "writeReview": "Schrijf een review",
     "switchLanguage": "Taal wijzigen",
-    "myErrors": "Mijn fouten"
+    "myErrors": "Mijn fouten",
+    "shadowing": "Meespreken"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Onderhoud",
     "title": "In onderhoud",
     "description": "Dit gedeelte is tijdelijk niet beschikbaar vanwege onderhoud. Probeer het later opnieuw."
+  },
+  "shadowing": {
+    "title": "Meespreken",
+    "instruction": "Luister naar de zin, zeg hem hardop na en neem jezelf op.",
+    "empty": "Nog geen zinnen — voltooi een les en de voorbeeldzinnen verschijnen hier.",
+    "loadError": "Zinnen konden niet worden geladen. Probeer het opnieuw.",
+    "youSaid": "Je zei",
+    "match": "Overeenstemming",
+    "next": "Volgende"
   }
 }

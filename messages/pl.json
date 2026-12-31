@@ -588,7 +588,8 @@
     "reviews": "Recenzje",
     "writeReview": "Napisz recenzję",
     "switchLanguage": "Zmień język",
-    "myErrors": "Moje błędy"
+    "myErrors": "Moje błędy",
+    "shadowing": "Powtarzanie"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Konserwacja",
     "title": "W trakcie konserwacji",
     "description": "Ta sekcja jest tymczasowo niedostępna z powodu prac konserwacyjnych. Spróbuj ponownie później."
+  },
+  "shadowing": {
+    "title": "Powtarzanie",
+    "instruction": "Posłuchaj zdania, powtórz je na głos i nagraj się.",
+    "empty": "Brak zdań — ukończ lekcję, a jej przykładowe zdania pojawią się tutaj.",
+    "loadError": "Nie udało się wczytać zdań. Spróbuj ponownie.",
+    "youSaid": "Powiedziałeś",
+    "match": "Zgodność",
+    "next": "Dalej"
   }
 }

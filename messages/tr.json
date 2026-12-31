@@ -588,7 +588,8 @@
     "reviews": "Yorumlar",
     "writeReview": "Yorum yaz",
     "switchLanguage": "Dil değiştir",
-    "myErrors": "Hatalarım"
+    "myErrors": "Hatalarım",
+    "shadowing": "Sesli tekrar"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Bakım",
     "title": "Bakımda",
     "description": "Bakım çalışması yaptığımız için bu bölüm geçici olarak kullanılamıyor. Lütfen daha sonra tekrar kontrol edin."
+  },
+  "shadowing": {
+    "title": "Sesli tekrar",
+    "instruction": "Cümleyi dinle, yüksek sesle tekrar et ve kendini kaydet.",
+    "empty": "Henüz cümle yok — bir dersi tamamla, örnek cümleleri burada görünsün.",
+    "loadError": "Cümleler yüklenemedi. Lütfen tekrar dene.",
+    "youSaid": "Dedin ki",
+    "match": "Eşleşme",
+    "next": "Sonraki"
   }
 }

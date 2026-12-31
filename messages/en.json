@@ -588,7 +588,8 @@
     "reviews": "Reviews",
     "writeReview": "Write a review",
     "switchLanguage": "Switch language",
-    "myErrors": "My errors"
+    "myErrors": "My errors",
+    "shadowing": "Shadowing"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Maintenance",
     "title": "Under Maintenance",
     "description": "This section is temporarily unavailable while we perform maintenance. Please check back later."
+  },
+  "shadowing": {
+    "title": "Shadowing",
+    "instruction": "Listen to the sentence, then repeat it aloud and record yourself.",
+    "empty": "No sentences yet — complete a lesson first and its example sentences will appear here.",
+    "loadError": "Could not load sentences. Please try again.",
+    "youSaid": "You said",
+    "match": "Match",
+    "next": "Next"
   }
 }

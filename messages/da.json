@@ -588,7 +588,8 @@
     "reviews": "Anmeldelser",
     "writeReview": "Skriv en anmeldelse",
     "switchLanguage": "Skift sprog",
-    "myErrors": "Mine fejl"
+    "myErrors": "Mine fejl",
+    "shadowing": "Efterligning"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Vedligeholdelse",
     "title": "Vedligeholdelse i gang",
     "description": "Dette afsnit er midlertidigt utilgængeligt, mens vi udfører vedligeholdelse. Kom tilbage senere."
+  },
+  "shadowing": {
+    "title": "Efterligning",
+    "instruction": "Lyt til sætningen, gentag den højt og optag dig selv.",
+    "empty": "Ingen sætninger endnu — gennemfør en lektion, så vises dens eksempelsætninger her.",
+    "loadError": "Kunne ikke indlæse sætninger. Prøv igen.",
+    "youSaid": "Du sagde",
+    "match": "Overensstemmelse",
+    "next": "Næste"
   }
 }

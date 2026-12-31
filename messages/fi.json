@@ -588,7 +588,8 @@
     "reviews": "Arvostelut",
     "writeReview": "Kirjoita arvostelu",
     "switchLanguage": "Vaihda kieli",
-    "myErrors": "Virheeni"
+    "myErrors": "Virheeni",
+    "shadowing": "Toistaminen"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Huolto",
     "title": "Huolto käynnissä",
     "description": "Tämä osio on väliaikaisesti poissa käytöstä huollon vuoksi. Palaa myöhemmin."
+  },
+  "shadowing": {
+    "title": "Toistaminen",
+    "instruction": "Kuuntele lause, toista se ääneen ja tallenna itsesi.",
+    "empty": "Ei vielä lauseita — suorita oppitunti, niin sen esimerkkilauseet näkyvät täällä.",
+    "loadError": "Lauseita ei voitu ladata. Yritä uudelleen.",
+    "youSaid": "Sanoit",
+    "match": "Vastaavuus",
+    "next": "Seuraava"
   }
 }

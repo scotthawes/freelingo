@@ -588,7 +588,8 @@
     "reviews": "Avaliações",
     "writeReview": "Escrever uma avaliação",
     "switchLanguage": "Mudar idioma",
-    "myErrors": "Meus erros"
+    "myErrors": "Meus erros",
+    "shadowing": "Repetição oral"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Manutenção",
     "title": "Em manutenção",
     "description": "Esta seção está temporariamente indisponível para manutenção. Volte mais tarde."
+  },
+  "shadowing": {
+    "title": "Repetição oral",
+    "instruction": "Ouve a frase, repete-a em voz alta e grava-te.",
+    "empty": "Ainda sem frases — conclui uma lição e os seus exemplos aparecerão aqui.",
+    "loadError": "Não foi possível carregar as frases. Tenta novamente.",
+    "youSaid": "Disseste",
+    "match": "Correspondência",
+    "next": "Seguinte"
   }
 }

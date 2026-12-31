@@ -588,7 +588,8 @@
     "reviews": "Recenze",
     "writeReview": "Napsat recenzi",
     "switchLanguage": "Přepnout jazyk",
-    "myErrors": "Moje chyby"
+    "myErrors": "Moje chyby",
+    "shadowing": "Opakování"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "Údržba",
     "title": "Probíhá údržba",
     "description": "Tato část je kvůli údržbě dočasně nedostupná. Zkuste to prosím později."
+  },
+  "shadowing": {
+    "title": "Opakování",
+    "instruction": "Poslechněte si větu, zopakujte ji nahlas a nahrajte se.",
+    "empty": "Zatím žádné věty — dokončete lekci a její příkladové věty se objeví zde.",
+    "loadError": "Věty se nepodařilo načíst. Zkuste to prosím znovu.",
+    "youSaid": "Řekl jste",
+    "match": "Shoda",
+    "next": "Další"
   }
 }

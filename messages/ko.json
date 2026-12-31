@@ -588,7 +588,8 @@
     "reviews": "이용 후기",
     "writeReview": "이용 후기 작성",
     "switchLanguage": "언어 전환",
-    "myErrors": "내 실수"
+    "myErrors": "내 실수",
+    "shadowing": "따라 말하기"
   },
   "auth": {
     "login": {
@@ -2602,5 +2603,14 @@
     "label": "점검",
     "title": "점검 중이에요",
     "description": "점검으로 인해 이 메뉴를 잠시 이용할 수 없어요. 잠시 후 다시 방문해 주세요."
+  },
+  "shadowing": {
+    "title": "따라 말하기",
+    "instruction": "문장을 듣고 큰 소리로 따라 말한 뒤 녹음하세요.",
+    "empty": "아직 문장이 없습니다. 레슨을 완료하면 예문 문장이 여기에 표시됩니다.",
+    "loadError": "문장을 불러올 수 없습니다. 다시 시도해 주세요.",
+    "youSaid": "내가 말한 것",
+    "match": "일치",
+    "next": "다음"
   }
 }

@@ -671,7 +671,8 @@
     "myErrors": "我的错误",
     "shadowing": "跟读",
     "readingDiet": "分级阅读",
-    "dictation": "听写"
+    "dictation": "听写",
+    "cognates": "同源词"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "再试一次",
     "empty": "还没有句子——先完成一节课。",
     "loadError": "无法加载句子。请重试。"
+  },
+  "cognates": {
+    "title": "同源词与词块",
+    "howTo": "英语和法语共享数千个单词。学习拼写规律，警惕假朋友，并用 + 将任意卡片加入牌组。",
+    "addCard": "添加卡片",
+    "addError": "无法添加卡片。请重试。",
+    "falseFriends": "假朋友",
+    "explTion": "注意词尾：法语的 -tion 几乎总是英语的 -tion。",
+    "explIty": "法语的 -ité 通常对应英语的 -ity。",
+    "explIc": "法语的 -ique 常对应英语的 -ic（有时带 u：public）。",
+    "explFalse": "这些词看起来像英语单词，意思却完全不同——经典陷阱。",
+    "explChunks": "学习完整的表达，而不是逐词记忆——母语者提取的是词块，而不是孤立的单词。"
   }
 }

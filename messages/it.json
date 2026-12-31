@@ -671,7 +671,8 @@
     "myErrors": "I miei errori",
     "shadowing": "Ripetizione",
     "readingDiet": "Letture graduate",
-    "dictation": "Dettato"
+    "dictation": "Dettato",
+    "cognates": "Cognati"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Riprova",
     "empty": "Nessuna frase ancora: completa prima una lezione.",
     "loadError": "Impossibile caricare le frasi. Riprova."
+  },
+  "cognates": {
+    "title": "Parole affini ed espressioni",
+    "howTo": "Inglese e francese condividono migliaia di parole. Impara gli schemi ortografici, attento ai falsi amici e aggiungi qualsiasi carta al mazzo con +.",
+    "addCard": "Aggiungi carta",
+    "addError": "Impossibile aggiungere la carta. Riprova.",
+    "falseFriends": "Falsi amici",
+    "explTion": "Attenzione alle desinenze: -tion in francese è quasi sempre -tion in inglese.",
+    "explIty": "-ité in francese corrisponde di solito a -ity in inglese.",
+    "explIc": "-ique in francese corrisponde spesso a -ic in inglese (a volte con una u: public).",
+    "explFalse": "Queste parole sembrano inglesi ma significano altro — trappole classiche.",
+    "explChunks": "Impara le espressioni intere, non parola per parola: i madrelingua recuperano blocchi, non singole parole."
   }
 }

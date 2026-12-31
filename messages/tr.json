@@ -671,7 +671,8 @@
     "myErrors": "Hatalarım",
     "shadowing": "Sesli tekrar",
     "readingDiet": "Seviyeye göre okuma",
-    "dictation": "Yazma Dinleme"
+    "dictation": "Yazma Dinleme",
+    "cognates": "Eşsesliler"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Tekrar dene",
     "empty": "Henüz cümle yok — önce bir dersi tamamla.",
     "loadError": "Cümleler yüklenemedi. Lütfen tekrar dene."
+  },
+  "cognates": {
+    "title": "Eşsesliler ve deyimler",
+    "howTo": "İngilizce ve Fransızca binlerce kelimeyi paylaşır. Yazım kalıplarını öğren, sahte dostlara dikkat et ve + ile istediğin kartı destene ekle.",
+    "addCard": "Kart ekle",
+    "addError": "Kart eklenemedi. Lütfen tekrar dene.",
+    "falseFriends": "Sahte dostlar",
+    "explTion": "Eklere dikkat et: Fransızcada -tion neredeyse her zaman İngilizcede -tion'dur.",
+    "explIty": "Fransızcada -ité genellikle İngilizcede -ity'ye karşılık gelir.",
+    "explIc": "Fransızcada -ique genellikle İngilizcede -ic'ye karşılık gelir (bazen u ile: public).",
+    "explFalse": "Bu kelimeler İngilizce gibi görünür ama başka anlama gelir — klasik tuzaklar.",
+    "explChunks": "Kelimeleri tek tek değil, tam ifadeleri öğren — ana dili konuşanlar tek kelimeleri değil blokları çağırır."
   }
 }

@@ -671,7 +671,8 @@
     "myErrors": "Greșelile mele",
     "shadowing": "Repetare orală",
     "readingDiet": "Lectură gradată",
-    "dictation": "Dictare"
+    "dictation": "Dictare",
+    "cognates": "Cognate"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Încearcă din nou",
     "empty": "Nicio propoziție încă — finalizează mai întâi o lecție.",
     "loadError": "Propozițiile nu au putut fi încărcate. Încearcă din nou."
+  },
+  "cognates": {
+    "title": "Cognate și expresii",
+    "howTo": "Engleza și franceza împărtășesc mii de cuvinte. Învață tiparele ortografice, atenție la prietenii falși și adaugă orice card în pachet cu +.",
+    "addCard": "Adaugă card",
+    "addError": "Cardul nu a putut fi adăugat. Încearcă din nou.",
+    "falseFriends": "Prieteni falși",
+    "explTion": "Fii atent la terminații: -tion în franceză este aproape întotdeauna -tion în engleză.",
+    "explIty": "-ité în franceză corespunde de obicei lui -ity în engleză.",
+    "explIc": "-ique în franceză corespunde adesea lui -ic în engleză (uneori cu u: public).",
+    "explFalse": "Aceste cuvinte arată ca englezești, dar înseamnă altceva — capcane clasice.",
+    "explChunks": "Învață expresii întregi, nu cuvânt cu cuvânt — vorbitorii nativi recuperează blocuri, nu cuvinte izolate."
   }
 }

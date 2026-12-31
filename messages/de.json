@@ -671,7 +671,8 @@
     "myErrors": "Meine Fehler",
     "shadowing": "Nachsprechen",
     "readingDiet": "Lesestoff",
-    "dictation": "Diktat"
+    "dictation": "Diktat",
+    "cognates": "Kognaten"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Nochmal versuchen",
     "empty": "Noch keine Sätze — absolviere zuerst eine Lektion.",
     "loadError": "Sätze konnten nicht geladen werden. Bitte erneut versuchen."
+  },
+  "cognates": {
+    "title": "Kognaten & Wortgruppen",
+    "howTo": "Englisch und Französisch teilen Tausende von Wörtern. Lerne die Rechtschreibmuster, hüte dich vor falschen Freunden und füge jede Karte mit + zu deinem Stapel hinzu.",
+    "addCard": "Karte hinzufügen",
+    "addError": "Karte konnte nicht hinzugefügt werden. Bitte erneut versuchen.",
+    "falseFriends": "Falsche Freunde",
+    "explTion": "Achte auf die Endungen: -tion im Französischen ist fast immer -tion im Englischen.",
+    "explIty": "-ité im Französischen entspricht meist -ity im Englischen.",
+    "explIc": "-ique entspricht oft -ic (manchmal mit u: public).",
+    "explFalse": "Diese Wörter sehen wie englische aus, bedeuten aber etwas anderes — klassische Fallen.",
+    "explChunks": "Lerne ganze Wendungen, nicht Wort für Wort — Muttersprachler greifen auf Bausteine zurück, nicht auf Einzelwörter."
   }
 }

@@ -671,7 +671,8 @@
     "myErrors": "Mes erreurs",
     "shadowing": "Répétition",
     "readingDiet": "Lectures graduées",
-    "dictation": "Dictée"
+    "dictation": "Dictée",
+    "cognates": "Cognats"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Réessayer",
     "empty": "Pas encore de phrases — termine une leçon d'abord.",
     "loadError": "Impossible de charger les phrases. Réessaie."
+  },
+  "cognates": {
+    "title": "Cognats et expressions",
+    "howTo": "L'anglais et le français partagent des milliers de mots. Apprends les motifs d'orthographe, méfie-toi des faux amis et ajoute n'importe quelle carte à ton deck avec +.",
+    "addCard": "Ajouter la carte",
+    "addError": "Impossible d'ajouter la carte. Réessaie.",
+    "falseFriends": "Faux amis",
+    "explTion": "Attention aux terminaisons : -tion en français est presque toujours -tion en anglais.",
+    "explIty": "-ité en français correspond le plus souvent à -ity en anglais.",
+    "explIc": "-ique en français correspond souvent à -ic en anglais (parfois avec un u : public).",
+    "explFalse": "Ces mots ressemblent à des mots anglais mais signifient autre chose — des pièges classiques.",
+    "explChunks": "Apprends les expressions entières, pas mot à mot — les locuteurs natifs récupèrent des blocs, pas des mots isolés."
   }
 }

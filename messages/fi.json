@@ -671,7 +671,8 @@
     "myErrors": "Virheeni",
     "shadowing": "Toistaminen",
     "readingDiet": "Tasoitettu lukeminen",
-    "dictation": "Sanelu"
+    "dictation": "Sanelu",
+    "cognates": "Kognatit"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Yritä uudelleen",
     "empty": "Ei vielä lauseita — suorita ensin oppitunti.",
     "loadError": "Lauseita ei voitu ladata. Yritä uudelleen."
+  },
+  "cognates": {
+    "title": "Kognatit ja ilmaukset",
+    "howTo": "Englanti ja ranska jakavat tuhansia sanoja. Opi oikeinkirjoitusmalleja, varo valeystäviä ja lisää mikä tahansa kortti pakkaasi + -painikkeella.",
+    "addCard": "Lisää kortti",
+    "addError": "Korttia ei voitu lisätä. Yritä uudelleen.",
+    "falseFriends": "Valeystävät",
+    "explTion": "Kiinnitä huomiota päätteisiin: ranskankielinen -tion on lähes aina englannin -tion.",
+    "explIty": "Ranskan -ité vastaa yleensä englannin -ityä.",
+    "explIc": "Ranskan -ique vastaa usein englannin -iciä (joskus u-kirjaimella: public).",
+    "explFalse": "Nämä sanat näyttävät englannilta mutta tarkoittavat jotain muuta — klassisia ansa.",
+    "explChunks": "Opit kokonaisia ilmauksia, et sana sanalta — äidinkielen puhujat hakevat kokonaisuuksia, eivät yksittäisiä sanoja."
   }
 }

@@ -671,7 +671,8 @@
     "myErrors": "Mijn fouten",
     "shadowing": "Meespreken",
     "readingDiet": "Lezen op niveau",
-    "dictation": "Dictee"
+    "dictation": "Dictee",
+    "cognates": "Cognaten"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Opnieuw proberen",
     "empty": "Nog geen zinnen — voltooi eerst een les.",
     "loadError": "Zinnen konden niet worden geladen. Probeer het opnieuw."
+  },
+  "cognates": {
+    "title": "Cognaten & uitdrukkingen",
+    "howTo": "Engels en Frans delen duizenden woorden. Leer de spellings patronen, pas op voor valse vrienden en voeg elke kaart met + toe aan je stapel.",
+    "addCard": "Kaart toevoegen",
+    "addError": "Kaart kon niet worden toegevoegd. Probeer het opnieuw.",
+    "falseFriends": "Valse vrienden",
+    "explTion": "Let op de uitgangen: -tion in het Frans is bijna altijd -tion in het Engels.",
+    "explIty": "-ité in het Frans komt meestal overeen met -ity in het Engels.",
+    "explIc": "-ique in het Frans komt vaak overeen met -ic in het Engels (soms met een u: public).",
+    "explFalse": "Deze woorden lijken Engels maar betekenen iets anders — klassieke valkuilen.",
+    "explChunks": "Leer hele uitdrukkingen, niet woord voor woord — moedertaalsprekers halen brokken op, geen losse woorden."
   }
 }

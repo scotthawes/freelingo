@@ -671,7 +671,8 @@
     "myErrors": "Moje pogreške",
     "shadowing": "Ponovljanje",
     "readingDiet": "Čitanje po razini",
-    "dictation": "Diktat"
+    "dictation": "Diktat",
+    "cognates": "Kognati"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Pokušaj ponovno",
     "empty": "Još nema rečenica — prvo završi lekciju.",
     "loadError": "Nije moguće učitati rečenice. Pokušaj ponovno."
+  },
+  "cognates": {
+    "title": "Kognati i fraze",
+    "howTo": "Engleski i francuski dijele tisuće riječi. Nauči pravopisne obrasce, pazi na lažne prijatelje i dodaj bilo koju kartu u svoj špil s +.",
+    "addCard": "Dodaj kartu",
+    "addError": "Nije moguće dodati kartu. Pokušaj ponovno.",
+    "falseFriends": "Lažni prijatelji",
+    "explTion": "Pazi na završetke: francuski -tion gotovo je uvijek engleski -tion.",
+    "explIty": "Francuski -ité obično odgovara engleskom -ity.",
+    "explIc": "Francuski -ique često odgovara engleskom -ic (ponekad s u: public).",
+    "explFalse": "Ove riječi izgledaju kao engleske, ali znače nešto drugo — klasične zamke.",
+    "explChunks": "Uči cijele izraze, ne riječ po riječ — izvorni govornici prizivaju blokove, a ne pojedinačne riječi."
   }
 }

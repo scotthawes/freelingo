@@ -671,7 +671,8 @@
     "myErrors": "Mis errores",
     "shadowing": "Repetición oral",
     "readingDiet": "Lecturas graduadas",
-    "dictation": "Dictado"
+    "dictation": "Dictado",
+    "cognates": "Cognados"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Intentar de nuevo",
     "empty": "Aún no hay frases: completa una lección primero.",
     "loadError": "No se pudieron cargar las frases. Inténtalo de nuevo."
+  },
+  "cognates": {
+    "title": "Cognados y expresiones",
+    "howTo": "El inglés y el francés comparten miles de palabras. Aprende los patrones ortográficos, cuidado con los falsos amigos y añade cualquier tarjeta a tu mazo con +.",
+    "addCard": "Añadir tarjeta",
+    "addError": "No se pudo añadir la tarjeta. Inténtalo de nuevo.",
+    "falseFriends": "Falsos amigos",
+    "explTion": "Fíjate en las terminaciones: -tion en francés casi siempre es -tion en inglés.",
+    "explIty": "-ité en francés suele corresponder a -ity en inglés.",
+    "explIc": "-ique en francés suele corresponder a -ic en inglés (a veces con u: public).",
+    "explFalse": "Estas palabras parecen inglesas pero significan otra cosa: trampas clásicas.",
+    "explChunks": "Aprende expresiones enteras, no palabra a palabra: los hablantes nativos recuperan bloques, no palabras sueltas."
   }
 }

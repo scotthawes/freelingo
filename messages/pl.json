@@ -671,7 +671,8 @@
     "myErrors": "Moje błędy",
     "shadowing": "Powtarzanie",
     "readingDiet": "Czytanie według poziomu",
-    "dictation": "Dyktando"
+    "dictation": "Dyktando",
+    "cognates": "Kognaty"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Spróbuj ponownie",
     "empty": "Brak zdań — najpierw ukończ lekcję.",
     "loadError": "Nie udało się wczytać zdań. Spróbuj ponownie."
+  },
+  "cognates": {
+    "title": "Kognaty i frazy",
+    "howTo": "Angielski i francuski dzielą tysiące słów. Naucz się wzorców pisowni, uważaj na fałszywych przyjaciół i dodaj dowolną kartę do talii przyciskiem +.",
+    "addCard": "Dodaj kartę",
+    "addError": "Nie udało się dodać karty. Spróbuj ponownie.",
+    "falseFriends": "Fałszywi przyjaciele",
+    "explTion": "Zwracaj uwagę na końcówki: francuskie -tion to prawie zawsze angielskie -tion.",
+    "explIty": "Francuskie -ité zwykle odpowiada angielskiemu -ity.",
+    "explIc": "Francuskie -ique często odpowiada angielskiemu -ic (czasem z u: public).",
+    "explFalse": "Te słowa wyglądają na angielskie, ale znaczą coś innego — klasyczne pułapki.",
+    "explChunks": "Ucz się całych fraz, nie słowo po słowie — native speakerzy przywołują całe fragmenty, a nie pojedyncze słowa."
   }
 }

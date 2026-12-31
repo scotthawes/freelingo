@@ -671,7 +671,8 @@
     "myErrors": "我的錯誤",
     "shadowing": "跟讀",
     "readingDiet": "分級閱讀",
-    "dictation": "聽寫"
+    "dictation": "聽寫",
+    "cognates": "同源詞"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "再試一次",
     "empty": "還沒有句子——先完成一節課。",
     "loadError": "無法載入句子。請重試。"
+  },
+  "cognates": {
+    "title": "同源詞與詞塊",
+    "howTo": "英語和法語共享數千個單字。學習拼寫規律，警惕假朋友，並用 + 將任意卡片加入牌組。",
+    "addCard": "新增卡片",
+    "addError": "無法新增卡片。請重試。",
+    "falseFriends": "假朋友",
+    "explTion": "注意詞尾：法語的 -tion 幾乎總是英語的 -tion。",
+    "explIty": "法語的 -ité 通常對應英語的 -ity。",
+    "explIc": "法語的 -ique 常對應英語的 -ic（有時帶 u：public）。",
+    "explFalse": "這些詞看起來像英語單字，意思卻完全不同——經典陷阱。",
+    "explChunks": "學習完整的表達，而不是逐字記憶——母語者提取的是詞塊，而不是孤立的單字。"
   }
 }

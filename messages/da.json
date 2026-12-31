@@ -671,7 +671,8 @@
     "myErrors": "Mine fejl",
     "shadowing": "Efterligning",
     "readingDiet": "Læsning efter niveau",
-    "dictation": "Diktat"
+    "dictation": "Diktat",
+    "cognates": "Kognater"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Prøv igen",
     "empty": "Ingen sætninger endnu — gennemfør en lektion først.",
     "loadError": "Kunne ikke indlæse sætninger. Prøv igen."
+  },
+  "cognates": {
+    "title": "Kognater og vendinger",
+    "howTo": "Engelsk og fransk deler tusindvis af ord. Lær stave mønstrene, pas på falske venner, og tilføj ethvert kort til dit sæt med +.",
+    "addCard": "Tilføj kort",
+    "addError": "Kunne ikke tilføje kortet. Prøv igen.",
+    "falseFriends": "Falske venner",
+    "explTion": "Hold øje med endelserne: -tion på fransk er næsten altid -tion på engelsk.",
+    "explIty": "-ité på fransk svarer som regel til -ity på engelsk.",
+    "explIc": "-ique på fransk svarer ofte til -ic på engelsk (nogle gange med et u: public).",
+    "explFalse": "Disse ord ligner engelske, men betyder noget andet — klassiske fælder.",
+    "explChunks": "Lær hele vendinger, ikke ord for ord — modersmålstalende genkalder blokke, ikke enkeltord."
   }
 }

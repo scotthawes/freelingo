@@ -671,7 +671,8 @@
     "myErrors": "Moje chyby",
     "shadowing": "Opakování",
     "readingDiet": "Čtení podle úrovně",
-    "dictation": "Diktát"
+    "dictation": "Diktát",
+    "cognates": "Kognáty"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Zkusit znovu",
     "empty": "Zatím žádné věty — nejprve dokončete lekci.",
     "loadError": "Věty se nepodařilo načíst. Zkuste to prosím znovu."
+  },
+  "cognates": {
+    "title": "Kognáty a fráze",
+    "howTo": "Angličtina a francouzština sdílejí tisíce slov. Naučte se pravopisné vzorce, dávejte si pozor na falešné přátele a přidejte libovolnou kartu do balíčku pomocí +.",
+    "addCard": "Přidat kartu",
+    "addError": "Kartu se nepodařilo přidat. Zkuste to prosím znovu.",
+    "falseFriends": "Falešní přátelé",
+    "explTion": "Sledujte koncovky: francouzské -tion je téměř vždy anglické -tion.",
+    "explIty": "Francouzské -ité obvykle odpovídá anglickému -ity.",
+    "explIc": "Francouzské -ique často odpovídá anglickému -ic (někdy s u: public).",
+    "explFalse": "Tato slova vypadají jako anglická, ale znamenají něco jiného — klasické pasti.",
+    "explChunks": "Učte se celé fráze, ne slovo po slovu — rodilí mluvčí si vybavují celky, ne jednotlivá slova."
   }
 }

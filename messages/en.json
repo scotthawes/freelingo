@@ -671,7 +671,8 @@
     "myErrors": "My errors",
     "shadowing": "Shadowing",
     "readingDiet": "Reading diet",
-    "dictation": "Dictation"
+    "dictation": "Dictation",
+    "cognates": "Cognates"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Try again",
     "empty": "No sentences yet — complete a lesson first.",
     "loadError": "Could not load sentences. Please try again."
+  },
+  "cognates": {
+    "title": "Cognates & chunks",
+    "howTo": "English and French share thousands of words. Learn the spelling patterns, beware the false friends, and add any card to your SRS deck with +.",
+    "addCard": "Add card",
+    "addError": "Could not add the card. Please try again.",
+    "falseFriends": "False friends",
+    "explTion": "Watch the endings: -tion in French is almost always -tion in English.",
+    "explIty": "-ité in French usually matches -ity in English.",
+    "explIc": "-ique in French often matches -ic in English (sometimes with a u: public).",
+    "explFalse": "These look like English words but mean something else — classic traps.",
+    "explChunks": "Learn phrases whole, not word by word — fluent speakers retrieve chunks, not single words."
   }
 }

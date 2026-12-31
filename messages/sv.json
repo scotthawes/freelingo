@@ -671,7 +671,8 @@
     "myErrors": "Mina fel",
     "shadowing": "Upprepning",
     "readingDiet": "Graduerad läsning",
-    "dictation": "Diktering"
+    "dictation": "Diktering",
+    "cognates": "Kognater"
   },
   "auth": {
     "login": {
@@ -2715,5 +2716,17 @@
     "tryAgain": "Försök igen",
     "empty": "Inga meningar ännu — slutför en lektion först.",
     "loadError": "Kunde inte ladda meningar. Försök igen."
+  },
+  "cognates": {
+    "title": "Kognater och fraser",
+    "howTo": "Engelska och franska delar tusentals ord. Lär dig stavnings mönstren, se upp för falska vänner och lägg till valfritt kort i din lek med +.",
+    "addCard": "Lägg till kort",
+    "addError": "Kunde inte lägga till kortet. Försök igen.",
+    "falseFriends": "Falska vänner",
+    "explTion": "Se upp för ändelserna: -tion på franska är nästan alltid -tion på engelska.",
+    "explIty": "-ité på franska motsvarar oftast -ity på engelska.",
+    "explIc": "-ique på franska motsvarar ofta -ic på engelska (ibland med ett u: public).",
+    "explFalse": "Dessa ord ser engelska ut men betyder något annat — klassiska fallgropar.",
+    "explChunks": "Lär dig hela fraser, inte ord för ord — modersmålstalare hämtar block, inte enskilda ord."
   }
 }

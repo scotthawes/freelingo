@@ -2800,6 +2800,9 @@
     "showHint": "Hint tonen",
     "hideHint": "Hint verbergen",
     "noMasteryYet": "Nog geen geschiedenis — je zwakste combinaties verschijnen hier.",
-    "deepLinkNote": "Uit je les — druk op Starten als je er klaar voor bent."
+    "deepLinkNote": "Uit je les — druk op Starten als je er klaar voor bent.",
+    "goalAuto": "Je sessie is opgebouwd uit je zwakste werkwoord × tijd-combinaties, gemengd met nieuwe om te leren.",
+    "goalFocused": "Gerichte sessie uit je les — de oefening gebruikt alleen dit doel.",
+    "goalAutoTenses": "Alle tijden"
   }
 }

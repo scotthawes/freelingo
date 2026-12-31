@@ -2800,6 +2800,9 @@
     "showHint": "Afficher l'indice",
     "hideHint": "Masquer l'indice",
     "noMasteryYet": "Pas encore d'historique — tes combinaisons les plus faibles apparaîtront ici.",
-    "deepLinkNote": "Depuis ta leçon — appuie sur Commencer quand tu es prêt."
+    "deepLinkNote": "Depuis ta leçon — appuie sur Commencer quand tu es prêt.",
+    "goalAuto": "Ta session est construite à partir de tes combinaisons verbe × temps les plus faibles, mélangées à des nouveautés à apprendre.",
+    "goalFocused": "Session ciblée depuis ta leçon — l'exercice utilisera uniquement cet objectif.",
+    "goalAutoTenses": "Tous les temps"
   }
 }

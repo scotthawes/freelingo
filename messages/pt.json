@@ -2800,6 +2800,9 @@
     "showHint": "Mostrar dica",
     "hideHint": "Ocultar dica",
     "noMasteryYet": "Sem histórico ainda — as tuas combinações mais fracas aparecerão aqui.",
-    "deepLinkNote": "Da tua lição — prime Começar quando estiveres pronto."
+    "deepLinkNote": "Da tua lição — prime Começar quando estiveres pronto.",
+    "goalAuto": "A tua sessão é construída a partir das tuas combinações verbo × tempo mais fracas, misturadas com novas para aprender.",
+    "goalFocused": "Sessão focada a partir da tua lição — o exercício usará apenas este objetivo.",
+    "goalAutoTenses": "Todos os tempos"
   }
 }

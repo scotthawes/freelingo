@@ -2800,6 +2800,9 @@
     "showHint": "Vis hint",
     "hideHint": "Skjul hint",
     "noMasteryYet": "Ingen historik endnu — dine svageste kombinationer vises her.",
-    "deepLinkNote": "Fra din lektion — tryk på Start, når du er klar."
+    "deepLinkNote": "Fra din lektion — tryk på Start, når du er klar.",
+    "goalAuto": "Din session bygges ud fra dine svageste verbum × tempus-kombinationer, blandet med nye at lære.",
+    "goalFocused": "Fokuseret session fra din lektion — øvelsen bruger kun dette mål.",
+    "goalAutoTenses": "Alle tider"
   }
 }

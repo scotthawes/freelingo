@@ -2800,6 +2800,9 @@
     "showHint": "Näytä vihje",
     "hideHint": "Piilota vihje",
     "noMasteryYet": "Ei vielä historiaa — heikoimmat yhdistelmäsi näkyvät täällä.",
-    "deepLinkNote": "Oppitunnistasi — paina Aloita kun olet valmis."
+    "deepLinkNote": "Oppitunnistasi — paina Aloita kun olet valmis.",
+    "goalAuto": "Istuntosi rakentuu heikoimmista verbin × aikamuodon yhdistelmistä sekoitettuna uusiin opittaviin.",
+    "goalFocused": "Kohdennettu istunto oppitunnistasi — harjoitus käyttää vain tätä tavoitetta.",
+    "goalAutoTenses": "Kaikki aikamuodot"
   }
 }

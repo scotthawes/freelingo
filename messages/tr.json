@@ -2800,6 +2800,9 @@
     "showHint": "İpucunu göster",
     "hideHint": "İpucunu gizle",
     "noMasteryYet": "Henüz geçmiş yok — en zayıf kombinasyonların burada görünür.",
-    "deepLinkNote": "Dersinden — hazır olduğunda Başlat'a bas."
+    "deepLinkNote": "Dersinden — hazır olduğunda Başlat'a bas.",
+    "goalAuto": "Oturumun, en zayıf fiil × zaman kombinasyonlarından ve öğrenilecek yenilerden karma oluşturuluyor.",
+    "goalFocused": "Dersinden odaklı oturum — alıştırma yalnızca bu hedefi kullanacak.",
+    "goalAutoTenses": "Tüm zamanlar"
   }
 }

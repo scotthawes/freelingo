@@ -2800,6 +2800,9 @@
     "showHint": "Pokaż wskazówkę",
     "hideHint": "Ukryj wskazówkę",
     "noMasteryYet": "Brak historii — Twoje najsłabsze kombinacje pojawią się tutaj.",
-    "deepLinkNote": "Z Twojej lekcji — naciśnij Start, gdy będziesz gotowy."
+    "deepLinkNote": "Z Twojej lekcji — naciśnij Start, gdy będziesz gotowy.",
+    "goalAuto": "Twoja sesja jest zbudowana z najsłabszych kombinacji czasownik × czas, zmieszanych z nowymi do nauczenia.",
+    "goalFocused": "Skupiona sesja z Twojej lekcji — ćwiczenie użyje tylko tego celu.",
+    "goalAutoTenses": "Wszystkie czasy"
   }
 }

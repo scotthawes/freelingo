@@ -2798,6 +2798,9 @@
     "showHint": "顯示提示",
     "hideHint": "隱藏提示",
     "noMasteryYet": "暫無記錄——你最弱的組合會顯示在這裡。",
-    "deepLinkNote": "來自你的課程——準備好後點擊開始。"
+    "deepLinkNote": "來自你的課程——準備好後點擊開始。",
+    "goalAuto": "你的會話由你最弱的動詞×時態組合構成，並混入待學的新組合。",
+    "goalFocused": "來自你的課程的專注會話——練習只使用這個目標。",
+    "goalAutoTenses": "所有時態"
   }
 }

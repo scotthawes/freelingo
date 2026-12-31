@@ -2800,6 +2800,9 @@
     "showHint": "Zobrazit nápovědu",
     "hideHint": "Skrýt nápovědu",
     "noMasteryYet": "Zatím žádná historie — vaše nejslabší kombinace se objeví zde.",
-    "deepLinkNote": "Z vaší lekce — stiskněte Začít, až budete připraveni."
+    "deepLinkNote": "Z vaší lekce — stiskněte Začít, až budete připraveni.",
+    "goalAuto": "Vaše relace je postavena z vašich nejslabších kombinací sloveso × čas, smíchaná s novými k naučení.",
+    "goalFocused": "Zaměřená relace z vaší lekce — cvičení použije pouze tento cíl.",
+    "goalAutoTenses": "Všechny časy"
   }
 }

@@ -2800,6 +2800,9 @@
     "showHint": "Arată indiciul",
     "hideHint": "Ascunde indiciul",
     "noMasteryYet": "Nicio istorie încă — cele mai slabe combinații vor apărea aici.",
-    "deepLinkNote": "Din lecția ta — apasă Începe când ești gata."
+    "deepLinkNote": "Din lecția ta — apasă Începe când ești gata.",
+    "goalAuto": "Sesiunea ta este construită din cele mai slabe combinații verb × timp, amestecate cu unele noi de învățat.",
+    "goalFocused": "Sesiune direcționată din lecția ta — exercițiul va folosi doar acest obiectiv.",
+    "goalAutoTenses": "Toate timpurile"
   }
 }

@@ -114,11 +114,11 @@ export default function ConjugationPage() {
   const [mastery, setMastery] = useState<MasteryEntry[]>([])
   const [failed, setFailed] = useState(false)
   const [phase, setPhase] = useState<Phase>('setup')
-  const [tense, setTense] = useState<Tense>('imparfait')
-  const [selectedVerb, setSelectedVerb] = useState<string>('all')
+  const [focusedTense, setFocusedTense] = useState<Tense | null>(null)
+  const [focusedVerb, setFocusedVerb] = useState<string | null>(null)
   const [negative, setNegative] = useState(false)
   const [sessionLength, setSessionLength] = useState(10)
-  const [prompt, setPrompt] = useState<{ infinitive: string; person: number } | null>(null)
+  const [prompt, setPrompt] = useState<{ infinitive: string; tense: Tense; person: number } | null>(null)
   const [answer, setAnswer] = useState('')
   const [result, setResult] = useState<CheckResult | null>(null)
   const [checking, setChecking] = useState(false)
@@ -141,9 +141,9 @@ export default function ConjugationPage() {
     const verbParam = params.get('verb')
     const tenseParam = params.get('tense')
     if (tenseParam && (TENSES as readonly string[]).includes(tenseParam)) {
-      setTense(tenseParam as Tense)
+      setFocusedTense(tenseParam as Tense)
     }
-    if (verbParam) setSelectedVerb(verbParam)
+    if (verbParam) setFocusedVerb(verbParam)
     if (verbParam || tenseParam) setDeepLinked(true)
   }, [])
 
@@ -167,29 +167,52 @@ export default function ConjugationPage() {
   const masteryFor = (infinitive: string, tenseValue: string) =>
     mastery.find((m) => m.infinitive === infinitive && m.tense === tenseValue)
 
-  const pickVerb = (): string => {
-    if (!verbs?.length) return ''
-    if (selectedVerb !== 'all') return selectedVerb
-    const weightFor = (verb: VerbOption) => {
-      const entry = masteryFor(verb.infinitive, tense)
-      if (!entry) return 2
-      return 1 + (entry.total - entry.correct) * 2
+  const pickCombo = (): { infinitive: string; tense: Tense; person: number } | null => {
+    if (!verbs?.length) return null
+    const verbPool = focusedVerb
+      ? verbs.filter((v) => v.infinitive === focusedVerb)
+      : verbs
+    const tensePool: Tense[] = focusedTense ? [focusedTense] : [...TENSES]
+    const weightFor = (infinitive: string, tenseValue: Tense) => {
+      const entry = masteryFor(infinitive, tenseValue)
+      if (!entry || entry.total === 0) return 3
+      const failures = entry.total - entry.correct
+      const pct = entry.correct / entry.total
+      if (pct >= 0.8 && entry.total >= 5) return 0.3
+      return 1 + failures * 2
     }
-    const totalWeight = verbs.reduce((sum, v) => sum + weightFor(v), 0)
+    let totalWeight = 0
+    for (const verb of verbPool) {
+      for (const tenseValue of tensePool) {
+        totalWeight += weightFor(verb.infinitive, tenseValue)
+      }
+    }
     let ticket = Math.random() * totalWeight
-    for (const verb of verbs) {
-      ticket -= weightFor(verb)
-      if (ticket <= 0) return verb.infinitive
+    for (const verb of verbPool) {
+      for (const tenseValue of tensePool) {
+        ticket -= weightFor(verb.infinitive, tenseValue)
+        if (ticket <= 0) {
+          return {
+            infinitive: verb.infinitive,
+            tense: tenseValue,
+            person: randomItem(allowedPersons(tenseValue)),
+          }
+        }
+      }
     }
-    return randomItem(verbs).infinitive
+    const verb = randomItem(verbPool)
+    const tenseValue = randomItem(tensePool)
+    return {
+      infinitive: verb.infinitive,
+      tense: tenseValue,
+      person: randomItem(allowedPersons(tenseValue)),
+    }
   }
 
   const nextPrompt = () => {
-    if (!verbs?.length) return
-    setPrompt({
-      infinitive: pickVerb(),
-      person: randomItem(allowedPersons(tense)),
-    })
+    const combo = pickCombo()
+    if (!combo) return
+    setPrompt(combo)
     setAnswer('')
     setResult(null)
     setShowHint(false)
@@ -221,7 +244,7 @@ export default function ConjugationPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           infinitive: prompt.infinitive,
-          tense,
+          tense: prompt.tense,
           person: prompt.person,
           answer: answer.trim(),
           negative,
@@ -240,8 +263,8 @@ export default function ConjugationPage() {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            word: `${prompt.infinitive} — ${tense} — ${PERSONS[prompt.person]}${negative ? ' — ne…pas' : ''}`.slice(0, 100),
-            definition: TENSE_RULES[tense],
+            word: `${prompt.infinitive} — ${prompt.tense} — ${PERSONS[prompt.person]}${negative ? ' — ne…pas' : ''}`.slice(0, 100),
+            definition: TENSE_RULES[prompt.tense],
             example_sentence: data.example_sentence,
             translation: data.expected,
           }),
@@ -264,7 +287,7 @@ export default function ConjugationPage() {
 
 
   const promptAid: AidLevel | null = prompt
-    ? aidLevelFor(masteryFor(prompt.infinitive, tense))
+    ? aidLevelFor(masteryFor(prompt.infinitive, prompt.tense))
     : null
   const [expectedStem, expectedEnding] = result
     ? splitStemEnding(result.expected)
@@ -274,14 +297,16 @@ export default function ConjugationPage() {
         // Preview the stem from the infinitive group rules (imparfait/futur stems).
         const verb = verbs?.find((v) => v.infinitive === prompt.infinitive)
         void verb
-        return TENSE_RULES[tense]
+        return TENSE_RULES[prompt.tense]
       })()
     : ''
 
   const goalLabel =
-    selectedVerb === 'all'
-      ? `${t(`tense_${tense}`)} · ${t('allVerbs')}`
-      : `${t(`tense_${tense}`)} · ${selectedVerb}`
+    focusedTense || focusedVerb
+      ? `${focusedTense ? t(`tense_${focusedTense}`) : t('goalAutoTenses')}${
+          focusedVerb ? ` · ${focusedVerb}` : ''
+        }`
+      : t('goalAuto')
 
   return (
     <div className="mx-auto flex h-full min-h-0 max-w-6xl flex-col gap-4 overflow-hidden p-4 sm:p-6">
@@ -311,43 +336,11 @@ export default function ConjugationPage() {
 
       {phase === 'setup' && (
         <div className="border-fl-border bg-fl-surface min-h-0 flex-1 space-y-5 overflow-y-auto rounded-2xl border p-5 shadow-sm">
-          <div>
-            <p className="text-fl-muted-1 mb-2 text-sm font-medium">{t('tense')}</p>
-            <div className="flex flex-wrap gap-1.5">
-              {TENSES.map((value) => (
-                <button
-                  key={value}
-                  type="button"
-                  aria-pressed={tense === value}
-                  onClick={() => setTense(value)}
-                  className={cn(
-                    'rounded-full border px-3 py-1.5 text-sm font-semibold',
-                    tense === value
-                      ? 'border-fl-accent bg-fl-accent text-fl-accent-fg'
-                      : 'border-fl-border text-fl-muted-1 hover:text-fl-fg'
-                  )}
-                >
-                  {t(`tense_${value}`)}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <label className="text-fl-muted-1 flex flex-col gap-1 text-sm">
-            {t('verb')}
-            <select
-              value={selectedVerb}
-              onChange={(event) => setSelectedVerb(event.target.value)}
-              className="border-fl-border bg-fl-surface-2 text-fl-fg min-h-11 rounded-xl border px-3 py-2"
-            >
-              <option value="all">{t('allVerbs')}</option>
-              {verbs?.map((verb) => (
-                <option key={verb.infinitive} value={verb.infinitive}>
-                  {verb.display ?? verb.infinitive}
-                </option>
-              ))}
-            </select>
-          </label>
+          <p className="text-fl-muted-1 text-sm leading-relaxed">
+            {focusedTense || focusedVerb
+              ? t('goalFocused')
+              : t('goalAuto')}
+          </p>
 
           <div className="flex flex-wrap items-center gap-2">
             <button
@@ -406,9 +399,9 @@ export default function ConjugationPage() {
           <div className="border-fl-border bg-fl-surface flex min-h-0 flex-col items-center justify-center gap-4 rounded-2xl border p-6 shadow-sm">
             <div className="flex flex-wrap items-center justify-center gap-1.5">
               <span className="border-fl-accent text-fl-accent rounded-full border px-2.5 py-0.5 text-xs font-semibold">
-                {t(`tense_${tense}`)}
+                {t(`tense_${prompt.tense}`)}
               </span>
-              {!PERSONLESS_TENSES.includes(tense) && (
+              {!PERSONLESS_TENSES.includes(prompt.tense) && (
                 <span className="border-fl-tense-b text-fl-tense-b rounded-full border px-2.5 py-0.5 text-xs font-semibold">
                   {PERSONS[prompt.person]}
                 </span>
@@ -481,7 +474,7 @@ export default function ConjugationPage() {
                 >
                   {result.example_sentence}
                 </TargetLanguageText>
-                <p className="text-fl-muted-2 text-xs">{TENSE_RULES[tense]}</p>
+                <p className="text-fl-muted-2 text-xs">{TENSE_RULES[prompt.tense]}</p>
                 {!result.correct && (
                   <p className="text-fl-tense-b text-xs font-semibold">
                     {t('addedCard')}
@@ -513,7 +506,7 @@ export default function ConjugationPage() {
             )}
             {promptAid === 'aided' && showHint && (
               <p className="text-fl-muted-1 max-w-md text-center text-sm">
-                {TENSE_RULES[tense]}
+                {TENSE_RULES[prompt.tense]}
               </p>
             )}
           </div>

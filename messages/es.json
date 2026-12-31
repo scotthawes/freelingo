@@ -2819,6 +2819,17 @@
     "swipeHint": "Desliza izquierda/derecha sobre el verbo · teclas ← → en escritorio · o escribe su nombre",
     "swipeTenseHint": "desliza de lado para el tiempo siguiente ›",
     "bandJustStarting": "Empezando",
-    "bandNeedsWork": "Necesita atención"
+    "bandNeedsWork": "Necesita trabajo",
+    "progressTitle": "Tu progreso",
+    "progressSteady": "Progreso constante",
+    "progressKeepGoing": "Sigue así",
+    "progressBuilding": "Avanzando con constancia",
+    "trendUp": "mejorando",
+    "trendDown": "retrocediendo un poco",
+    "trendFlat": "manteniéndose",
+    "byTenseTitle": "Por tiempo verbal",
+    "bandConfident": "Con confianza",
+    "bandBuilding": "En progreso",
+    "sessionTargets": "Esta sesión se centra en {targets} — tus patrones más débiles — mezclados con otros nuevos."
   }
 }

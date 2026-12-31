@@ -2819,6 +2819,17 @@
     "swipeHint": "Veeg links/rechts over het werkwoord · ← →-toetsen op desktop · of typ de naam",
     "swipeTenseHint": "veeg opzij voor de volgende tijd ›",
     "bandJustStarting": "Net begonnen",
-    "bandNeedsWork": "Heeft aandacht nodig"
+    "bandNeedsWork": "Heeft werk nodig",
+    "progressTitle": "Jouw voortgang",
+    "progressSteady": "Gestage vooruitgang",
+    "progressKeepGoing": "Ga zo door",
+    "progressBuilding": "Gestaag aan het opbouwen",
+    "trendUp": "wordt beter",
+    "trendDown": "gaat iets achteruit",
+    "trendFlat": "blijft gelijk",
+    "byTenseTitle": "Per tijd",
+    "bandConfident": "Zeker",
+    "bandBuilding": "Aan het opbouwen",
+    "sessionTargets": "Deze sessie richt zich op {targets} — je zwakste patronen — gemengd met nieuwe."
   }
 }

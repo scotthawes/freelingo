@@ -2819,6 +2819,17 @@
     "swipeHint": "Swipe left/right on the verb · ← → keys on desktop · or just type its name",
     "swipeTenseHint": "swipe sideways for the next tense ›",
     "bandJustStarting": "Just starting",
-    "bandNeedsWork": "Needs attention"
+    "bandNeedsWork": "Needs work",
+    "progressTitle": "Your progress",
+    "progressSteady": "Steady progress",
+    "progressKeepGoing": "Keep going",
+    "progressBuilding": "Building steadily",
+    "trendUp": "getting stronger",
+    "trendDown": "slipping back a little",
+    "trendFlat": "holding steady",
+    "byTenseTitle": "By tense",
+    "bandConfident": "Confident",
+    "bandBuilding": "Building",
+    "sessionTargets": "This session targets {targets} — your weakest patterns — mixed with unseen combinations."
   }
 }

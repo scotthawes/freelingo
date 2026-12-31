@@ -2819,6 +2819,17 @@
     "swipeHint": "在动词上左右滑动·桌面端用 ← → 键·或输入名称",
     "swipeTenseHint": "向侧面滑动查看下一个时态 ›",
     "bandJustStarting": "刚开始",
-    "bandNeedsWork": "需要练习"
+    "bandNeedsWork": "需要练习",
+    "progressTitle": "你的进步",
+    "progressSteady": "稳步进步",
+    "progressKeepGoing": "继续保持",
+    "progressBuilding": "稳步提升",
+    "trendUp": "正在变好",
+    "trendDown": "略有下滑",
+    "trendFlat": "保持稳定",
+    "byTenseTitle": "按时态",
+    "bandConfident": "有信心",
+    "bandBuilding": "正在建立",
+    "sessionTargets": "本节练习针对 {targets}——你最薄弱的模式——并混入新内容。"
   }
 }

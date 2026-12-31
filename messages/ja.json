@@ -2819,6 +2819,17 @@
     "swipeHint": "動詞を左右にスワイプ · デスクトップでは ← → キー · または名前を入力",
     "swipeTenseHint": "次の時制へ横にスワイプ ›",
     "bandJustStarting": "始めたばかり",
-    "bandNeedsWork": "要練習"
+    "bandNeedsWork": "練習が必要",
+    "progressTitle": "あなたの進歩",
+    "progressSteady": "着実な進歩",
+    "progressKeepGoing": "このまま続けましょう",
+    "progressBuilding": "着実に伸びています",
+    "trendUp": "上達中",
+    "trendDown": "少し後退",
+    "trendFlat": "安定",
+    "byTenseTitle": "時制別",
+    "bandConfident": "自信あり",
+    "bandBuilding": "伸びている",
+    "sessionTargets": "このセッションでは {targets} が対象です — 最も弱いパターン — 新しいものと混ぜて出題されます。"
   }
 }

@@ -2819,6 +2819,17 @@
     "swipeHint": "Balaye à gauche/droite sur le verbe · touches ← → sur bureau · ou tape son nom",
     "swipeTenseHint": "balaye sur le côté pour le temps suivant ›",
     "bandJustStarting": "Tout juste commencé",
-    "bandNeedsWork": "À retravailler"
+    "bandNeedsWork": "À retravailler",
+    "progressTitle": "Tes progrès",
+    "progressSteady": "Progrès réguliers",
+    "progressKeepGoing": "Continue comme ça",
+    "progressBuilding": "En progression régulière",
+    "trendUp": "en amélioration",
+    "trendDown": "en léger recul",
+    "trendFlat": "stable",
+    "byTenseTitle": "Par temps",
+    "bandConfident": "Confiant",
+    "bandBuilding": "En progrès",
+    "sessionTargets": "Cette session cible {targets} — tes points les plus faibles — mélangés à des nouveautés."
   }
 }

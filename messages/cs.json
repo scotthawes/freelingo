@@ -2819,6 +2819,17 @@
     "swipeHint": "Přejeď prstem doleva/doprava po slovese · klávesy ← → na počítači · nebo napiš jeho název",
     "swipeTenseHint": "přejeď do strany pro další čas ›",
     "bandJustStarting": "Právě začínáte",
-    "bandNeedsWork": "Potřebuje procvičit"
+    "bandNeedsWork": "Potřebuje práci",
+    "progressTitle": "Váš pokrok",
+    "progressSteady": "Stálý pokrok",
+    "progressKeepGoing": "Jen tak dál",
+    "progressBuilding": "Stabilně roste",
+    "trendUp": "zlepšuje se",
+    "trendDown": "mírně klesá",
+    "trendFlat": "drží se",
+    "byTenseTitle": "Podle času",
+    "bandConfident": "Jistý",
+    "bandBuilding": "Ve výstavbě",
+    "sessionTargets": "Tato relace se zaměřuje na {targets} — vaše nejslabší vzorce — smíchané s novými."
   }
 }

@@ -2819,6 +2819,17 @@
     "swipeHint": "Svep vänster/höger på verbet · ← →-tangenter på dator · eller skriv dess namn",
     "swipeTenseHint": "svep i sidled för nästa tempus ›",
     "bandJustStarting": "Just börjat",
-    "bandNeedsWork": "Behöver övning"
+    "bandNeedsWork": "Behöver arbete",
+    "progressTitle": "Dina framsteg",
+    "progressSteady": "Stadiga framsteg",
+    "progressKeepGoing": "Fortsätt så",
+    "progressBuilding": "Bygger stadigt",
+    "trendUp": "blir bättre",
+    "trendDown": "går tillbaka lite",
+    "trendFlat": "håller sig stabilt",
+    "byTenseTitle": "Efter tempus",
+    "bandConfident": "Säker",
+    "bandBuilding": "Bygger upp",
+    "sessionTargets": "Denna session fokuserar på {targets} — dina svagaste mönster — blandat med nya."
   }
 }

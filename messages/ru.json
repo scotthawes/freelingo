@@ -2819,6 +2819,17 @@
     "swipeHint": "Проведите влево/вправо по глаголу · клавиши ← → на компьютере · или введите его название",
     "swipeTenseHint": "проведите вбок для следующего времени ›",
     "bandJustStarting": "Только начато",
-    "bandNeedsWork": "Требует работы"
+    "bandNeedsWork": "Требует работы",
+    "progressTitle": "Ваш прогресс",
+    "progressSteady": "Устойчивый прогресс",
+    "progressKeepGoing": "Так держать",
+    "progressBuilding": "Стабильно растёт",
+    "trendUp": "улучшается",
+    "trendDown": "чуть сдаёт",
+    "trendFlat": "держится стабильно",
+    "byTenseTitle": "По временам",
+    "bandConfident": "Уверенно",
+    "bandBuilding": "Формируется",
+    "sessionTargets": "Эта сессия направлена на {targets} — ваши самые слабые модели — вперемешку с новыми."
   }
 }

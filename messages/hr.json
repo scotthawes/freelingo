@@ -2819,6 +2819,17 @@
     "swipeHint": "Prijeđi prstom lijevo/desno po glagolu · tipke ← → na računalu · ili upiši njegovo ime",
     "swipeTenseHint": "prijeđi bočno za sljedeće vrijeme ›",
     "bandJustStarting": "Tek započeto",
-    "bandNeedsWork": "Treba vježbu"
+    "bandNeedsWork": "Treba rad",
+    "progressTitle": "Tvoj napredak",
+    "progressSteady": "Postojan napredak",
+    "progressKeepGoing": "Samo tako nastavi",
+    "progressBuilding": "Stalno napreduje",
+    "trendUp": "postaje bolje",
+    "trendDown": "malo pada",
+    "trendFlat": "drži se stabilno",
+    "byTenseTitle": "Po vremenu",
+    "bandConfident": "Siguran",
+    "bandBuilding": "U izgradnji",
+    "sessionTargets": "Ova sesija cilja na {targets} — tvoje najslabije obrasce — pomiješane s novima."
   }
 }

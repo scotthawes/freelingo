@@ -2819,6 +2819,17 @@
     "swipeHint": "동사를 좌우로 밀기 · 데스크톱에서는 ← → 키 · 또는 이름을 입력하세요",
     "swipeTenseHint": "다음 시제로 옆으로 밀기 ›",
     "bandJustStarting": "이제 시작함",
-    "bandNeedsWork": "연습 필요"
+    "bandNeedsWork": "연습 필요",
+    "progressTitle": "당신의 진도",
+    "progressSteady": "꾸준한 발전",
+    "progressKeepGoing": "계속 그렇게 하세요",
+    "progressBuilding": "꾸준히 쌓여가고 있어요",
+    "trendUp": "나아지고 있음",
+    "trendDown": "조금 주춤함",
+    "trendFlat": "안정적임",
+    "byTenseTitle": "시제별",
+    "bandConfident": "자신감 있음",
+    "bandBuilding": "쌓여가는 중",
+    "sessionTargets": "이번 세션은 {targets}에 집중합니다 — 가장 약한 패턴들 — 새로운 것들과 섞여 나옵니다."
   }
 }

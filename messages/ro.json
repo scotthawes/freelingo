@@ -2819,6 +2819,17 @@
     "swipeHint": "Glisează la stânga/dreapta pe verb · tastele ← → pe desktop · sau tastează numele lui",
     "swipeTenseHint": "glisează lateral pentru timpul următor ›",
     "bandJustStarting": "De-abia început",
-    "bandNeedsWork": "Are nevoie de exersare"
+    "bandNeedsWork": "Necesită muncă",
+    "progressTitle": "Progresul tău",
+    "progressSteady": "Progres constant",
+    "progressKeepGoing": "Continuă așa",
+    "progressBuilding": "Crește constant",
+    "trendUp": "se îmbunătățește",
+    "trendDown": "scade ușor",
+    "trendFlat": "se menține",
+    "byTenseTitle": "După timp",
+    "bandConfident": "Încrezător",
+    "bandBuilding": "În dezvoltare",
+    "sessionTargets": "Această sesiune vizează {targets} — cele mai slabe tipare ale tale — amestecate cu altele noi."
   }
 }

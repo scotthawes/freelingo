@@ -736,6 +736,52 @@ async def check_conjugation(
     }
 
 
+@router.get("/conjugation/progress")
+async def conjugation_progress(
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+) -> dict:
+    """Qualitative progress aggregates for the conjugation setup screen.
+
+    Returns accuracy ratios only; the frontend renders words/bands, never
+    the numbers themselves.
+    """
+    from datetime import timedelta
+
+    now = datetime.now(UTC).replace(tzinfo=None)
+    recent_start = now - timedelta(days=28)
+    previous_start = now - timedelta(days=56)
+    rows = (
+        await db.execute(
+            select(
+                ConjugationAttempt.tense,
+                ConjugationAttempt.correct,
+                ConjugationAttempt.created_at,
+            ).where(ConjugationAttempt.user_id == current_user.id)
+        )
+    ).all()
+
+    def _accuracy(items: list) -> float | None:
+        if not items:
+            return None
+        return sum(1 for _, c, _ in items if c) / len(items)
+
+    recent = [r for r in rows if r[2] >= recent_start]
+    previous = [r for r in rows if previous_start <= r[2] < recent_start]
+    by_tense: dict[str, dict] = {}
+    for tense, correct, _ in rows:
+        bucket = by_tense.setdefault(tense, {"tense": tense, "correct": 0, "total": 0})
+        bucket["total"] += 1
+        if correct:
+            bucket["correct"] += 1
+    return {
+        "recent_accuracy": _accuracy(recent),
+        "previous_accuracy": _accuracy(previous),
+        "recent_attempts": len(recent),
+        "by_tense": sorted(by_tense.values(), key=lambda e: e["tense"]),
+    }
+
+
 @router.get("/conjugation/table")
 async def conjugation_table(
     infinitive: str,

@@ -2819,6 +2819,17 @@
     "swipeHint": "Stryg til venstre/højre på verbet · ← →-taster på desktop · eller skriv dets navn",
     "swipeTenseHint": "stryg sideways for næste tempus ›",
     "bandJustStarting": "Lige begyndt",
-    "bandNeedsWork": "Kræver opmærksomhed"
+    "bandNeedsWork": "Kræver arbejde",
+    "progressTitle": "Din fremgang",
+    "progressSteady": "Stadige fremskridt",
+    "progressKeepGoing": "Forsæt sådan",
+    "progressBuilding": "Bygger støt op",
+    "trendUp": "bliver bedre",
+    "trendDown": "går lidt tilbage",
+    "trendFlat": "holder sig stabil",
+    "byTenseTitle": "Efter tempus",
+    "bandConfident": "Sikker",
+    "bandBuilding": "I gang",
+    "sessionTargets": "Denne session fokuserer på {targets} — dine svageste mønstre — blandet med nye."
   }
 }

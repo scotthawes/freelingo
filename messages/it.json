@@ -2819,6 +2819,17 @@
     "swipeHint": "Scorri a sinistra/destra sul verbo · tasti ← → su desktop · o digita il suo nome",
     "swipeTenseHint": "scorri di lato per il tempo successivo ›",
     "bandJustStarting": "Appena iniziato",
-    "bandNeedsWork": "Serve attenzione"
+    "bandNeedsWork": "Da lavorare",
+    "progressTitle": "I tuoi progressi",
+    "progressSteady": "Progressi costanti",
+    "progressKeepGoing": "Continua così",
+    "progressBuilding": "In crescita costante",
+    "trendUp": "in miglioramento",
+    "trendDown": "in leggero calo",
+    "trendFlat": "stabile",
+    "byTenseTitle": "Per tempo",
+    "bandConfident": "Sicuro",
+    "bandBuilding": "In crescita",
+    "sessionTargets": "Questa sessione punta a {targets} — i tuoi schemi più deboli — mescolati a novità."
   }
 }

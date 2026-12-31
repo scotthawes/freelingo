@@ -2819,6 +2819,17 @@
     "swipeHint": "Pyyhkäise vasemmalle/oikealle verbin yli · ← →-näppäimet työpöydällä · tai kirjoita sen nimi",
     "swipeTenseHint": "pyyhkäise sivulle seuraava aikamuoto ›",
     "bandJustStarting": "Vasta aloitettu",
-    "bandNeedsWork": "Tarvitsee harjoitusta"
+    "bandNeedsWork": "Tarvitsee työtä",
+    "progressTitle": "Sinun edistymisesi",
+    "progressSteady": "Tasainen edistyminen",
+    "progressKeepGoing": "Jatka samaan malliin",
+    "progressBuilding": "Rakentuu tasaisesti",
+    "trendUp": "paranee",
+    "trendDown": "hieman taantuu",
+    "trendFlat": "pysyy vakaana",
+    "byTenseTitle": "Aikamuodon mukaan",
+    "bandConfident": "Varmalla pohjalla",
+    "bandBuilding": "Rakenteilla",
+    "sessionTargets": "Tämä istunto kohdistuu seuraaviin: {targets} — heikoimmat mallisi — sekoitettuna uusiin."
   }
 }

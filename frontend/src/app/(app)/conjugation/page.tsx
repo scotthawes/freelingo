@@ -51,6 +51,13 @@ interface MasteryEntry {
   total: number
 }
 
+interface ProgressSummary {
+  recent_accuracy: number | null
+  previous_accuracy: number | null
+  recent_attempts: number
+  by_tense: { tense: string; correct: number; total: number }[]
+}
+
 interface CheckResult {
   correct: boolean
   expected: string
@@ -112,6 +119,7 @@ export default function ConjugationPage() {
   const activeLanguage = useLanguageStore((state) => state.activeLanguage)
   const [verbs, setVerbs] = useState<VerbOption[] | null>(null)
   const [mastery, setMastery] = useState<MasteryEntry[]>([])
+  const [progress, setProgress] = useState<ProgressSummary | null>(null)
   const [failed, setFailed] = useState(false)
   const [phase, setPhase] = useState<Phase>('setup')
   const [focusedTense, setFocusedTense] = useState<Tense | null>(null)
@@ -132,6 +140,15 @@ export default function ConjugationPage() {
   const [mcqDone, setMcqDone] = useState(false)
   const [startedAtMcq, setStartedAtMcq] = useState(false)
   const [finePointer, setFinePointer] = useState(false)
+
+  const loadProgress = async () => {
+    try {
+      const res = await apiFetch('/api/lessons/conjugation/progress')
+      if (res.ok) setProgress((await res.json()) as ProgressSummary)
+    } catch {
+      // Progress presentation is best-effort; the drill works without it.
+    }
+  }
 
   const loadMastery = async () => {
     try {
@@ -173,9 +190,11 @@ export default function ConjugationPage() {
         if (!cancelled) setFailed(true)
       }
     })()
+    void loadProgress()
     return () => {
       cancelled = true
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   const masteryFor = (infinitive: string, tenseValue: string, person?: number) =>
@@ -322,6 +341,7 @@ export default function ConjugationPage() {
   const finishSession = () => {
     setPhase('summary')
     void loadMastery()
+    void loadProgress()
   }
 
   const check = async (answerText?: string, fromMcq = false) => {
@@ -451,6 +471,39 @@ export default function ConjugationPage() {
     infinitif_passe: 'passe-compose-avoir',
   }
 
+  const bandFor = (pct: number) =>
+    pct >= 0.8 ? t('bandConfident') : pct >= 0.5 ? t('bandBuilding') : t('bandNeedsWork')
+  const bandColor = (pct: number) =>
+    pct >= 0.8 ? 'bg-fl-success' : pct >= 0.5 ? 'bg-fl-tense-a' : 'bg-fl-error-fg'
+
+  const trendState = (() => {
+    const recent = progress?.recent_accuracy
+    const previous = progress?.previous_accuracy
+    if (recent === null || recent === undefined) return null
+    if (previous === null || previous === undefined) return 'flat' as const
+    if (recent >= previous + 0.03) return 'up' as const
+    if (recent <= previous - 0.03) return 'down' as const
+    return 'flat' as const
+  })()
+
+  const sessionTargets = (() => {
+    const seen = new Set<string>()
+    const labels: string[] = []
+    for (const entry of weakest) {
+      const key = `${entry.tense}-${entry.person}`
+      if (seen.has(key)) continue
+      seen.add(key)
+      const tenseLabel = t(`tense_${entry.tense}`)
+      labels.push(
+        PERSONLESS_TENSES.includes(entry.tense as Tense)
+          ? tenseLabel
+          : `${tenseLabel} (${PERSONS[entry.person]})`
+      )
+      if (labels.length === 2) break
+    }
+    return labels.join(' · ')
+  })()
+
   const goalLabel =
     focusedTense || focusedVerb
       ? `${focusedTense ? t(`tense_${focusedTense}`) : t('goalAutoTenses')}${
@@ -485,12 +538,101 @@ export default function ConjugationPage() {
       )}
 
       {phase === 'setup' && (
-        <div className="border-fl-border bg-fl-surface min-h-0 flex-1 space-y-5 overflow-y-auto rounded-2xl border p-5 shadow-sm">
-          <p className="text-fl-muted-1 text-sm leading-relaxed">
-            {focusedTense || focusedVerb
-              ? t('goalFocused')
-              : t('goalAuto')}
-          </p>
+        <div className="min-h-0 flex-1 space-y-4 overflow-y-auto">
+          <div className="border-fl-border bg-fl-surface rounded-2xl border p-5 text-center shadow-sm">
+            <button
+              type="button"
+              onClick={() => {
+                setScore({ correct: 0, total: 0 })
+                setPrompt(null)
+                setPhase('drill')
+              }}
+              disabled={!verbs?.length}
+              className="fl-btn-brand min-h-16 w-full rounded-full text-lg disabled:opacity-50"
+            >
+              {t('startSession')}
+            </button>
+            <p className="text-fl-muted-1 mx-auto mt-3 max-w-xl text-sm leading-relaxed">
+              {sessionTargets
+                ? focusedTense || focusedVerb
+                  ? t('goalFocused')
+                  : t('sessionTargets', { targets: sessionTargets })
+                : focusedTense || focusedVerb
+                  ? t('goalFocused')
+                  : t('goalAuto')}
+            </p>
+          </div>
+
+          {progress && progress.recent_attempts > 0 && (
+            <div className="border-fl-border bg-fl-surface rounded-2xl border p-5 shadow-sm">
+              <p className="text-fl-muted-1 text-xs font-semibold tracking-wider uppercase">
+                {t('progressTitle')}
+              </p>
+              <div className="mt-2 flex flex-wrap items-center gap-3">
+                <span className="text-fl-fg text-2xl font-bold">
+                  {trendState === 'up'
+                    ? t('progressSteady')
+                    : trendState === 'down'
+                      ? t('progressKeepGoing')
+                      : t('progressBuilding')}
+                </span>
+                {trendState && (
+                  <span
+                    className={cn(
+                      'rounded-full px-2.5 py-1 text-xs font-bold',
+                      trendState === 'up' &&
+                        'bg-fl-success/15 text-fl-success',
+                      trendState === 'down' &&
+                        'bg-fl-error-fg/15 text-fl-error-fg',
+                      trendState === 'flat' && 'bg-fl-surface-2 text-fl-muted-1'
+                    )}
+                  >
+                    {trendState === 'up'
+                      ? `▲ ${t('trendUp')}`
+                      : trendState === 'down'
+                        ? `▼ ${t('trendDown')}`
+                        : t('trendFlat')}
+                  </span>
+                )}
+              </div>
+
+              <p className="text-fl-muted-1 mt-4 mb-1 text-xs font-semibold tracking-wider uppercase">
+                {t('byTenseTitle')}
+              </p>
+              <div>
+                {progress.by_tense
+                  .filter((entry) => entry.total > 0)
+                  .sort(
+                    (a, b) =>
+                      a.correct / a.total - b.correct / b.total
+                  )
+                  .map((entry) => {
+                    const pct = entry.correct / entry.total
+                    return (
+                      <div
+                        key={entry.tense}
+                        className="grid grid-cols-[110px_1fr_84px] items-center gap-3 py-1.5"
+                      >
+                        <span className="text-fl-fg-2 text-sm font-medium">
+                          {t(`tense_${entry.tense}`)}
+                        </span>
+                        <div className="bg-fl-surface-2 h-2.5 overflow-hidden rounded-full">
+                          <div
+                            className={cn('h-full rounded-full', bandColor(pct))}
+                            style={{ width: `${Math.round(pct * 100)}%` }}
+                          />
+                        </div>
+                        <span className="text-fl-muted-1 text-right text-xs font-semibold">
+                          {bandFor(pct)}
+                        </span>
+                      </div>
+                    )
+                  })}
+              </div>
+            </div>
+          )}
+
+          <div className="border-fl-border bg-fl-surface rounded-2xl border p-5 shadow-sm">
 
           {weakest.length > 0 && (
             <div>
@@ -536,21 +678,10 @@ export default function ConjugationPage() {
             </div>
           )}
 
-          <button
-            type="button"
-            onClick={() => {
-              setScore({ correct: 0, total: 0 })
-              setPrompt(null)
-              setPhase('drill')
-            }}
-            disabled={!verbs?.length}
-            className="fl-btn-brand min-h-14 w-full rounded-full text-base disabled:opacity-50"
-          >
-            {t('startSession')}
-          </button>
           {deepLinked && (
             <p className="text-fl-muted-2 text-xs">{t('deepLinkNote')}</p>
           )}
+          </div>
         </div>
       )}
 

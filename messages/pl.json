@@ -2819,6 +2819,17 @@
     "swipeHint": "Przesuń w lewo/prawo po czasowniku · klawisze ← → na komputerze · lub wpisz jego nazwę",
     "swipeTenseHint": "przesuń w bok, aby zobaczyć następny czas ›",
     "bandJustStarting": "Dopiero zaczęte",
-    "bandNeedsWork": "Wymaga pracy"
+    "bandNeedsWork": "Wymaga pracy",
+    "progressTitle": "Twój postęp",
+    "progressSteady": "Stały postęp",
+    "progressKeepGoing": "Tak trzymaj",
+    "progressBuilding": "Stabilnie rośnie",
+    "trendUp": "poprawia się",
+    "trendDown": "trochę spada",
+    "trendFlat": "utrzymuje się",
+    "byTenseTitle": "Według czasu",
+    "bandConfident": "Pewny",
+    "bandBuilding": "W budowie",
+    "sessionTargets": "Ta sesja skupia się na {targets} — twoje najsłabsze wzorce — zmieszane z nowymi."
   }
 }

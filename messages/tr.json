@@ -2819,6 +2819,17 @@
     "swipeHint": "Fiilin üzerinde sola/sağa kaydır · masaüstünde ← → tuşları · ya da adını yaz",
     "swipeTenseHint": "sonraki zaman için yana kaydır ›",
     "bandJustStarting": "Yeni başlandı",
-    "bandNeedsWork": "Çalışma gerekiyor"
+    "bandNeedsWork": "Çalışma gerekiyor",
+    "progressTitle": "İlerlemen",
+    "progressSteady": "İstikrarlı ilerleme",
+    "progressKeepGoing": "Aynen devam",
+    "progressBuilding": "İstikrarlı şekilde güçleniyor",
+    "trendUp": "güçleniyor",
+    "trendDown": "biraz geriliyor",
+    "trendFlat": "istikrarını koruyor",
+    "byTenseTitle": "Zamana göre",
+    "bandConfident": "Kendine güvenen",
+    "bandBuilding": "Gelişiyor",
+    "sessionTargets": "Bu oturum {targets} üzerine odaklanıyor — en zayıf kalıpların — yenilerle karıştırılmış."
   }
 }

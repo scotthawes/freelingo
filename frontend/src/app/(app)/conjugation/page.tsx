@@ -197,13 +197,26 @@ export default function ConjugationPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  const masteryFor = (infinitive: string, tenseValue: string, person?: number) =>
-    mastery.find(
+  const masteryFor = (infinitive: string, tenseValue: string, person?: number) => {
+    const matches = mastery.filter(
       (m) =>
         m.infinitive === infinitive &&
         m.tense === tenseValue &&
         (person === undefined || m.person === person)
     )
+    if (person !== undefined) return matches[0]
+    if (matches.length === 0) return undefined
+    return matches.reduce(
+      (acc, m) => ({
+        infinitive: acc.infinitive,
+        tense: acc.tense,
+        person: acc.person,
+        correct: acc.correct + m.correct,
+        total: acc.total + m.total,
+      }),
+      matches[0]
+    )
+  }
 
   const pickCombo = (): {
     infinitive: string
@@ -317,7 +330,16 @@ export default function ConjugationPage() {
   useEffect(() => {
     if (!finePointer || stage !== 2 || !prompt || phase !== 'drill') return
     const handler = (event: KeyboardEvent) => {
-      const index = ['Digit1', 'Digit2', 'Digit3', 'Digit4'].indexOf(event.code)
+      const index = [
+        'Digit1',
+        'Digit2',
+        'Digit3',
+        'Digit4',
+        'Numpad1',
+        'Numpad2',
+        'Numpad3',
+        'Numpad4',
+      ].indexOf(event.code) % 4
       if (index < 0) return
       const option = options[index]
       if (!option || wrongOptions.includes(option) || checking) return

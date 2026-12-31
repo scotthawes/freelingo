@@ -954,7 +954,7 @@ function FlashcardsContent({
                 type="button"
                 aria-label={t('easy')}
                 onClick={() => (flipped ? void reviewCard(5) : setFlipped(true))}
-                className="text-fl-accent-fg bg-fl-accent flex h-28 flex-col items-center justify-center max-sm:flex"
+                className="flex h-28 flex-col items-center justify-center bg-green-300 text-black max-sm:flex"
               >
                 <span className="text-xs font-bold">{t('easy')}</span>
               </button>
@@ -978,7 +978,7 @@ function FlashcardsContent({
                     className="border-fl-border flex overflow-hidden rounded-full border shadow-sm"
                     style={{
                       background:
-                        'linear-gradient(90deg, #ef4444, #f59e0b, #22c55e, #2f7d94)',
+                        'linear-gradient(90deg, #ef4444, #f59e0b, #22c55e, #4ade80)',
                     }}
                   >
                     {[

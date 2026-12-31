@@ -325,7 +325,7 @@ function FlashcardsContent({
   return (
     <div className="mx-auto flex h-full min-h-0 max-w-4xl flex-col gap-6 overflow-hidden px-4 py-6 font-sans sm:p-6">
       {/* Header */}
-      <div className="flex flex-wrap items-end justify-between gap-4">
+      <div className="flex shrink-0 flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="text-fl-fg flex items-center gap-3 text-2xl font-semibold tracking-tight">
             <Layers
@@ -553,7 +553,7 @@ function FlashcardsContent({
 
       {stage === 'setup' && dueCards.length > 0 && (
         <section
-          className="border-fl-accent/35 border-l-fl-accent bg-fl-surface space-y-6 border border-l-4 min-h-0 overflow-y-auto p-5 sm:p-8"
+          className="border-fl-accent/35 border-l-fl-accent bg-fl-surface space-y-6 border border-l-4 min-h-0 flex-1 overflow-y-auto p-5 sm:p-8"
           aria-labelledby="flashcard-session-title"
         >
           <div className="flex flex-wrap items-start justify-between gap-5">
@@ -837,7 +837,7 @@ function FlashcardsContent({
                   aria-label={flipped ? t('tapToHide') : t('tapToReveal')}
                   disabled={reviewing || reviewError || managing || generating}
                   onClick={() => setFlipped(!flipped)}
-                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-[150px] w-full flex-1 flex-col items-center justify-center gap-4 p-5 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
+                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-4 p-5 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
                   key={`${cards[current].id}-${flipped}`}
                 >
                   {!flipped ? (
@@ -958,7 +958,7 @@ function FlashcardsContent({
                         </button>
                         <p
                           id={`flashcard-rating-${key}-hint`}
-                          className="text-fl-muted-1 line-clamp-2 text-xs leading-snug"
+                          className="text-fl-muted-1 line-clamp-2 text-xs leading-snug hidden sm:block"
                         >
                           {t(`${key}Hint`)}
                         </p>
@@ -1042,7 +1042,7 @@ function FlashcardsContent({
               }}
               onDelete={() => removeCurrent(true)}
             />
-            <p className="text-fl-muted-2 text-sm leading-relaxed">
+            <p className="text-fl-muted-2 hidden text-sm leading-relaxed sm:block">
               {t('suspendHint')}
             </p>
           </div>

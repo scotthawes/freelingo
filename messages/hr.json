@@ -589,7 +589,8 @@
     "writeReview": "Napiši recenziju",
     "switchLanguage": "Promijeni jezik",
     "myErrors": "Moje pogreške",
-    "shadowing": "Ponovljanje"
+    "shadowing": "Ponovljanje",
+    "readingDiet": "Čitanje po razini"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Rekao si",
     "match": "Podudaranje",
     "next": "Sljedeće"
+  },
+  "readingDiet": {
+    "title": "Čitanje po razini",
+    "instruction": "Lektire usklađene s riječima koje već znaš iz dovršenih lekcija. Kreni od najvišeg postotka.",
+    "knownWords": "poznate riječi",
+    "open": "Otvori",
+    "loadError": "Nije moguće učitati preporuke. Pokušaj ponovno."
   }
 }

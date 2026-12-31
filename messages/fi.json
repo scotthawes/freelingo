@@ -589,7 +589,8 @@
     "writeReview": "Kirjoita arvostelu",
     "switchLanguage": "Vaihda kieli",
     "myErrors": "Virheeni",
-    "shadowing": "Toistaminen"
+    "shadowing": "Toistaminen",
+    "readingDiet": "Tasoitettu lukeminen"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Sanoit",
     "match": "Vastaavuus",
     "next": "Seuraava"
+  },
+  "readingDiet": {
+    "title": "Tasoitettu lukeminen",
+    "instruction": "Lukemista, joka vastaa jo oppitunneilta tuntemiasi sanoja. Aloita korkeimmasta prosentista.",
+    "knownWords": "tuntemasi sanat",
+    "open": "Avaa",
+    "loadError": "Suosituksia ei voitu ladata. Yritä uudelleen."
   }
 }

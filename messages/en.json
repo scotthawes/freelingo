@@ -589,7 +589,8 @@
     "writeReview": "Write a review",
     "switchLanguage": "Switch language",
     "myErrors": "My errors",
-    "shadowing": "Shadowing"
+    "shadowing": "Shadowing",
+    "readingDiet": "Reading diet"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "You said",
     "match": "Match",
     "next": "Next"
+  },
+  "readingDiet": {
+    "title": "Reading diet",
+    "instruction": "Graded reading matched to words you already know from completed lessons. Start with the highest percentage.",
+    "knownWords": "words you know",
+    "open": "Open",
+    "loadError": "Could not load recommendations. Please try again."
   }
 }

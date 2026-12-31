@@ -589,7 +589,8 @@
     "writeReview": "Eine Bewertung schreiben",
     "switchLanguage": "Sprache wechseln",
     "myErrors": "Meine Fehler",
-    "shadowing": "Nachsprechen"
+    "shadowing": "Nachsprechen",
+    "readingDiet": "Lesestoff"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Du hast gesagt",
     "match": "Übereinstimmung",
     "next": "Weiter"
+  },
+  "readingDiet": {
+    "title": "Lesestoff nach Niveau",
+    "instruction": "Lektüre, abgestimmt auf Wörter, die du aus abgeschlossenen Lektionen schon kennst. Beginne mit dem höchsten Prozentsatz.",
+    "knownWords": "bekannte Wörter",
+    "open": "Öffnen",
+    "loadError": "Empfehlungen konnten nicht geladen werden. Bitte erneut versuchen."
   }
 }

@@ -589,7 +589,8 @@
     "writeReview": "レビューを書く",
     "switchLanguage": "言語を切り替える",
     "myErrors": "私の間違い",
-    "shadowing": "シャドーイング"
+    "shadowing": "シャドーイング",
+    "readingDiet": "レベル別リーディング"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "あなたの発言",
     "match": "一致",
     "next": "次へ"
+  },
+  "readingDiet": {
+    "title": "レベル別リーディング",
+    "instruction": "修了したレッスンで既に知っている単語に合わせた読解資料。最も高いパーセントから始めましょう。",
+    "knownWords": "知っている単語",
+    "open": "開く",
+    "loadError": "おすすめを読み込めませんでした。もう一度お試しください。"
   }
 }

@@ -589,7 +589,8 @@
     "writeReview": "Scrivi una recensione",
     "switchLanguage": "Cambia lingua",
     "myErrors": "I miei errori",
-    "shadowing": "Ripetizione"
+    "shadowing": "Ripetizione",
+    "readingDiet": "Letture graduate"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Hai detto",
     "match": "Corrispondenza",
     "next": "Avanti"
+  },
+  "readingDiet": {
+    "title": "Letture graduate",
+    "instruction": "Letture adatte alle parole che conosci già dalle lezioni completate. Inizia dalla percentuale più alta.",
+    "knownWords": "parole conosciute",
+    "open": "Apri",
+    "loadError": "Impossibile caricare i consigli. Riprova."
   }
 }

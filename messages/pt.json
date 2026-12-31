@@ -589,7 +589,8 @@
     "writeReview": "Escrever uma avaliação",
     "switchLanguage": "Mudar idioma",
     "myErrors": "Meus erros",
-    "shadowing": "Repetição oral"
+    "shadowing": "Repetição oral",
+    "readingDiet": "Leituras graduadas"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Disseste",
     "match": "Correspondência",
     "next": "Seguinte"
+  },
+  "readingDiet": {
+    "title": "Leituras graduadas",
+    "instruction": "Leituras adaptadas às palavras que já conheces das lições concluídas. Começa pela percentagem mais alta.",
+    "knownWords": "palavras conhecidas",
+    "open": "Abrir",
+    "loadError": "Não foi possível carregar as recomendações. Tenta novamente."
   }
 }

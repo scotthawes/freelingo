@@ -589,7 +589,8 @@
     "writeReview": "Escribir una reseña",
     "switchLanguage": "Cambiar idioma",
     "myErrors": "Mis errores",
-    "shadowing": "Repetición oral"
+    "shadowing": "Repetición oral",
+    "readingDiet": "Lecturas graduadas"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Dijiste",
     "match": "Coincidencia",
     "next": "Siguiente"
+  },
+  "readingDiet": {
+    "title": "Lecturas graduadas",
+    "instruction": "Lecturas adaptadas al vocabulario que ya conoces de las lecciones completadas. Empieza por el porcentaje más alto.",
+    "knownWords": "palabras conocidas",
+    "open": "Abrir",
+    "loadError": "No se pudieron cargar las recomendaciones. Inténtalo de nuevo."
   }
 }

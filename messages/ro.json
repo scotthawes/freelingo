@@ -589,7 +589,8 @@
     "writeReview": "Scrie o recenzie",
     "switchLanguage": "Schimbă limba",
     "myErrors": "Greșelile mele",
-    "shadowing": "Repetare orală"
+    "shadowing": "Repetare orală",
+    "readingDiet": "Lectură gradată"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Ai spus",
     "match": "Potrivire",
     "next": "Înainte"
+  },
+  "readingDiet": {
+    "title": "Lectură gradată",
+    "instruction": "Lecturi adaptate cuvintelor pe care le cunoști deja din lecțiile finalizate. Începe cu cel mai mare procent.",
+    "knownWords": "cuvinte cunoscute",
+    "open": "Deschide",
+    "loadError": "Recomandările nu au putut fi încărcate. Încearcă din nou."
   }
 }

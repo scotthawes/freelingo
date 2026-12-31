@@ -589,7 +589,8 @@
     "writeReview": "이용 후기 작성",
     "switchLanguage": "언어 전환",
     "myErrors": "내 실수",
-    "shadowing": "따라 말하기"
+    "shadowing": "따라 말하기",
+    "readingDiet": "수준별 읽기"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "내가 말한 것",
     "match": "일치",
     "next": "다음"
+  },
+  "readingDiet": {
+    "title": "수준별 읽기",
+    "instruction": "완료한 레슨에서 이미 아는 단어에 맞춘 읽기 자료입니다. 가장 높은 비율부터 시작하세요.",
+    "knownWords": "아는 단어",
+    "open": "열기",
+    "loadError": "추천을 불러올 수 없습니다. 다시 시도해 주세요."
   }
 }

@@ -589,7 +589,8 @@
     "writeReview": "Schrijf een review",
     "switchLanguage": "Taal wijzigen",
     "myErrors": "Mijn fouten",
-    "shadowing": "Meespreken"
+    "shadowing": "Meespreken",
+    "readingDiet": "Lezen op niveau"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Je zei",
     "match": "Overeenstemming",
     "next": "Volgende"
+  },
+  "readingDiet": {
+    "title": "Lezen op niveau",
+    "instruction": "Boeken en teksten afgestemd op woorden die je al kent uit afgeronde lessen. Begin met het hoogste percentage.",
+    "knownWords": "bekende woorden",
+    "open": "Openen",
+    "loadError": "Aanbevelingen konden niet worden geladen. Probeer het opnieuw."
   }
 }

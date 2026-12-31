@@ -589,7 +589,8 @@
     "writeReview": "Skriv ett omdöme",
     "switchLanguage": "Byt språk",
     "myErrors": "Mina fel",
-    "shadowing": "Upprepning"
+    "shadowing": "Upprepning",
+    "readingDiet": "Graduerad läsning"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Du sa",
     "match": "Överensstämmelse",
     "next": "Nästa"
+  },
+  "readingDiet": {
+    "title": "Graduerad läsning",
+    "instruction": "Läsning anpassad till ord du redan kan från genomförda lektioner. Börja med högsta procent.",
+    "knownWords": "kända ord",
+    "open": "Öppna",
+    "loadError": "Kunde inte ladda rekommendationer. Försök igen."
   }
 }

@@ -491,6 +491,42 @@ async def list_shadowing_sentences(
     ]
 
 
+@router.get("/reading-diet")
+async def list_reading_diet(
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+) -> list[dict]:
+    """Graded-reading recommendations scored against completed-lesson vocabulary."""
+    from app.data.reading_diet import READING_DIET
+
+    result = await db.execute(
+        select(Lesson.content)
+        .join(StudyPlan, Lesson.study_plan_id == StudyPlan.id)
+        .where(StudyPlan.user_id == current_user.id, Lesson.is_completed.is_(True))
+    )
+    known_words: set[str] = set()
+    for (content,) in result.all():
+        if not isinstance(content, dict):
+            continue
+        for item in content.get("vocabulary") or []:
+            if isinstance(item, dict) and item.get("word"):
+                known_words.add(str(item["word"]).strip().casefold())
+
+    entries = []
+    for entry in READING_DIET:
+        keywords = entry["keywords"]
+        matched = [word for word in keywords if word.casefold() in known_words]
+        entries.append(
+            {
+                **entry,
+                "known_pct": round(100 * len(matched) / len(keywords)) if keywords else 0,
+                "matched_words": matched,
+            }
+        )
+    entries.sort(key=lambda e: (-e["known_pct"], e["cefr_min"]))
+    return entries
+
+
 @router.post("/exercises/{exercise_id}/reset", response_model=ExerciseResponse)
 async def reset_exercise(
     exercise_id: int,

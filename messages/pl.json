@@ -589,7 +589,8 @@
     "writeReview": "Napisz recenzję",
     "switchLanguage": "Zmień język",
     "myErrors": "Moje błędy",
-    "shadowing": "Powtarzanie"
+    "shadowing": "Powtarzanie",
+    "readingDiet": "Czytanie według poziomu"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Powiedziałeś",
     "match": "Zgodność",
     "next": "Dalej"
+  },
+  "readingDiet": {
+    "title": "Czytanie według poziomu",
+    "instruction": "Teksty dopasowane do słów, które już znasz z ukończonych lekcji. Zacznij od najwyższego procentu.",
+    "knownWords": "znane słowa",
+    "open": "Otwórz",
+    "loadError": "Nie udało się wczytać rekomendacji. Spróbuj ponownie."
   }
 }

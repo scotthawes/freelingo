@@ -589,7 +589,8 @@
     "writeReview": "Napsat recenzi",
     "switchLanguage": "Přepnout jazyk",
     "myErrors": "Moje chyby",
-    "shadowing": "Opakování"
+    "shadowing": "Opakování",
+    "readingDiet": "Čtení podle úrovně"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Řekl jste",
     "match": "Shoda",
     "next": "Další"
+  },
+  "readingDiet": {
+    "title": "Čtení podle úrovně",
+    "instruction": "Čtení přizpůsobené slovům, která už znáte z dokončených lekcí. Začněte nejvyšším procentem.",
+    "knownWords": "známá slova",
+    "open": "Otevřít",
+    "loadError": "Doporučení se nepodařilo načíst. Zkuste to prosím znovu."
   }
 }

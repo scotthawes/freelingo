@@ -589,7 +589,8 @@
     "writeReview": "Skriv en anmeldelse",
     "switchLanguage": "Skift sprog",
     "myErrors": "Mine fejl",
-    "shadowing": "Efterligning"
+    "shadowing": "Efterligning",
+    "readingDiet": "Læsning efter niveau"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Du sagde",
     "match": "Overensstemmelse",
     "next": "Næste"
+  },
+  "readingDiet": {
+    "title": "Læsning efter niveau",
+    "instruction": "Læsestof tilpasset ord, du allerede kender fra gennemførte lektioner. Start med den højeste procent.",
+    "knownWords": "kendte ord",
+    "open": "Åbn",
+    "loadError": "Kunne ikke indlæse anbefalinger. Prøv igen."
   }
 }

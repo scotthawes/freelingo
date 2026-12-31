@@ -589,7 +589,8 @@
     "writeReview": "Yorum yaz",
     "switchLanguage": "Dil değiştir",
     "myErrors": "Hatalarım",
-    "shadowing": "Sesli tekrar"
+    "shadowing": "Sesli tekrar",
+    "readingDiet": "Seviyeye göre okuma"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Dedin ki",
     "match": "Eşleşme",
     "next": "Sonraki"
+  },
+  "readingDiet": {
+    "title": "Seviyeye göre okuma",
+    "instruction": "Tamamladığın derslerden bildiğin kelimelere göre uyarlanmış okuma parçaları. En yüksek yüzdeyle başla.",
+    "knownWords": "bildiğin kelimeler",
+    "open": "Aç",
+    "loadError": "Öneriler yüklenemedi. Lütfen tekrar dene."
   }
 }

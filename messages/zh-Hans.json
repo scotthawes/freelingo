@@ -589,7 +589,8 @@
     "writeReview": "撰写评价",
     "switchLanguage": "切换语言",
     "myErrors": "我的错误",
-    "shadowing": "跟读"
+    "shadowing": "跟读",
+    "readingDiet": "分级阅读"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "你说的",
     "match": "匹配度",
     "next": "下一个"
+  },
+  "readingDiet": {
+    "title": "分级阅读",
+    "instruction": "根据已完成课程中已经学过的单词匹配的阅读材料。从百分比最高的开始。",
+    "knownWords": "你认识的单词",
+    "open": "打开",
+    "loadError": "无法加载推荐。请重试。"
   }
 }

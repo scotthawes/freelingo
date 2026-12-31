@@ -589,7 +589,8 @@
     "writeReview": "Rédiger un avis",
     "switchLanguage": "Changer de langue",
     "myErrors": "Mes erreurs",
-    "shadowing": "Répétition"
+    "shadowing": "Répétition",
+    "readingDiet": "Lectures graduées"
   },
   "auth": {
     "login": {
@@ -2612,5 +2613,12 @@
     "youSaid": "Tu as dit",
     "match": "Correspondance",
     "next": "Suivant"
+  },
+  "readingDiet": {
+    "title": "Lectures graduées",
+    "instruction": "Des lectures adaptées aux mots que tu connais déjà grâce aux leçons terminées. Commence par le pourcentage le plus élevé.",
+    "knownWords": "mots connus",
+    "open": "Ouvrir",
+    "loadError": "Impossible de charger les recommandations. Réessaie."
   }
 }

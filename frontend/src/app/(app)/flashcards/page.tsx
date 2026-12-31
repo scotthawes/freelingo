@@ -91,9 +91,16 @@ function FlashcardsContent({
   const swipeStartX = useRef<number | null>(null)
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (stage !== 'review' || speakingMode || !flipped) return
+      if (stage !== 'review' || speakingMode) return
       const tag = (document.activeElement?.tagName ?? '').toLowerCase()
       if (tag === 'input' || tag === 'textarea' || tag === 'select') return
+      if (!flipped) {
+        if (event.code === 'Space' && tag !== 'button') {
+          event.preventDefault()
+          setFlipped(true)
+        }
+        return
+      }
       const grades: Record<string, number> = {
         Digit1: 0,
         Digit2: 3,
@@ -815,7 +822,7 @@ function FlashcardsContent({
                   dragMovedRef.current = false
                 }}
                 onPointerMove={(event) => {
-                  if (swipeStartX.current !== null) {
+                  if (swipeStartX.current !== null && !window.matchMedia('(pointer: fine)').matches) {
                     setDragX(event.clientX - swipeStartX.current)
                   }
                 }}
@@ -823,8 +830,11 @@ function FlashcardsContent({
                   const startX = swipeStartX.current
                   swipeStartX.current = null
                   const delta = startX !== null ? event.clientX - startX : 0
-                  dragMovedRef.current = Math.abs(delta) > 10
+                  dragMovedRef.current =
+                    Math.abs(delta) > 10 &&
+                    !window.matchMedia('(pointer: fine)').matches
                   setDragX(0)
+                  if (window.matchMedia('(pointer: fine)').matches) return
                   if (startX === null || reviewing || reviewError) return
                   if (delta < -80 && flipped) void reviewCard(0)
                   else if (delta > 80 && flipped) void reviewCard(4)
@@ -837,14 +847,14 @@ function FlashcardsContent({
               >
                 <div
                   aria-hidden="true"
-                  className="border-fl-error-fg text-fl-error-fg pointer-events-none absolute top-3 left-3 z-20 rounded-full border-2 px-3 py-1 font-bold"
+                  className="border-fl-error-fg text-fl-error-fg pointer-events-none absolute top-3 left-3 z-20 hidden max-sm:flex rounded-full border-2 px-3 py-1 font-bold"
                   style={{ opacity: dragX < 0 ? Math.min(1, -dragX / 80) : 0 }}
                 >
                   {t('again')}
                 </div>
                 <div
                   aria-hidden="true"
-                  className="border-fl-success text-fl-success pointer-events-none absolute top-3 right-3 z-20 rounded-full border-2 px-3 py-1 font-bold"
+                  className="border-fl-success text-fl-success pointer-events-none absolute top-3 right-3 z-20 hidden max-sm:flex rounded-full border-2 px-3 py-1 font-bold"
                   style={{ opacity: dragX > 0 ? Math.min(1, dragX / 80) : 0 }}
                 >
                   {t('good')}
@@ -932,7 +942,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('again')}
                       onClick={() => void reviewCard(0)}
-                      className="border-fl-error-fg/70 text-fl-error-fg bg-fl-error-fg/15 absolute bottom-3 left-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="border-fl-error-fg/70 text-fl-error-fg bg-fl-error-fg/15 absolute bottom-3 left-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
                     >
                       <X className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('again')}</span>
@@ -941,7 +951,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('hard')}
                       onClick={() => void reviewCard(3)}
-                      className="border-fl-warning/70 text-fl-warning bg-fl-warning/15 absolute top-3 left-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="border-fl-warning/70 text-fl-warning bg-fl-warning/15 absolute top-3 left-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
                     >
                       <Minus className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('hard')}</span>
@@ -950,7 +960,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('easy')}
                       onClick={() => void reviewCard(5)}
-                      className="border-fl-accent text-fl-accent-fg bg-fl-accent absolute top-3 right-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2"
+                      className="border-fl-accent text-fl-accent-fg bg-fl-accent absolute top-3 right-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2"
                     >
                       <Star className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('easy')}</span>
@@ -959,7 +969,7 @@ function FlashcardsContent({
                       type="button"
                       aria-label={t('good')}
                       onClick={() => void reviewCard(4)}
-                      className="border-fl-success/70 text-fl-success bg-fl-success/15 absolute right-3 bottom-3 z-20 flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
+                      className="border-fl-success/70 text-fl-success bg-fl-success/15 absolute right-3 bottom-3 z-20 hidden max-sm:flex flex min-h-14 min-w-20 flex-col items-center justify-center rounded-2xl border px-3 py-2 backdrop-blur-sm"
                     >
                       <Check className="size-6" aria-hidden="true" />
                       <span className="text-xs font-bold">{t('good')}</span>

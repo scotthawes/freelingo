@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Lämna lektionen?",
     "exitConfirmMessage": "Dina framsteg i den här lektionen går förlorade.",
     "dayComplete": "Dagen är klar!",
-    "dayCompleteMsg": "Du har slutfört den här dagen i din plan. Fortsätt när det passar dig."
+    "dayCompleteMsg": "Du har slutfört den här dagen i din plan. Fortsätt när det passar dig.",
+    "showDetails": "Visa detaljer",
+    "hideDetails": "Dölj detaljer"
   },
   "flashcards": {
     "title": "Gloskort",

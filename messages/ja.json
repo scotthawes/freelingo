@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "レッスンを終了しますか？",
     "exitConfirmMessage": "このレッスンの途中までの進捗は保存されません。",
     "dayComplete": "この日の学習が完了しました！",
-    "dayCompleteMsg": "学習プランのこの日の課題はすべて完了しました。次のレッスンは都合のよいときに始められます。"
+    "dayCompleteMsg": "学習プランのこの日の課題はすべて完了しました。次のレッスンは都合のよいときに始められます。",
+    "showDetails": "詳細を表示",
+    "hideDetails": "詳細を隠す"
   },
   "flashcards": {
     "title": "フラッシュカード",

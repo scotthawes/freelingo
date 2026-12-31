@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Dersten çıkılsın mı?",
     "exitConfirmMessage": "Bu dersteki ilerlemeniz kaybolacak.",
     "dayComplete": "Gün tamamlandı!",
-    "dayCompleteMsg": "Planınızın bu gününü tamamladınız. Size uygun olan herhangi bir zamanda devam edin."
+    "dayCompleteMsg": "Planınızın bu gününü tamamladınız. Size uygun olan herhangi bir zamanda devam edin.",
+    "showDetails": "Ayrıntıları göster",
+    "hideDetails": "Ayrıntıları gizle"
   },
   "flashcards": {
     "title": "Bilgi Kartları",

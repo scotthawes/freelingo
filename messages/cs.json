@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Opustit lekci?",
     "exitConfirmMessage": "Přijdete o dosavadní pokrok v této lekci.",
     "dayComplete": "Den je splněn!",
-    "dayCompleteMsg": "Máte za sebou další den studijního plánu. Pokračujte, až se vám to bude hodit."
+    "dayCompleteMsg": "Máte za sebou další den studijního plánu. Pokračujte, až se vám to bude hodit.",
+    "showDetails": "Zobrazit podrobnosti",
+    "hideDetails": "Skrýt podrobnosti"
   },
   "flashcards": {
     "title": "Kartičky",

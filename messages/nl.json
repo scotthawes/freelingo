@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Les afsluiten?",
     "exitConfirmMessage": "Je voortgang in deze les gaat verloren.",
     "dayComplete": "Dag voltooid!",
-    "dayCompleteMsg": "Je hebt deze dag van je plan afgerond. Ga verder wanneer het jou uitkomt."
+    "dayCompleteMsg": "Je hebt deze dag van je plan afgerond. Ga verder wanneer het jou uitkomt.",
+    "showDetails": "Details tonen",
+    "hideDetails": "Details verbergen"
   },
   "flashcards": {
     "title": "Flashcards",

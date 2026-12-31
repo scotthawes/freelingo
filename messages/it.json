@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Uscire dalla lezione?",
     "exitConfirmMessage": "Il tuo progresso in questa lezione andrà perso.",
     "dayComplete": "Giornata completata!",
-    "dayCompleteMsg": "Hai completato questo giorno del piano. Prosegui quando ti fa comodo."
+    "dayCompleteMsg": "Hai completato questo giorno del piano. Prosegui quando ti fa comodo.",
+    "showDetails": "Mostra dettagli",
+    "hideDetails": "Nascondi dettagli"
   },
   "flashcards": {
     "title": "Schede",

@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Sair da lição?",
     "exitConfirmMessage": "O seu progresso nesta lição será perdido.",
     "dayComplete": "Dia concluído!",
-    "dayCompleteMsg": "Você concluiu este dia do plano. Continue quando for conveniente."
+    "dayCompleteMsg": "Você concluiu este dia do plano. Continue quando for conveniente.",
+    "showDetails": "Mostrar detalhes",
+    "hideDetails": "Ocultar detalhes"
   },
   "flashcards": {
     "title": "Cartões",

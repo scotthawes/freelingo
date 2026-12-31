@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "退出本課？",
     "exitConfirmMessage": "本課的學習進度將遺失。",
     "dayComplete": "當天的學習已完成！",
-    "dayCompleteMsg": "你已完成計畫中這一天的學習任務。隨時可以回來繼續學習。"
+    "dayCompleteMsg": "你已完成計畫中這一天的學習任務。隨時可以回來繼續學習。",
+    "showDetails": "顯示詳情",
+    "hideDetails": "隱藏詳情"
   },
   "flashcards": {
     "title": "字卡",

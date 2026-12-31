@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "退出本课？",
     "exitConfirmMessage": "本课的学习进度将丢失。",
     "dayComplete": "当天的学习已完成！",
-    "dayCompleteMsg": "你已完成计划中这一天的学习任务。随时可以回来继续学习。"
+    "dayCompleteMsg": "你已完成计划中这一天的学习任务。随时可以回来继续学习。",
+    "showDetails": "显示详情",
+    "hideDetails": "隐藏详情"
   },
   "flashcards": {
     "title": "记忆卡片",

@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "¿Salir de la lección?",
     "exitConfirmMessage": "Perderás el progreso de esta lección.",
     "dayComplete": "¡Día completado!",
-    "dayCompleteMsg": "Has completado este día del plan. Continúa cuando te venga bien."
+    "dayCompleteMsg": "Has completado este día del plan. Continúa cuando te venga bien.",
+    "showDetails": "Mostrar detalles",
+    "hideDetails": "Ocultar detalles"
   },
   "flashcards": {
     "title": "Tarjetas",

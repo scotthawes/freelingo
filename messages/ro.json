@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Ieșiți din lecție?",
     "exitConfirmMessage": "Progresul dvs. la această lecție va fi pierdut.",
     "dayComplete": "Ziua finalizată!",
-    "dayCompleteMsg": "Ai finalizat această zi din plan. Continuă când îți este convenabil."
+    "dayCompleteMsg": "Ai finalizat această zi din plan. Continuă când îți este convenabil.",
+    "showDetails": "Arată detalii",
+    "hideDetails": "Ascunde detaliile"
   },
   "flashcards": {
     "title": "Carduri flash",

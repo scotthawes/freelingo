@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Izaći iz lekcije?",
     "exitConfirmMessage": "Izgubit ćeš napredak u ovoj lekciji.",
     "dayComplete": "Dan je dovršen!",
-    "dayCompleteMsg": "Dovršio si ovaj dan svojeg plana. Nastavi kad god ti odgovara."
+    "dayCompleteMsg": "Dovršio si ovaj dan svojeg plana. Nastavi kad god ti odgovara.",
+    "showDetails": "Prikaži detalje",
+    "hideDetails": "Sakrij detalje"
   },
   "flashcards": {
     "title": "Kartice",

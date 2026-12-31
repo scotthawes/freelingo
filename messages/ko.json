@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "레슨에서 나가시겠어요?",
     "exitConfirmMessage": "이 레슨에서 진행한 내용은 저장되지 않습니다.",
     "dayComplete": "하루 학습을 마쳤어요!",
-    "dayCompleteMsg": "이날의 학습 계획을 모두 마쳤습니다. 다음 레슨은 편한 시간에 이어 가세요."
+    "dayCompleteMsg": "이날의 학습 계획을 모두 마쳤습니다. 다음 레슨은 편한 시간에 이어 가세요.",
+    "showDetails": "자세히 보기",
+    "hideDetails": "자세히 숨기기"
   },
   "flashcards": {
     "title": "플래시카드",

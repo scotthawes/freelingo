@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Exit lesson?",
     "exitConfirmMessage": "Your progress on this lesson will be lost.",
     "dayComplete": "Day complete!",
-    "dayCompleteMsg": "You have completed this day of your plan. Continue whenever it suits you."
+    "dayCompleteMsg": "You have completed this day of your plan. Continue whenever it suits you.",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details"
   },
   "flashcards": {
     "title": "Flashcards",

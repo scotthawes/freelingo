@@ -1312,7 +1312,9 @@
     "exitConfirmTitle": "Poistutaanko oppitunnilta?",
     "exitConfirmMessage": "Tämän oppitunnin edistyminen menetetään.",
     "dayComplete": "Päivä valmis!",
-    "dayCompleteMsg": "Olet suorittanut tämän päivän suunnitelmastasi. Jatka, kun sinulle sopii."
+    "dayCompleteMsg": "Olet suorittanut tämän päivän suunnitelmastasi. Jatka, kun sinulle sopii.",
+    "showDetails": "Näytä tiedot",
+    "hideDetails": "Piilota tiedot"
   },
   "flashcards": {
     "title": "Muistikortit",

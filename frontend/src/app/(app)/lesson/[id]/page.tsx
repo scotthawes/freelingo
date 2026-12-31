@@ -488,6 +488,7 @@ function LessonContent() {
   const [nativeExplanationError, setNativeExplanationError] = useState(false)
   const [nativeExplanationOpen, setNativeExplanationOpen] = useState(false)
   const [lessonStep, setLessonStep] = useState(0)
+  const [showLearnDetails, setShowLearnDetails] = useState(false)
   const exerciseSwipeStartX = useRef<number | null>(null)
   const freeWriteRef = useRef<HTMLTextAreaElement>(null)
   useEffect(() => {
@@ -1122,6 +1123,14 @@ function LessonContent() {
             <p className="text-fl-fg font-mono text-base font-bold tracking-wide">
               {lesson?.title}
             </p>
+            <button
+              type="button"
+              aria-expanded={showLearnDetails}
+              onClick={() => setShowLearnDetails((value) => !value)}
+              className="fl-btn-secondary fl-btn-compact mt-2 rounded-full"
+            >
+              {showLearnDetails ? t('hideDetails') : t('showDetails')}
+            </button>
             {isScaffoldLevel && nativeLanguageName && (
               <>
             {/* Native explanation */}
@@ -1163,7 +1172,7 @@ function LessonContent() {
                           )}
                         />
                       )}
-                      {(nativeExplanation.key_points as string[])?.length >
+                      {showLearnDetails && (nativeExplanation.key_points as string[])?.length >
                         0 && (
                         <ul className="space-y-2">
                           {(nativeExplanation.key_points as string[]).map(
@@ -1181,12 +1190,13 @@ function LessonContent() {
                           )}
                         </ul>
                       )}
-                      {(
+                      {showLearnDetails &&
+                        ((
                         nativeExplanation.examples as {
                           sentence: string
                           note: string
                         }[]
-                      )?.length > 0 && (
+                      )?.length > 0) && (
                         <div className="space-y-2">
                           <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
                             <Quote className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1219,12 +1229,13 @@ function LessonContent() {
                           ))}
                         </div>
                       )}
-                      {(
+                      {showLearnDetails &&
+                        ((
                         nativeExplanation.common_traps as {
                           mistake: string
                           fix: string
                         }[]
-                      )?.length > 0 && (
+                      )?.length > 0) && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
                           <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
                             <TriangleAlert className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1252,13 +1263,14 @@ function LessonContent() {
                           ))}
                         </div>
                       )}
-                      {(
+                      {showLearnDetails &&
+                        ((
                         nativeExplanation.mini_glossary as {
                           term: string
                           meaning: string
                           note?: string
                         }[]
-                      )?.length > 0 && (
+                      )?.length > 0) && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
                           <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
                             <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1359,7 +1371,7 @@ function LessonContent() {
                       </div>
                     )}
                   />}
-                {(explanation.key_points as string[])?.length > 0 && (
+                {showLearnDetails && (explanation.key_points as string[])?.length > 0 && (
                   <ul className="border-fl-border mt-4 space-y-2 border-t pt-3">
                     {(explanation.key_points as string[]).map((kp, i) => (
                       <li
@@ -1374,8 +1386,9 @@ function LessonContent() {
                     ))}
                   </ul>
                 )}
-                {(explanation.examples as { sentence: string; note: string }[])
-                  ?.length > 0 && (
+                {showLearnDetails &&
+                  (explanation.examples as { sentence: string; note: string }[])
+                    ?.length > 0 && (
                   <div className="border-fl-border space-y-2 border-t pt-3">
                     <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono tracking-widest uppercase">
                       <Quote className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1460,7 +1473,7 @@ function LessonContent() {
                           )}
                         />
                       )}
-                      {(nativeExplanation.key_points as string[])?.length >
+                      {showLearnDetails && (nativeExplanation.key_points as string[])?.length >
                         0 && (
                         <ul className="space-y-2">
                           {(nativeExplanation.key_points as string[]).map(
@@ -1478,12 +1491,13 @@ function LessonContent() {
                           )}
                         </ul>
                       )}
-                      {(
+                      {showLearnDetails &&
+                        ((
                         nativeExplanation.examples as {
                           sentence: string
                           note: string
                         }[]
-                      )?.length > 0 && (
+                      )?.length > 0) && (
                         <div className="space-y-2">
                           <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
                             <Quote className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1516,12 +1530,13 @@ function LessonContent() {
                           ))}
                         </div>
                       )}
-                      {(
+                      {showLearnDetails &&
+                        ((
                         nativeExplanation.common_traps as {
                           mistake: string
                           fix: string
                         }[]
-                      )?.length > 0 && (
+                      )?.length > 0) && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
                           <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
                             <TriangleAlert className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1549,13 +1564,14 @@ function LessonContent() {
                           ))}
                         </div>
                       )}
-                      {(
+                      {showLearnDetails &&
+                        ((
                         nativeExplanation.mini_glossary as {
                           term: string
                           meaning: string
                           note?: string
                         }[]
-                      )?.length > 0 && (
+                      )?.length > 0) && (
                         <div className="border-fl-border space-y-2 border-t pt-3">
                           <p className="text-fl-label text-fl-muted-3 flex items-center gap-1.5 font-mono text-xs tracking-widest uppercase">
                             <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />

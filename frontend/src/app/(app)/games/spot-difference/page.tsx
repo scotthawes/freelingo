@@ -45,7 +45,7 @@ interface Deal {
 }
 
 function dealGame(): Deal {
-  const cells = Array.from({ length: CELL_COUNT }, () => null)
+  const cells: (PlaceObject | null)[] = Array.from({ length: CELL_COUNT }, () => null)
   const objects = shuffled(OBJECTS)
   const occupiedCells = shuffled(
     Array.from({ length: CELL_COUNT }, (_, i) => i)

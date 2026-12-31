@@ -13,6 +13,7 @@ import { ThemeProvider } from '@/components/ThemeProvider'
 import { NextIntlClientProvider } from 'next-intl'
 import { getLocale, getMessages } from 'next-intl/server'
 import { CookieBanner } from '@/components/CookieBanner'
+import { ServiceWorkerRegister } from '@/components/ServiceWorkerRegister'
 import { getUmamiConfig } from '@/lib/umami-config'
 import { SITE_URL } from '@/lib/seo'
 
@@ -114,6 +115,7 @@ export default async function RootLayout({
         <NextIntlClientProvider locale={locale} messages={messages}>
           <ThemeProvider>{children}</ThemeProvider>
           <CookieBanner />
+          <ServiceWorkerRegister />
         </NextIntlClientProvider>
       </body>
     </html>

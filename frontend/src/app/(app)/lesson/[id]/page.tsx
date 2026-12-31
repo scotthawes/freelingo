@@ -1608,19 +1608,22 @@ function LessonContent() {
             onTouchStart={(event) => {
               exerciseSwipeStartX.current = event.touches[0].clientX
             }}
-            onTouchEnd={(event) => {
+            onTouchMove={(event) => {
               const startX = exerciseSwipeStartX.current
-              exerciseSwipeStartX.current = null
               if (startX == null || lessonStep !== 1) return
               if (!isEvaluated && !isReview) return
               const target = event.target as HTMLElement
-              if (
-                target.closest('button, input, label, textarea, a')
-              ) {
+              if (target.closest('button, input, label, textarea, a')) {
                 return
               }
-              const delta = event.changedTouches[0].clientX - startX
-              if (delta < -60) setLessonStep(2)
+              const delta = event.touches[0].clientX - startX
+              if (delta < -60) {
+                exerciseSwipeStartX.current = null
+                setLessonStep(2)
+              }
+            }}
+            onTouchEnd={() => {
+              exerciseSwipeStartX.current = null
             }}
           >
             <div className="border-fl-border flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">

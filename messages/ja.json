@@ -2812,6 +2812,11 @@
     "tableIntro": "一つの語幹、六つの語尾 — フォームごとではなく列ごとに読んでください。動詞ファミリーを選んで、共通の語尾が各語幹に付く様子を見てください。",
     "familyLabel": "{family} 動詞",
     "stemFromNote": "{tense} における {verb} の語幹 — 語尾はファミリー内で変わりません。",
-    "irregularFormsNote": "共通の語尾はありません — これらの形はまとまりとして覚えてください。"
+    "irregularFormsNote": "共通の語尾はありません — これらの形はまとまりとして覚えてください。",
+    "previousVerb": "前の動詞",
+    "nextVerb": "次の動詞",
+    "verbSearchPlaceholder": "動詞を検索 — 例: vendre",
+    "swipeHint": "動詞を左右にスワイプ · デスクトップでは ← → キー · または名前を入力",
+    "swipeTenseHint": "次の時制へ横にスワイプ ›"
   }
 }

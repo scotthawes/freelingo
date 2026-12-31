@@ -2812,6 +2812,11 @@
     "tableIntro": "Un radical, șase terminații — citește pe coloană, nu formă cu formă. Alege o familie de verbe și vezi terminațiile comune pe fiecare radical.",
     "familyLabel": "verbe în {family}",
     "stemFromNote": "Radicalul lui {verb} la {tense} — terminațiile rămân aceleași în familie.",
-    "irregularFormsNote": "Nicio terminație comună — învață aceste forme ca blocuri."
+    "irregularFormsNote": "Nicio terminație comună — învață aceste forme ca blocuri.",
+    "previousVerb": "Verbul anterior",
+    "nextVerb": "Verbul următor",
+    "verbSearchPlaceholder": "Caută un verb — ex. vendre",
+    "swipeHint": "Glisează la stânga/dreapta pe verb · tastele ← → pe desktop · sau tastează numele lui",
+    "swipeTenseHint": "glisează lateral pentru timpul următor ›"
   }
 }

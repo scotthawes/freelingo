@@ -2812,6 +2812,11 @@
     "tableIntro": "Jeden kmen, šest koncovek — čti po sloupcích, ne po tvarech. Vyber rodinu sloves a podívej se na společné koncovky u každého kmene.",
     "familyLabel": "slovesa na {family}",
     "stemFromNote": "Kmen slovesa {verb} v čase {tense} — koncovky zůstávají v rodině stejné.",
-    "irregularFormsNote": "Žádná společná koncovka — nauč se tyto tvary jako celky."
+    "irregularFormsNote": "Žádná společná koncovka — nauč se tyto tvary jako celky.",
+    "previousVerb": "Předchozí sloveso",
+    "nextVerb": "Další sloveso",
+    "verbSearchPlaceholder": "Hledej sloveso — např. vendre",
+    "swipeHint": "Přejeď prstem doleva/doprava po slovese · klávesy ← → na počítači · nebo napiš jeho název",
+    "swipeTenseHint": "přejeď do strany pro další čas ›"
   }
 }

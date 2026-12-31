@@ -2812,6 +2812,11 @@
     "tableIntro": "Yksi vartalo, kuusi päätettä — lue sarakkeittain, älä muoto muodolta. Valitse verbiperhe ja katso yhteiset päätet jokaisessa vartalossa.",
     "familyLabel": "verbit {family}",
     "stemFromNote": "Verbin {verb} vartalo muodossa {tense} — päätet pysyvät samoina perheessä.",
-    "irregularFormsNote": "Ei yhteistä päätettä — opettele nämä muodot paloina."
+    "irregularFormsNote": "Ei yhteistä päätettä — opettele nämä muodot paloina.",
+    "previousVerb": "Edellinen verbi",
+    "nextVerb": "Seuraava verbi",
+    "verbSearchPlaceholder": "Hae verbi — esim. vendre",
+    "swipeHint": "Pyyhkäise vasemmalle/oikealle verbin yli · ← →-näppäimet työpöydällä · tai kirjoita sen nimi",
+    "swipeTenseHint": "pyyhkäise sivulle seuraava aikamuoto ›"
   }
 }

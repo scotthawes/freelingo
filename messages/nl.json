@@ -2812,6 +2812,11 @@
     "tableIntro": "Eén stam, zes uitgangen — lees in kolommen, niet vorm voor vorm. Kies een werkwoordfamilie en zie de gedeelde uitgangen op elke stam.",
     "familyLabel": "werkwoorden op {family}",
     "stemFromNote": "Stam van {verb} in de {tense} — de uitgangen blijven gelijk in de familie.",
-    "irregularFormsNote": "Geen gedeelde uitgang — leer deze vormen als blokken."
+    "irregularFormsNote": "Geen gedeelde uitgang — leer deze vormen als blokken.",
+    "previousVerb": "Vorig werkwoord",
+    "nextVerb": "Volgend werkwoord",
+    "verbSearchPlaceholder": "Zoek een werkwoord — bijv. vendre",
+    "swipeHint": "Veeg links/rechts over het werkwoord · ← →-toetsen op desktop · of typ de naam",
+    "swipeTenseHint": "veeg opzij voor de volgende tijd ›"
   }
 }

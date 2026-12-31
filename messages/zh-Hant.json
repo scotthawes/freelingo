@@ -2810,6 +2810,11 @@
     "tableIntro": "一個詞幹，六個結尾——按列閱讀，而不是逐個形式。選擇一個動詞家族，查看共同結尾如何加在每個詞幹上。",
     "familyLabel": "{family} 動詞",
     "stemFromNote": "{tense} 中 {verb} 的詞幹——結尾在家族內保持不變。",
-    "irregularFormsNote": "沒有共同結尾——把這些形式當作整體來學。"
+    "irregularFormsNote": "沒有共同結尾——把這些形式當作整體來學。",
+    "previousVerb": "上一個動詞",
+    "nextVerb": "下一個動詞",
+    "verbSearchPlaceholder": "搜尋動詞——如 vendre",
+    "swipeHint": "在動詞上左右滑動·桌面端用 ← → 鍵·或輸入名稱",
+    "swipeTenseHint": "向側面滑動查看下一個時態 ›"
   }
 }

@@ -2812,6 +2812,11 @@
     "tableIntro": "Un radicale, sei desinenze — leggilo per colonna, non forma per forma. Scegli una famiglia di verbi e guarda le desinenze comuni su ogni radicale.",
     "familyLabel": "verbi in {family}",
     "stemFromNote": "Radicale di {verb} al {tense} — le desinenze restano uguali nella famiglia.",
-    "irregularFormsNote": "Nessuna desinenza comune — impara queste forme a blocchi."
+    "irregularFormsNote": "Nessuna desinenza comune — impara queste forme a blocchi.",
+    "previousVerb": "Verbo precedente",
+    "nextVerb": "Verbo successivo",
+    "verbSearchPlaceholder": "Cerca un verbo — es. vendre",
+    "swipeHint": "Scorri a sinistra/destra sul verbo · tasti ← → su desktop · o digita il suo nome",
+    "swipeTenseHint": "scorri di lato per il tempo successivo ›"
   }
 }

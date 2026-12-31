@@ -2812,6 +2812,11 @@
     "tableIntro": "Én stamme, seks endelser — læs det kolonnevis, ikke form for form. Vælg en verbumfamilie og se de fælles endelser på hver stamme.",
     "familyLabel": "verber på {family}",
     "stemFromNote": "Stamme til {verb} i {tense} — endelserne forbliver de samme i familien.",
-    "irregularFormsNote": "Ingen fælles endelse — lær disse former som blokke."
+    "irregularFormsNote": "Ingen fælles endelse — lær disse former som blokke.",
+    "previousVerb": "Forrige verbum",
+    "nextVerb": "Næste verbum",
+    "verbSearchPlaceholder": "Søg et verbum — f.eks. vendre",
+    "swipeHint": "Stryg til venstre/højre på verbet · ← →-taster på desktop · eller skriv dets navn",
+    "swipeTenseHint": "stryg sideways for næste tempus ›"
   }
 }

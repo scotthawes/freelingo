@@ -2812,6 +2812,11 @@
     "tableIntro": "One stem, six endings — read it column-wise, not form by form. Pick a verb family, see the shared endings bolt onto each stem.",
     "familyLabel": "{family} verbs",
     "stemFromNote": "Stem of {verb} in the {tense} — the endings stay the same across the family.",
-    "irregularFormsNote": "No shared ending — learn these forms as chunks."
+    "irregularFormsNote": "No shared ending — learn these forms as chunks.",
+    "previousVerb": "Previous verb",
+    "nextVerb": "Next verb",
+    "verbSearchPlaceholder": "Search a verb — e.g. vendre",
+    "swipeHint": "Swipe left/right on the verb · ← → keys on desktop · or just type its name",
+    "swipeTenseHint": "swipe sideways for the next tense ›"
   }
 }

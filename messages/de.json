@@ -2812,6 +2812,11 @@
     "tableIntro": "Ein Stamm, sechs Endungen — lies es spaltenweise, nicht Form für Form. Wähle eine Verbfamilie und sieh dir die gemeinsamen Endungen an jedem Stamm an.",
     "familyLabel": "Verben auf {family}",
     "stemFromNote": "Stamm von {verb} im {tense} — die Endungen bleiben in der Familie gleich.",
-    "irregularFormsNote": "Keine gemeinsame Endung — lerne diese Formen als Chunks."
+    "irregularFormsNote": "Keine gemeinsame Endung — lerne diese Formen als Chunks.",
+    "previousVerb": "Vorheriges Verb",
+    "nextVerb": "Nächstes Verb",
+    "verbSearchPlaceholder": "Verb suchen — z. B. vendre",
+    "swipeHint": "Wische links/rechts über dem Verb · ← →-Tasten am Desktop · oder tippe seinen Namen",
+    "swipeTenseHint": "seitwärts wischen für die nächste Zeit ›"
   }
 }

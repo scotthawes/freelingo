@@ -1,11 +1,12 @@
 'use client'
 
-import { Suspense, useEffect, useMemo, useState } from 'react'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useTranslations } from 'next-intl'
 import { TargetLanguageText } from '@/components/TargetLanguageText'
 import { apiFetch } from '@/lib/api'
+import { cn } from '@/lib/utils'
 import { useLanguageStore } from '@/store/language'
 
 interface TableRow {
@@ -44,13 +45,6 @@ const TENSE_ORDER = [
   'participe_present',
 ]
 
-function familyOf(group: string): string {
-  if (group === 'er') return '-er'
-  if (group === 'ir') return '-ir'
-  if (group === 're') return '-re'
-  return group
-}
-
 function commonPrefix(forms: string[]): string {
   let stem = forms[0] ?? ''
   for (const form of forms.slice(1)) {
@@ -61,11 +55,18 @@ function commonPrefix(forms: string[]): string {
   return stem
 }
 
-function splitForm(form: string, stem: string): [string, string] {
-  if (stem.length >= 2 && form.startsWith(stem)) {
-    return [stem, form.slice(stem.length)]
+function lastWordStem(forms: string[]): string {
+  return commonPrefix(forms.map((f) => f.split(' ').pop() ?? f))
+}
+
+function splitForm(form: string, stem: string): [string, string, string] {
+  const lastSpace = form.lastIndexOf(' ')
+  const head = lastSpace >= 0 ? form.slice(0, lastSpace + 1) : ''
+  const word = lastSpace >= 0 ? form.slice(lastSpace + 1) : form
+  if (stem.length >= 2 && word.startsWith(stem)) {
+    return [head, stem, word.slice(stem.length)]
   }
-  return [form, '']
+  return [head, word, '']
 }
 
 function ConjugationTableContent() {
@@ -75,9 +76,11 @@ function ConjugationTableContent() {
   const activeLanguage = useLanguageStore((state) => state.activeLanguage)
   const [verbs, setVerbs] = useState<VerbOption[]>([])
   const [leadVerb, setLeadVerb] = useState(initialVerb)
-  const [tense, setTense] = useState('imparfait')
   const [table, setTable] = useState<TableResponse | null>(null)
   const [failed, setFailed] = useState(false)
+  const [activeTenseIndex, setActiveTenseIndex] = useState(0)
+  const touchStartX = useRef<number | null>(null)
+  const searchRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     let cancelled = false
@@ -89,7 +92,10 @@ function ConjugationTableContent() {
         if (cancelled) return
         setVerbs(data)
         if (!initialVerb && data.length > 0) {
-          setLeadVerb(data.find((v) => v.infinitive === 'parler')?.infinitive ?? data[0].infinitive)
+          setLeadVerb(
+            data.find((v) => v.infinitive === 'parler')?.infinitive ??
+              data[0].infinitive
+          )
         }
       } catch {
         if (!cancelled) setFailed(true)
@@ -120,38 +126,49 @@ function ConjugationTableContent() {
     }
   }, [leadVerb])
 
-  const families = useMemo(() => {
-    const map = new Map<string, VerbOption[]>()
-    for (const verb of verbs) {
-      const key = familyOf(verb.group)
-      map.set(key, [...(map.get(key) ?? []), verb])
+  const verbIndex = verbs.findIndex((v) => v.infinitive === leadVerb)
+  const stepVerb = (delta: number) => {
+    if (verbs.length === 0 || verbIndex < 0) return
+    const next = verbs[(verbIndex + delta + verbs.length) % verbs.length]
+    if (next) setLeadVerb(next.infinitive)
+  }
+
+  useEffect(() => {
+    const handler = (event: KeyboardEvent) => {
+      if (document.activeElement === searchRef.current) return
+      if (event.code === 'ArrowRight') stepVerb(1)
+      if (event.code === 'ArrowLeft') stepVerb(-1)
     }
-    return [...map.entries()].sort(([a], [b]) => a.localeCompare(b))
-  }, [verbs])
+    window.addEventListener('keydown', handler)
+    return () => window.removeEventListener('keydown', handler)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [verbs, verbIndex])
 
-  const lead = verbs.find((v) => v.infinitive === leadVerb)
-  const leadFamily = lead ? familyOf(lead.group) : ''
-  const familyVerbs = useMemo(
-    () => verbs.filter((v) => familyOf(v.group) === leadFamily),
-    [verbs, leadFamily]
+  const orderedRows = TENSE_ORDER.map(
+    (tense) => table?.rows.find((r) => r.tense === tense) ?? null
   )
 
-  const row = table?.rows.find((r) => r.tense === tense)
-  const presentForms = row?.forms.filter((f): f is string => Boolean(f)) ?? []
-  const stem = commonPrefix(presentForms)
-  const endings = (row?.forms ?? []).map((f) =>
-    f ? splitForm(f, stem)[1] : ''
-  )
+  const renderForm = (form: string | null, stem: string) => {
+    if (!form) return '—'
+    const [head, stemPart, endingPart] = splitForm(form, stem)
+    return (
+      <TargetLanguageText
+        as="span"
+        languageCode={activeLanguage?.code ?? 'fr-FR'}
+      >
+        {head}
+        <span className="text-fl-tense-a">{stemPart}</span>
+        <span className="text-fl-accent">{endingPart}</span>
+      </TargetLanguageText>
+    )
+  }
 
   return (
-    <div className="mx-auto max-w-4xl p-4 sm:p-6">
+    <div className="mx-auto max-w-6xl p-4 sm:p-6">
       <Link href="/conjugation" className="fl-btn-text text-sm">
         ← {t('backToDrill')}
       </Link>
       <h1 className="text-fl-fg mt-3 text-2xl font-bold">{t('tableLink')}</h1>
-      <p className="text-fl-muted-1 mt-1 text-sm leading-relaxed">
-        {t('tableIntro')}
-      </p>
 
       {failed && (
         <p role="alert" className="text-fl-error-fg mt-3">
@@ -159,109 +176,190 @@ function ConjugationTableContent() {
         </p>
       )}
 
-      <div className="mt-4 flex flex-wrap gap-2">
-        {families.map(([name, members]) => (
+      <div
+        className="border-fl-border bg-fl-surface mt-4 rounded-2xl border p-5"
+        onTouchStart={(event) => {
+          touchStartX.current = event.touches[0]?.clientX ?? null
+        }}
+        onTouchEnd={(event) => {
+          if (touchStartX.current === null) return
+          const dx = (event.changedTouches[0]?.clientX ?? 0) - touchStartX.current
+          touchStartX.current = null
+          if (Math.abs(dx) > 48) stepVerb(dx < 0 ? 1 : -1)
+        }}
+      >
+        <div className="flex items-center gap-3">
           <button
-            key={name}
             type="button"
-            onClick={() => members[0] && setLeadVerb(members[0].infinitive)}
-            className={
-              name === leadFamily
-                ? 'fl-btn-brand rounded-full px-4 py-2 text-sm'
-                : 'fl-btn-secondary rounded-full px-4 py-2 text-sm'
-            }
+            aria-label={t('previousVerb')}
+            onClick={() => stepVerb(-1)}
+            className="fl-btn-secondary h-12 w-12 shrink-0 rounded-full text-xl"
           >
-            {t('familyLabel', { family: name })}
+            ←
           </button>
-        ))}
-      </div>
-
-      <div className="mt-3 flex flex-wrap gap-1.5">
-        {familyVerbs.map((verb) => (
-          <button
-            key={verb.infinitive}
-            type="button"
-            onClick={() => setLeadVerb(verb.infinitive)}
-            className={
-              verb.infinitive === leadVerb
-                ? 'border-fl-accent bg-fl-accent text-fl-accent-fg rounded-full border px-3 py-1.5 text-sm font-semibold'
-                : 'border-fl-border text-fl-muted-1 hover:text-fl-fg rounded-full border px-3 py-1.5 text-sm font-semibold'
-            }
-          >
-            {verb.display ?? verb.infinitive}
-          </button>
-        ))}
-      </div>
-
-      <div className="border-fl-border bg-fl-surface mt-4 rounded-2xl border p-5">
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <TargetLanguageText
-            as="span"
-            languageCode={activeLanguage?.code ?? 'fr-FR'}
-            className="text-fl-tense-a text-3xl font-bold"
-          >
-            {stem.length >= 2 ? `${stem}-` : (lead?.display ?? leadVerb)}
-          </TargetLanguageText>
-          <span className="text-fl-muted-2 text-xl">+</span>
-          <span className="text-fl-accent font-semibold">
-            {endings.filter(Boolean).join(' · ') || t('irregularFormsNote')}
-          </span>
-        </div>
-        <p className="text-fl-muted-1 mt-1 text-sm">
-          {t('stemFromNote', {
-            verb: lead?.display ?? leadVerb,
-            tense: t(`tense_${tense}`),
-          })}
-        </p>
-
-        <div className="mt-4 flex gap-1.5 overflow-x-auto pb-1">
-          {TENSE_ORDER.map((value) => (
-            <button
-              key={value}
-              type="button"
-              aria-pressed={tense === value}
-              onClick={() => setTense(value)}
-              className={
-                tense === value
-                  ? 'border-fl-accent bg-fl-accent text-fl-accent-fg shrink-0 rounded-full border px-3 py-1.5 text-sm font-semibold'
-                  : 'border-fl-border text-fl-muted-1 hover:text-fl-fg shrink-0 rounded-full border px-3 py-1.5 text-sm font-semibold'
-              }
+          <div className="min-w-0 flex-1 text-center">
+            <TargetLanguageText
+              as="p"
+              languageCode={activeLanguage?.code ?? 'fr-FR'}
+              className="text-fl-fg truncate text-4xl font-bold"
             >
-              {t(`tense_${value}`)}
-            </button>
-          ))}
+              {verbs.find((v) => v.infinitive === leadVerb)?.display ??
+                leadVerb}
+            </TargetLanguageText>
+            <p className="text-fl-muted-2 mt-1 font-mono text-xs">
+              {verbIndex >= 0 ? `${verbIndex + 1} / ${verbs.length}` : ''}
+            </p>
+          </div>
+          <button
+            type="button"
+            aria-label={t('nextVerb')}
+            onClick={() => stepVerb(1)}
+            className="fl-btn-secondary h-12 w-12 shrink-0 rounded-full text-xl"
+          >
+            →
+          </button>
         </div>
-
-        {table && row && (
-          <table className="mt-2 w-full text-left">
-            <tbody>
-              {row.forms.map((form, index) => {
-                const [stemPart, endingPart] = form ? splitForm(form, stem) : ['', '']
-                return (
-                  <tr key={index} className="border-fl-border border-b last:border-b-0">
-                    <th className="text-fl-muted-1 w-24 px-2 py-2.5 font-mono text-xs font-medium">
-                      {table.persons[index]}
-                    </th>
-                    <td className="px-2 py-2.5 text-lg font-bold">
-                      {form ? (
-                        <TargetLanguageText
-                          as="span"
-                          languageCode={activeLanguage?.code ?? 'fr-FR'}
-                        >
-                          <span className="text-fl-tense-a">{stemPart}</span>
-                          <span className="text-fl-accent">{endingPart}</span>
-                        </TargetLanguageText>
-                      ) : (
-                        '—'
-                      )}
-                    </td>
-                  </tr>
-                )
-              })}
-            </tbody>
-          </table>
-        )}
+        <input
+          ref={searchRef}
+          list="conjugation-verbs"
+          placeholder={t('verbSearchPlaceholder')}
+          aria-label={t('verbSearchPlaceholder')}
+          className="border-fl-border bg-fl-bg text-fl-fg mt-4 w-full rounded-full border px-4 py-3"
+          onChange={(event) => {
+            const value = event.target.value.trim().toLowerCase()
+            if (verbs.some((v) => v.infinitive === value)) {
+              setLeadVerb(value)
+            }
+          }}
+        />
+        <datalist id="conjugation-verbs">
+          {verbs.map((verb) => (
+            <option key={verb.infinitive} value={verb.infinitive} />
+          ))}
+        </datalist>
+        <p className="text-fl-muted-2 mt-2 text-center text-xs">
+          {t('swipeHint')}
+        </p>
       </div>
+
+      {table && (
+        <>
+          {/* Desktop: one wide table, persons across, tenses down */}
+          <div className="border-fl-border bg-fl-surface mt-4 hidden overflow-x-auto rounded-2xl border md:block">
+            <table className="w-full min-w-160 text-left">
+              <thead>
+                <tr className="border-fl-border border-b">
+                  <th className="bg-fl-surface sticky left-0 px-3 py-3" />
+                  {table.persons.map((person) => (
+                    <th
+                      key={person}
+                      className="text-fl-muted-1 px-3 py-3 text-center font-mono text-xs font-medium"
+                    >
+                      {person}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {orderedRows.map(
+                  (row) =>
+                    row && (
+                      <tr
+                        key={row.tense}
+                        className="border-fl-border border-b last:border-b-0"
+                      >
+                        <th className="bg-fl-surface text-fl-fg sticky left-0 px-3 py-3 text-sm font-semibold whitespace-nowrap">
+                          {t(`tense_${row.tense}`)}
+                        </th>
+                        {row.forms.map((form, index) => (
+                          <td
+                            key={index}
+                            className="px-3 py-3 text-center font-bold whitespace-nowrap"
+                          >
+                            {renderForm(
+                              form,
+                              lastWordStem(
+                                row.forms.filter(
+                                  (f): f is string => Boolean(f)
+                                )
+                              )
+                            )}
+                          </td>
+                        ))}
+                      </tr>
+                    )
+                )}
+              </tbody>
+            </table>
+          </div>
+
+          {/* Mobile: one tense card per screen, snap carousel */}
+          <div className="mt-4 md:hidden">
+            <div
+              className="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2"
+              onScroll={(event) => {
+                const el = event.currentTarget
+                const idx = Math.round(el.scrollLeft / el.clientWidth)
+                setActiveTenseIndex(Math.max(0, Math.min(idx, TENSE_ORDER.length - 1)))
+              }}
+            >
+              {orderedRows.map(
+                (row) =>
+                  row && (
+                    <div
+                      key={row.tense}
+                      className="border-fl-border bg-fl-surface w-full shrink-0 snap-center rounded-2xl border p-4"
+                    >
+                      <h2 className="text-fl-fg text-sm font-bold tracking-wider uppercase">
+                        {t(`tense_${row.tense}`)}
+                      </h2>
+                      <table className="mt-2 w-full">
+                        <tbody>
+                          {row.forms.map((form, index) => (
+                            <tr
+                              key={index}
+                              className="border-fl-border border-b last:border-b-0"
+                            >
+                              <th className="text-fl-muted-1 w-[36%] px-2 py-3.5 text-left font-mono text-sm font-medium">
+                                {table.persons[index]}
+                              </th>
+                              <td className="px-2 py-3.5 text-center text-xl font-bold">
+                                {renderForm(
+                                  form,
+                                  lastWordStem(
+                                    row.forms.filter(
+                                      (f): f is string => Boolean(f)
+                                    )
+                                  )
+                                )}
+                              </td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )
+              )}
+            </div>
+            <div className="mt-1 flex justify-center gap-1.5">
+              {TENSE_ORDER.map((tense, index) => (
+                <span
+                  key={tense}
+                  className={cn(
+                    'h-2 w-2 rounded-full',
+                    index === activeTenseIndex
+                      ? 'bg-fl-accent'
+                      : 'bg-fl-border-2'
+                  )}
+                />
+              ))}
+            </div>
+            <p className="text-fl-muted-2 mt-2 text-center text-xs">
+              {t('swipeTenseHint')}
+            </p>
+          </div>
+        </>
+      )}
     </div>
   )
 }

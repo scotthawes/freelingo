@@ -2812,6 +2812,11 @@
     "tableIntro": "Um radical, seis terminações — lê em coluna, não forma por forma. Escolhe uma família de verbos e vê as terminações partilhadas em cada radical.",
     "familyLabel": "verbos em {family}",
     "stemFromNote": "Radical de {verb} no {tense} — as terminações não mudan na família.",
-    "irregularFormsNote": "Sem terminação comum — aprende estas formas em blocos."
+    "irregularFormsNote": "Sem terminação comum — aprende estas formas em blocos.",
+    "previousVerb": "Verbo anterior",
+    "nextVerb": "Verbo seguinte",
+    "verbSearchPlaceholder": "Procura um verbo — ex. vendre",
+    "swipeHint": "Desliza para a esquerda/direita no verbo · teclas ← → no computador · ou escreve o seu nome",
+    "swipeTenseHint": "desliza para o lado para o próximo tempo ›"
   }
 }

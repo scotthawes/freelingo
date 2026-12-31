@@ -2812,6 +2812,11 @@
     "tableIntro": "Un radical, six terminaisons — lis-le en colonne, pas forme par forme. Choisis une famille, vois les terminaisons communes sur chaque radical.",
     "familyLabel": "verbes en {family}",
     "stemFromNote": "Radical de {verb} au {tense} — les terminaisons restent les mêmes dans la famille.",
-    "irregularFormsNote": "Pas de terminaison commune — apprends ces formes comme des blocs."
+    "irregularFormsNote": "Pas de terminaison commune — apprends ces formes comme des blocs.",
+    "previousVerb": "Verbe précédent",
+    "nextVerb": "Verbe suivant",
+    "verbSearchPlaceholder": "Cherche un verbe — ex. vendre",
+    "swipeHint": "Balaye à gauche/droite sur le verbe · touches ← → sur bureau · ou tape son nom",
+    "swipeTenseHint": "balaye sur le côté pour le temps suivant ›"
   }
 }

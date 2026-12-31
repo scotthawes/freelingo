@@ -2812,6 +2812,11 @@
     "tableIntro": "Bir kök, altı ek — sütun sütun oku, form form değil. Bir fiil ailesi seç ve ortak eklerin her köke nasıl oturduğuna bak.",
     "familyLabel": "{family} fiilleri",
     "stemFromNote": "{tense} hâlinde {verb} kökü — ekler ailede aynı kalır.",
-    "irregularFormsNote": "Ortak ek yok — bu formları blok hâlinde öğren."
+    "irregularFormsNote": "Ortak ek yok — bu formları blok hâlinde öğren.",
+    "previousVerb": "Önceki fiil",
+    "nextVerb": "Sonraki fiil",
+    "verbSearchPlaceholder": "Bir fiil ara — ör. vendre",
+    "swipeHint": "Fiilin üzerinde sola/sağa kaydır · masaüstünde ← → tuşları · ya da adını yaz",
+    "swipeTenseHint": "sonraki zaman için yana kaydır ›"
   }
 }

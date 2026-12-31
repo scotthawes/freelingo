@@ -2812,6 +2812,11 @@
     "tableIntro": "En stam, sex ändelser — läs den kolumnvis, inte form för form. Välj en verb familj och se de gemensamma ändelserna på varje stam.",
     "familyLabel": "verb på {family}",
     "stemFromNote": "Stam till {verb} i {tense} — ändelserna förblir densamma i familjen.",
-    "irregularFormsNote": "Ingen gemensam ändelse — lär dig dessa former som block."
+    "irregularFormsNote": "Ingen gemensam ändelse — lär dig dessa former som block.",
+    "previousVerb": "Föregående verb",
+    "nextVerb": "Nästa verb",
+    "verbSearchPlaceholder": "Sök ett verb — t.ex. vendre",
+    "swipeHint": "Svep vänster/höger på verbet · ← →-tangenter på dator · eller skriv dess namn",
+    "swipeTenseHint": "svep i sidled för nästa tempus ›"
   }
 }

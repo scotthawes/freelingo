@@ -2812,6 +2812,11 @@
     "tableIntro": "어간 하나, 어미 여섯 개 — 형태별로 읽지 말고 열 단위로 읽으세요. 동사 패밀리를 선택해 공통 어미가 각 어간에 붙는 모습을 확인하세요.",
     "familyLabel": "{family} 동사",
     "stemFromNote": "{tense}에서 {verb}의 어간 — 어미는 패밀리 안에서 동일합니다.",
-    "irregularFormsNote": "공통 어미가 없습니다 — 이 형태들은 덩어리로 배우세요."
+    "irregularFormsNote": "공통 어미가 없습니다 — 이 형태들은 덩어리로 배우세요.",
+    "previousVerb": "이전 동사",
+    "nextVerb": "다음 동사",
+    "verbSearchPlaceholder": "동사 검색 — 예: vendre",
+    "swipeHint": "동사를 좌우로 밀기 · 데스크톱에서는 ← → 키 · 또는 이름을 입력하세요",
+    "swipeTenseHint": "다음 시제로 옆으로 밀기 ›"
   }
 }

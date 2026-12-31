@@ -2812,6 +2812,11 @@
     "tableIntro": "Jedna osnova, šest nastavaka — čitaj po stupcu, ne po obliku. Odaberi obitelj glagola i pogledaj zajedničke nastavke na svakoj osnovi.",
     "familyLabel": "glagoli na {family}",
     "stemFromNote": "Osnova glagola {verb} u vremenu {tense} — nastavci ostaju isti u obitelji.",
-    "irregularFormsNote": "Nema zajedničkog nastavka — nauči ove oblike kao cjeline."
+    "irregularFormsNote": "Nema zajedničkog nastavka — nauči ove oblike kao cjeline.",
+    "previousVerb": "Prethodni glagol",
+    "nextVerb": "Sljedeći glagol",
+    "verbSearchPlaceholder": "Pretraži glagol — npr. vendre",
+    "swipeHint": "Prijeđi prstom lijevo/desno po glagolu · tipke ← → na računalu · ili upiši njegovo ime",
+    "swipeTenseHint": "prijeđi bočno za sljedeće vrijeme ›"
   }
 }

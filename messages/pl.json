@@ -2812,6 +2812,11 @@
     "tableIntro": "Jeden temat, sześć końcówek — czytaj kolumnowo, nie forma po formie. Wybierz rodzinę czasowników i zobacz wspólne końcówki przy każdym temacie.",
     "familyLabel": "czasowniki na {family}",
     "stemFromNote": "Temat czasownika {verb} w czasie {tense} — końcówki pozostają takie same w rodzinie.",
-    "irregularFormsNote": "Brak wspólnej końcówki — ucz się tych form w blokach."
+    "irregularFormsNote": "Brak wspólnej końcówki — ucz się tych form w blokach.",
+    "previousVerb": "Poprzedni czasownik",
+    "nextVerb": "Następny czasownik",
+    "verbSearchPlaceholder": "Szukaj czasownika — np. vendre",
+    "swipeHint": "Przesuń w lewo/prawo po czasowniku · klawisze ← → na komputerze · lub wpisz jego nazwę",
+    "swipeTenseHint": "przesuń w bok, aby zobaczyć następny czas ›"
   }
 }

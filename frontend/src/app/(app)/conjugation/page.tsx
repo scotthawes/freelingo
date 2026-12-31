@@ -104,6 +104,13 @@ export default function ConjugationPage() {
 
   useEffect(() => {
     void loadMastery()
+    const params = new URLSearchParams(window.location.search)
+    const verbParam = params.get('verb')
+    if (verbParam) setSelectedVerb(verbParam)
+    const tenseParam = params.get('tense')
+    if (tenseParam && (TENSES as readonly string[]).includes(tenseParam)) {
+      setTense(tenseParam as Tense)
+    }
   }, [])
 
   useEffect(() => {

@@ -1943,7 +1943,8 @@
     "retry": "Opnieuw proberen",
     "drill": "Hier oefenen",
     "checkAnswer": "Controleren",
-    "drillError": "Je antwoord kon niet worden gecontroleerd. Probeer het opnieuw in de les."
+    "drillError": "Je antwoord kon niet worden gecontroleerd. Probeer het opnieuw in de les.",
+    "drillVerb": "Vervoegoefening"
   },
   "conversation": {
     "title": "Gesprek",

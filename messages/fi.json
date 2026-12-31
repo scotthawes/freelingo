@@ -1943,7 +1943,8 @@
     "retry": "Yritä uudelleen",
     "drill": "Harjoittele täällä",
     "checkAnswer": "Tarkista",
-    "drillError": "Vastaustasi ei voitu tarkistaa. Yritä uudelleen oppitunnilla."
+    "drillError": "Vastaustasi ei voitu tarkistaa. Yritä uudelleen oppitunnilla.",
+    "drillVerb": "Taivutusharjoitus"
   },
   "conversation": {
     "title": "Keskustelu",

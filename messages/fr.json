@@ -1943,7 +1943,8 @@
     "retry": "Réessayer",
     "drill": "S'entraîner ici",
     "checkAnswer": "Vérifier",
-    "drillError": "Impossible de vérifier ta réponse. Réessaie dans la leçon."
+    "drillError": "Impossible de vérifier ta réponse. Réessaie dans la leçon.",
+    "drillVerb": "Exercice de conjugaison"
   },
   "conversation": {
     "title": "Conversation",

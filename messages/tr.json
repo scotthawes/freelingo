@@ -1943,7 +1943,8 @@
     "retry": "Tekrar dene",
     "drill": "Burada pratik yap",
     "checkAnswer": "Kontrol et",
-    "drillError": "Cevabın kontrol edilemedi. Lütfen derste tekrar dene."
+    "drillError": "Cevabın kontrol edilemedi. Lütfen derste tekrar dene.",
+    "drillVerb": "Çekim alıştırması"
   },
   "conversation": {
     "title": "Konuşma",

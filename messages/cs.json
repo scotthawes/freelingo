@@ -1943,7 +1943,8 @@
     "retry": "Zkusit znovu",
     "drill": "Procvičovat zde",
     "checkAnswer": "Zkontrolovat",
-    "drillError": "Vaši odpověď se nepodařilo zkontrolovat. Zkuste to prosím znovu v lekci."
+    "drillError": "Vaši odpověď se nepodařilo zkontrolovat. Zkuste to prosím znovu v lekci.",
+    "drillVerb": "Cvičení na časování"
   },
   "conversation": {
     "title": "Konverzace",

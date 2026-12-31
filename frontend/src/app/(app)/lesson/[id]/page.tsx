@@ -27,6 +27,7 @@ import {
   Quote,
   TriangleAlert,
   X,
+  Dumbbell,
 } from 'lucide-react'
 import { apiFetch } from '@/lib/api'
 import { useProgressStore } from '@/store/progress'
@@ -1131,6 +1132,46 @@ function LessonContent() {
             >
               {showLearnDetails ? t('hideDetails') : t('showDetails')}
             </button>
+            {Array.isArray(lesson?.content?.grammar_refs) &&
+              (lesson.content.grammar_refs as string[]).length > 0 && (
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {(lesson.content.grammar_refs as string[]).map((ref) => {
+                    const tense = ref.includes('plus-que-parfait')
+                      ? 'plus_que_parfait'
+                      : ref.includes('futur-anterieur')
+                        ? 'futur_anterieur'
+                        : ref.includes('conditionnel-passe')
+                          ? 'conditionnel_passe'
+                          : ref.includes('subjonctif-passe')
+                            ? 'subjonctif_passe'
+                            : ref.includes('subjonctif')
+                              ? 'subjonctif'
+                              : ref.includes('imperatif')
+                                ? 'imperatif'
+                                : ref.includes('passe-simple')
+                                  ? 'passe_simple'
+                                  : ref.includes('imparfait')
+                                    ? 'imparfait'
+                                    : ref.includes('futur')
+                                      ? 'futur'
+                                      : ref.includes('conditionnel')
+                                        ? 'conditionnel'
+                                        : ref.includes('passe-compose')
+                                          ? 'passe_compose'
+                                          : 'present'
+                    return (
+                      <Link
+                        key={ref}
+                        href={`/conjugation?tense=${tense}`}
+                        className="border-fl-border bg-fl-surface-2 text-fl-muted-1 hover:text-fl-fg inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-semibold"
+                      >
+                        <Dumbbell className="size-3.5 shrink-0" aria-hidden="true" />
+                        {ref.replace(/-/g, ' ')}
+                      </Link>
+                    )
+                  })}
+                </div>
+              )}
             {isScaffoldLevel && nativeLanguageName && (
               <>
             {/* Native explanation */}

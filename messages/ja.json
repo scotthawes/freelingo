@@ -1943,7 +1943,8 @@
     "retry": "もう一度試す",
     "drill": "ここで練習",
     "checkAnswer": "答え合わせ",
-    "drillError": "回答を確認できませんでした。レッスンでもう一度お試しください。"
+    "drillError": "回答を確認できませんでした。レッスンでもう一度お試しください。",
+    "drillVerb": "活用ドリル"
   },
   "conversation": {
     "title": "会話",

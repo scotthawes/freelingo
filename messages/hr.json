@@ -1943,7 +1943,8 @@
     "retry": "Pokušaj ponovno",
     "drill": "Vježbaj ovdje",
     "checkAnswer": "Provjeri",
-    "drillError": "Nije moguće provjeriti tvoj odgovor. Pokušaj ponovno u lekciji."
+    "drillError": "Nije moguće provjeriti tvoj odgovor. Pokušaj ponovno u lekciji.",
+    "drillVerb": "Vježba konjugacije"
   },
   "conversation": {
     "title": "Razgovor",

@@ -1943,7 +1943,8 @@
     "retry": "Try again",
     "drill": "Practise here",
     "checkAnswer": "Check",
-    "drillError": "Could not check your answer. Please try again in the lesson."
+    "drillError": "Could not check your answer. Please try again in the lesson.",
+    "drillVerb": "Conjugation drill"
   },
   "conversation": {
     "title": "Conversation",

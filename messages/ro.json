@@ -1943,7 +1943,8 @@
     "retry": "Încearcă din nou",
     "drill": "Exersează aici",
     "checkAnswer": "Verifică",
-    "drillError": "Nu ți-am putut verifica răspunsul. Încearcă din nou în lecție."
+    "drillError": "Nu ți-am putut verifica răspunsul. Încearcă din nou în lecție.",
+    "drillVerb": "Exercițiu de conjugare"
   },
   "conversation": {
     "title": "Conversație",

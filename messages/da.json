@@ -1943,7 +1943,8 @@
     "retry": "Prøv igen",
     "drill": "Øv her",
     "checkAnswer": "Kontrollér",
-    "drillError": "Kunne ikke kontrollere dit svar. Prøv igen i lektionen."
+    "drillError": "Kunne ikke kontrollere dit svar. Prøv igen i lektionen.",
+    "drillVerb": "Bøjningsøvelse"
   },
   "conversation": {
     "title": "Samtale",

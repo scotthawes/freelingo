@@ -159,6 +159,18 @@ export default function ErrorsPage() {
               {entry.explanation}
             </p>
           )}
+          {entry.exercise_type === 'fill_blank' && (
+            <a
+              href={`/conjugation${(() => {
+                const match = entry.question.match(/\(([^)]+)\)\s*\.?\s*$/)
+                const verb = match?.[1]?.trim()
+                return verb ? `?verb=${encodeURIComponent(verb)}` : ''
+              })()}`}
+              className="fl-btn-secondary fl-btn-compact rounded-full"
+            >
+              {t('drillVerb')}
+            </a>
+          )}
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"

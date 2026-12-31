@@ -1943,7 +1943,8 @@
     "retry": "Försök igen",
     "drill": "Öva här",
     "checkAnswer": "Kontrollera",
-    "drillError": "Kunde inte kontrollera ditt svar. Försök igen i lektionen."
+    "drillError": "Kunde inte kontrollera ditt svar. Försök igen i lektionen.",
+    "drillVerb": "Böjningsövning"
   },
   "conversation": {
     "title": "Samtal",

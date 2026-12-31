@@ -1943,7 +1943,8 @@
     "retry": "再試一次",
     "drill": "在這裡練習",
     "checkAnswer": "檢查",
-    "drillError": "無法檢查你的答案。請在課程中重試。"
+    "drillError": "無法檢查你的答案。請在課程中重試。",
+    "drillVerb": "變位練習"
   },
   "conversation": {
     "title": "對話",

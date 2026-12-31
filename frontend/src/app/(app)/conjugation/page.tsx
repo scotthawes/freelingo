@@ -114,6 +114,7 @@ export default function ConjugationPage() {
   const [failed, setFailed] = useState(false)
   const [phase, setPhase] = useState<Phase>('setup')
   const [focusedTense, setFocusedTense] = useState<Tense | null>(null)
+  const [focusedPerson, setFocusedPerson] = useState<number | null>(null)
   const [focusedVerb, setFocusedVerb] = useState<string | null>(null)
   const SESSION_LENGTH = 10
   const [prompt, setPrompt] = useState<{ infinitive: string; tense: Tense; person: number; negative: boolean } | null>(null)
@@ -149,6 +150,13 @@ export default function ConjugationPage() {
       setFocusedTense(tenseParam as Tense)
     }
     if (verbParam) setFocusedVerb(verbParam)
+    const personParam = params.get('person')
+    if (personParam !== null) {
+      const parsed = Number.parseInt(personParam, 10)
+      if (Number.isInteger(parsed) && parsed >= 0 && parsed <= 5) {
+        setFocusedPerson(parsed)
+      }
+    }
     if (verbParam || tenseParam) setDeepLinked(true)
   }, [])
 
@@ -210,7 +218,11 @@ export default function ConjugationPage() {
           return {
             infinitive: verb.infinitive,
             tense: tenseValue,
-            person: randomItem(allowedPersons(tenseValue)),
+            person:
+              focusedPerson !== null &&
+              allowedPersons(tenseValue).includes(focusedPerson)
+                ? focusedPerson
+                : randomItem(allowedPersons(tenseValue)),
             negative: Math.random() < 0.25,
           }
         }
@@ -221,7 +233,11 @@ export default function ConjugationPage() {
     return {
       infinitive: verb.infinitive,
       tense: tenseValue,
-      person: randomItem(allowedPersons(tenseValue)),
+      person:
+              focusedPerson !== null &&
+              allowedPersons(tenseValue).includes(focusedPerson)
+                ? focusedPerson
+                : randomItem(allowedPersons(tenseValue)),
       negative: Math.random() < 0.25,
     }
   }
@@ -411,6 +427,21 @@ export default function ConjugationPage() {
     ? splitStemEnding(result.expected)
     : ['', '']
 
+  const weakest = [...mastery]
+    .filter((m) => m.total > 0 && m.correct / m.total < 0.8)
+    .sort(
+      (a, b) =>
+        a.correct / a.total - b.correct / b.total || b.total - a.total
+    )
+    .slice(0, 5)
+
+  const focusWeakness = (entry: MasteryEntry) => {
+    setFocusedVerb(entry.infinitive)
+    setFocusedTense(entry.tense as Tense)
+    setFocusedPerson(entry.person)
+    setDeepLinked(true)
+  }
+
   const goalLabel =
     focusedTense || focusedVerb
       ? `${focusedTense ? t(`tense_${focusedTense}`) : t('goalAutoTenses')}${
@@ -451,6 +482,43 @@ export default function ConjugationPage() {
               ? t('goalFocused')
               : t('goalAuto')}
           </p>
+
+          {weakest.length > 0 && (
+            <div>
+              <p className="text-fl-muted-1 mb-2 text-sm font-medium">
+                {t('weakestTitle')}
+              </p>
+              <div className="space-y-2">
+                {weakest.map((entry) => (
+                  <div
+                    key={`${entry.infinitive}-${entry.tense}-${entry.person}`}
+                    className="border-fl-border bg-fl-surface-2 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border px-3 py-2"
+                  >
+                    <span className="text-fl-fg font-semibold">
+                      {verbs?.find((v) => v.infinitive === entry.infinitive)
+                        ?.display ?? entry.infinitive}
+                    </span>
+                    <span className="text-fl-muted-1 text-sm">
+                      {t(`tense_${entry.tense}`)} · {PERSONS[entry.person]}
+                    </span>
+                    <span className="text-fl-error-fg text-sm font-semibold">
+                      {Math.round((entry.correct / entry.total) * 100)}%
+                    </span>
+                    <span className="text-fl-muted-2 w-full text-xs">
+                      {TENSE_RULES[entry.tense as Tense]}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => focusWeakness(entry)}
+                      className="fl-btn-text text-sm"
+                    >
+                      {t('practiceThis')}
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           <button
             type="button"

@@ -873,7 +873,7 @@ function FlashcardsContent({
                     }
                     setFlipped(!flipped)
                   }}
-                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-4 overflow-y-auto p-5 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
+                  className="hover:bg-fl-surface-2 focus-visible:outline-fl-accent animate-in fade-in zoom-in-95 flex min-h-0 w-full flex-1 flex-col items-center justify-center gap-2.5 overflow-hidden p-4 text-center duration-200 motion-reduce:animate-none transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-60 sm:p-8"
                   key={`${cards[current].id}-${flipped}`}
                 >
                   {!flipped ? (
@@ -881,7 +881,7 @@ function FlashcardsContent({
                       as="span"
                       key="front"
                       languageCode={targetLanguageCode}
-                      className={`text-fl-fg max-w-full font-bold [overflow-wrap:anywhere] break-words ${cards[current].word.length <= 12 ? 'text-5xl sm:text-7xl' : cards[current].word.length <= 30 ? 'text-4xl sm:text-6xl' : cards[current].word.length <= 60 ? 'text-3xl sm:text-5xl' : 'text-2xl sm:text-4xl'}`}
+                      className={`text-fl-fg max-w-full font-bold [overflow-wrap:anywhere] break-words ${cards[current].word.length <= 12 ? 'text-4xl sm:text-6xl' : cards[current].word.length <= 30 ? 'text-3xl sm:text-5xl' : cards[current].word.length <= 60 ? 'text-2xl sm:text-4xl' : 'text-xl sm:text-3xl'}`}
                     >
                       {cards[current].word}
                     </TargetLanguageText>
@@ -890,14 +890,14 @@ function FlashcardsContent({
                       {backContent === 'translation' &&
                       cards[current].translation.trim() ? (
                         <span
-                          className={`text-fl-fg-2 max-w-full font-sans leading-relaxed [overflow-wrap:anywhere] break-words ${cards[current].translation.length <= 30 ? 'text-2xl sm:text-3xl' : cards[current].translation.length <= 80 ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl'}`}
+                          className={`text-fl-fg-2 max-w-full font-sans leading-relaxed [overflow-wrap:anywhere] break-words ${cards[current].translation.length <= 30 ? 'text-xl sm:text-3xl' : cards[current].translation.length <= 80 ? 'text-lg sm:text-2xl' : 'text-base sm:text-xl'}`}
                         >
                           {cards[current].translation}
                         </span>
                       ) : (
                         <TargetLanguageText
                           languageCode={targetLanguageCode}
-                          className="text-fl-fg-2 max-w-full text-xl [overflow-wrap:anywhere] break-words"
+                          className="text-fl-fg-2 max-w-full text-lg leading-snug [overflow-wrap:anywhere] break-words sm:text-xl"
                         >
                           {cards[current].definition}
                         </TargetLanguageText>
@@ -915,7 +915,7 @@ function FlashcardsContent({
                         <TargetLanguageText
                           as="span"
                           languageCode={targetLanguageCode}
-                          className="text-fl-muted-1 text-base italic sm:text-lg"
+                          className="text-fl-muted-1 text-sm italic sm:text-base"
                         >
                           {cards[current].example_sentence}
                         </TargetLanguageText>

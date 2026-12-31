@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import { redirect } from 'next/navigation'
 import { cookies } from 'next/headers'
 import { getLocale, getTranslations } from 'next-intl/server'
 import type { Metadata } from 'next'
@@ -65,6 +66,8 @@ const jsonLd = {
 export default async function Home() {
   const cookieStore = await cookies()
   const hasSession = cookieStore.has('refresh_token')
+  // Returning users land in the app, not the marketing starter page.
+  if (hasSession) redirect('/dashboard')
   const t = await getTranslations('landing')
   const tCommon = await getTranslations('common')
   const tGames = await getTranslations('games')

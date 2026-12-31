@@ -54,6 +54,31 @@ export default function FlashcardsPage() {
   )
 }
 
+function makeReviewId(): string {
+  // crypto.randomUUID is unavailable in insecure (plain-http LAN) contexts;
+  // getRandomValues is not gated the same way. Fall back to Math.random.
+  try {
+    if (typeof crypto !== 'undefined' && 'randomUUID' in crypto) {
+      return crypto.randomUUID()
+    }
+    if (typeof crypto !== 'undefined' && 'getRandomValues' in crypto) {
+      const bytes = new Uint8Array(16)
+      crypto.getRandomValues(bytes)
+      bytes[6] = (bytes[6] & 0x0f) | 0x40
+      bytes[8] = (bytes[8] & 0x3f) | 0x80
+      const hex = [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('')
+      return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`
+    }
+  } catch {
+    // fall through to the Math.random version below
+  }
+  const randomHex = (n: number) =>
+    Array.from({ length: n }, () =>
+      Math.floor(Math.random() * 16).toString(16)
+    ).join('')
+  return `${randomHex(8)}-${randomHex(4)}-4${randomHex(3)}-${randomHex(4)}-${randomHex(12)}`
+}
+
 function FlashcardsContent({
   targetLanguageCode,
 }: {
@@ -192,7 +217,7 @@ function FlashcardsContent({
       cardId: card.id,
       word: card.word,
       quality,
-      reviewId: crypto.randomUUID(),
+      reviewId: makeReviewId(),
     }
     reviewAttempt.current = attempt
     setReviewCanRefresh(false)
@@ -795,6 +820,34 @@ function FlashcardsContent({
           )}
         </div>
 
+          {reviewError && (
+            <div className="flex flex-wrap items-center gap-3 text-sm">
+              <p role="alert" className="text-fl-error-fg">
+                {tCommon('errorMessage')} {t('reviewRetryHint')}
+              </p>
+              <button
+                className="fl-btn-text"
+                disabled={reviewing || managing || recording || generating}
+                onClick={() =>
+                  void reviewCard(reviewAttempt.current?.quality ?? 4)
+                }
+              >
+                {t('retryReview')}
+              </button>
+              {reviewCanRefresh && (
+                <button
+                  className="fl-btn-text"
+                  disabled={reviewing}
+                  onClick={() => {
+                    reviewAttempt.current = null
+                    void loadDue()
+                  }}
+                >
+                  {t('refresh')}
+                </button>
+              )}
+            </div>
+          )}
           {/* ── Standard mode ── */}
           {!speakingMode && (
             <>
@@ -943,34 +996,6 @@ function FlashcardsContent({
             />
           )}
 
-          {reviewError && (
-            <div className="flex flex-wrap items-center gap-3 text-sm">
-              <p role="alert" className="text-fl-error-fg">
-                {tCommon('errorMessage')} {t('reviewRetryHint')}
-              </p>
-              <button
-                className="fl-btn-text"
-                disabled={reviewing || managing || recording || generating}
-                onClick={() =>
-                  void reviewCard(reviewAttempt.current?.quality ?? 4)
-                }
-              >
-                {t('retryReview')}
-              </button>
-              {reviewCanRefresh && (
-                <button
-                  className="fl-btn-text"
-                  disabled={reviewing}
-                  onClick={() => {
-                    reviewAttempt.current = null
-                    void loadDue()
-                  }}
-                >
-                  {t('refresh')}
-                </button>
-              )}
-            </div>
-          )}
         </div>
       )}
     </div>

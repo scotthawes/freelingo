@@ -65,8 +65,6 @@ function FlashcardsContent({
   const [cards, setCards] = useState<Flashcard[]>([])
   const [dueCards, setDueCards] = useState<Flashcard[]>([])
   const [stage, setStage] = useState<'setup' | 'review' | 'summary'>('setup')
-  const [sessionSize, setSessionSize] = useState('10')
-  const [scope, setScope] = useState<'all' | 'new' | 'grammar'>('all')
   const [sessionTotal, setSessionTotal] = useState(0)
   const [completed, setCompleted] = useState<ReviewResult[]>([])
   const [removed, setRemoved] = useState(0)
@@ -230,20 +228,9 @@ function FlashcardsContent({
     }
   }
 
-  const scopedDue = dueCards.filter((card) =>
-    scope === 'all'
-      ? true
-      : scope === 'new'
-        ? isNewCard(card)
-        : card.source === 'grammar_error'
-  )
-
   function startSession() {
-    if (!isCurrent() || generatingRef.current || !scopedDue.length) return
-    const selected = scopedDue.slice(
-      0,
-      sessionSize === 'all' ? scopedDue.length : Number(sessionSize)
-    )
+    if (!isCurrent() || generatingRef.current || !dueCards.length) return
+    const selected = dueCards
     setCards(selected)
     setSessionTotal(selected.length)
     setCurrent(0)
@@ -533,80 +520,14 @@ function FlashcardsContent({
             </div>
             <div className="bg-fl-accent/10 text-fl-accent min-w-24 px-4 py-3 text-center rounded-xl">
               <p className="text-4xl font-bold tabular-nums">
-                {scopedDue.length}
+                {dueCards.length}
               </p>
               <p className="mt-1 text-sm">{t('due')}</p>
             </div>
           </div>
 
-          <fieldset disabled={generating}>
-            <legend className="text-fl-muted-1 mb-2 text-sm font-medium">
-              {t('sessionScope')}
-            </legend>
-            <div className="grid grid-cols-3 gap-2">
-              {(
-                [
-                  ['all', dueCards.length],
-                  ['new', dueCards.filter(isNewCard).length],
-                  [
-                    'grammar',
-                    dueCards.filter((c) => c.source === 'grammar_error').length,
-                  ],
-                ] as const
-              ).map(([value, count]) => (
-                <label key={value}>
-                  <input
-                    type="radio"
-                    name="flashcard-scope"
-                    value={value}
-                    checked={scope === value}
-                    onChange={() => setScope(value)}
-                    className="peer sr-only"
-                  />
-                  <span className="border-fl-border text-fl-muted-1 peer-checked:border-fl-accent peer-checked:bg-fl-accent/10 peer-checked:text-fl-fg peer-focus-visible:outline-fl-accent hover:bg-fl-surface-2 flex min-h-12 cursor-pointer flex-col items-center justify-center border rounded-xl px-2 py-2 text-center text-sm font-medium transition-colors peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2">
-                    {t(
-                      value === 'all'
-                        ? 'sessionScopeAll'
-                        : value === 'new'
-                          ? 'sessionScopeNew'
-                          : 'sessionScopeGrammar'
-                    )}
-                    <span className="text-xs tabular-nums opacity-70">{count}</span>
-                  </span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-
-          <fieldset disabled={generating}>
-            <legend className="text-fl-muted-1 mb-2 text-sm font-medium">
-              {t('sessionSize')}
-            </legend>
-            <div className="grid grid-cols-4 gap-2">
-              {['5', '10', '20', 'all'].map((size) => (
-                <label key={size}>
-                  <input
-                    type="radio"
-                    name="flashcard-session-size"
-                    value={size}
-                    checked={sessionSize === size}
-                    onChange={(event) => setSessionSize(event.target.value)}
-                    className="peer sr-only"
-                  />
-                  <span className="border-fl-border text-fl-muted-1 peer-checked:border-fl-accent peer-checked:bg-fl-accent/10 peer-checked:text-fl-fg peer-focus-visible:outline-fl-accent hover:bg-fl-surface-2 flex min-h-12 cursor-pointer items-center justify-center border rounded-xl px-2 py-2 text-center text-sm font-medium transition-colors peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2">
-                    {size === 'all' ? t('sessionAll') : size}
-                  </span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-
-          {scopedDue.length === 0 && (
-            <p className="text-fl-muted-1 text-sm">{t('sessionScopeEmpty')}</p>
-          )}
-
           <button
-            disabled={generating || scopedDue.length === 0}
+            disabled={generating}
             onClick={startSession}
             className="fl-btn-primary min-h-14 w-full rounded-full text-base disabled:opacity-50"
           >

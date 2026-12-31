@@ -998,73 +998,74 @@ async def answer_exercise(
             exercise.score = 0.5
             exercise.feedback = _answer_feedback(feedback_language, "free_write_unavailable")
     elif exercise.exercise_type == "fill_blank":
-        try:
-            eval_result = await evaluate_fill_blank(
-                cefr_level=lesson.cefr_level,
-                question=exercise.question,
-                correct_answer=exercise.correct_answer,
-                student_answer=data.answer,
-                target_language=target_language,
-                native_language=feedback_language,
-            )
-            exercise.score = eval_result.score
-            exercise.feedback = eval_result.feedback
-        except LLMTimeoutError, LLMUnavailableError, LLMError:
-            # Fallback: normalised string comparison
-            # NFC also maps the Greek question mark (U+037E) to a semicolon.
-            endings = ".,!?;" if target_language == "el-GR" else ".,!?"
-            ua = unicodedata.normalize("NFC", data.answer).strip().lower().rstrip(endings)
-            ca = (
-                unicodedata.normalize("NFC", exercise.correct_answer)
-                .strip()
-                .lower()
-                .rstrip(endings)
-            )
-            alternatives = [a.strip() for a in ca.split("/")]
-            is_correct = ua == ca or ua in alternatives
-            exercise.score = 1.0 if is_correct else 0.0
-            exercise.feedback = (
-                _answer_feedback(feedback_language, "correct")
-                if is_correct
-                else _answer_feedback(
+        # Deterministic first: exact normalised match needs no model (instant,
+        # free, works offline). The LLM only rescues near-misses (leniency for
+        # spelling variants) when the deterministic check fails.
+        # NFC also maps the Greek question mark (U+037E) to a semicolon.
+        endings = ".,!?;" if target_language == "el-GR" else ".,!?"
+        ua = unicodedata.normalize("NFC", data.answer).strip().lower().rstrip(endings)
+        ca = (
+            unicodedata.normalize("NFC", exercise.correct_answer)
+            .strip()
+            .lower()
+            .rstrip(endings)
+        )
+        alternatives = [a.strip() for a in ca.split("/")]
+        if ua == ca or ua in alternatives:
+            exercise.score = 1.0
+            exercise.feedback = _answer_feedback(feedback_language, "correct")
+        else:
+            try:
+                eval_result = await evaluate_fill_blank(
+                    cefr_level=lesson.cefr_level,
+                    question=exercise.question,
+                    correct_answer=exercise.correct_answer,
+                    student_answer=data.answer,
+                    target_language=target_language,
+                    native_language=feedback_language,
+                )
+                exercise.score = eval_result.score
+                exercise.feedback = eval_result.feedback
+            except LLMTimeoutError, LLMUnavailableError, LLMError:
+                exercise.score = 0.0
+                exercise.feedback = _answer_feedback(
                     feedback_language,
                     "correct_answer",
                     answer=exercise.correct_answer,
                 )
-            )
     elif exercise.exercise_type == "pronunciation":
         transcription = data.answer
-        try:
-            eval_result = await evaluate_pronunciation(
-                cefr_level=lesson.cefr_level,
-                target=exercise.correct_answer,
-                transcription=transcription,
-                target_language=target_language,
-                native_language=feedback_language,
-            )
-            exercise.score = eval_result.score
-            exercise.feedback = eval_result.feedback
-        except LLMTimeoutError, LLMUnavailableError, LLMError:
-            # Fallback: normalised comparison stripping punctuation
-            target = unicodedata.normalize("NFC", exercise.correct_answer)
-            answer = unicodedata.normalize("NFC", transcription)
-            norm_target = re.sub(r"[^\w\s]", "", target).strip().lower()
-            norm_answer = re.sub(r"[^\w\s]", "", answer).strip().lower()
-            is_close = (
-                norm_target == norm_answer
-                or norm_target in norm_answer
-                or norm_answer in norm_target
-            )
-            exercise.score = 1.0 if is_close else 0.0
-            exercise.feedback = (
-                _answer_feedback(feedback_language, "good_pronunciation")
-                if is_close
-                else _answer_feedback(
+        # Deterministic first (normalised comparison); LLM only for near-misses
+        # where STT transcription noise may hide a correct attempt.
+        target_norm = unicodedata.normalize("NFC", exercise.correct_answer)
+        answer_norm = unicodedata.normalize("NFC", transcription)
+        norm_target = re.sub(r"[^\w\s]", "", target_norm).strip().lower()
+        norm_answer = re.sub(r"[^\w\s]", "", answer_norm).strip().lower()
+        if (
+            norm_target == norm_answer
+            or norm_target in norm_answer
+            or norm_answer in norm_target
+        ):
+            exercise.score = 1.0
+            exercise.feedback = _answer_feedback(feedback_language, "good_pronunciation")
+        else:
+            try:
+                eval_result = await evaluate_pronunciation(
+                    cefr_level=lesson.cefr_level,
+                    target=exercise.correct_answer,
+                    transcription=transcription,
+                    target_language=target_language,
+                    native_language=feedback_language,
+                )
+                exercise.score = eval_result.score
+                exercise.feedback = eval_result.feedback
+            except LLMTimeoutError, LLMUnavailableError, LLMError:
+                exercise.score = 0.0
+                exercise.feedback = _answer_feedback(
                     feedback_language,
                     "target_phrase",
                     answer=exercise.correct_answer,
                 )
-            )
     elif exercise.exercise_type == "multiple_choice":
         user_ans = data.answer.strip().lower()
         correct_ans = exercise.correct_answer.strip().lower()

@@ -933,7 +933,7 @@ function FlashcardsContent({
                 </button>
               </div>
               {flipped && (
-                <div className="relative z-10 mx-2 grid grid-cols-4 sm:mx-8">
+                <div className="relative z-10 mx-2 hidden grid-cols-4 max-sm:grid sm:mx-8">
               <button
                 type="button"
                 aria-label={t('again')}

@@ -983,6 +983,36 @@ function FlashcardsContent({
               </div>
               </div>
 
+              {flipped && (
+                <div className="mx-auto hidden w-full max-w-3xl sm:block">
+                  <div
+                    role="group"
+                    aria-label={t('ratingTitle')}
+                    className="border-fl-border flex overflow-hidden rounded-full border shadow-sm"
+                  >
+                    {[
+                      { key: 'again', q: 0, label: '1', classes: 'bg-red-500 text-white hover:bg-red-400' },
+                      { key: 'hard', q: 3, label: '2', classes: 'bg-amber-400 text-black hover:bg-amber-300' },
+                      { key: 'good', q: 4, label: '3', classes: 'bg-green-500 text-white hover:bg-green-400' },
+                      { key: 'easy', q: 5, label: '4', classes: 'bg-fl-accent text-fl-accent-fg hover:opacity-90' },
+                    ].map(({ key, q, label, classes }) => (
+                      <button
+                        key={key}
+                        type="button"
+                        disabled={reviewing || reviewError || managing || generating}
+                        onClick={() => void reviewCard(q)}
+                        className={`${classes} flex flex-1 items-center justify-center gap-2 py-3 text-sm font-semibold transition-colors disabled:opacity-40`}
+                      >
+                        <kbd className="rounded border border-current px-1.5 py-0.5 text-[10px] leading-none opacity-80">
+                          {label}
+                        </kbd>
+                        {t(key)}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
             </>
           )}
 

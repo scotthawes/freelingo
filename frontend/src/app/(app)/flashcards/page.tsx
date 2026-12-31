@@ -326,6 +326,8 @@ function FlashcardsContent({
 
   return (
     <div className="mx-auto flex h-full min-h-0 max-w-4xl flex-col gap-6 overflow-hidden px-4 py-6 font-sans sm:p-6">
+      {stage !== 'review' && (
+        <>
       {/* Header */}
       <div className="flex shrink-0 flex-wrap items-end justify-between gap-4">
         <div>
@@ -396,6 +398,8 @@ function FlashcardsContent({
         </div>
       </div>
 
+        </>
+      )}
       {generationResult && (
         <div
           role="status"

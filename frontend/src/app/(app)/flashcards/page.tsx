@@ -374,13 +374,7 @@ function FlashcardsContent({
             </p>
           )}
           <button
-            disabled={
-              stage === 'review' ||
-              reviewing ||
-              managing ||
-              recording ||
-              generating
-            }
+            disabled={reviewing || managing || recording || generating}
             onClick={() => {
               setShowGenerate(!showGenerate)
             }}

@@ -980,7 +980,6 @@ function FlashcardsContent({
                     {flipped ? t('tapToHide') : t('tapToReveal')}
                   </span>
                 </button>
-                )}
               </div>
               </div>
 

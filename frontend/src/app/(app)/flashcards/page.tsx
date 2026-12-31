@@ -6,7 +6,6 @@ import { useTranslations } from 'next-intl'
 import {
   BookOpen,
   Check,
-  ChevronDown,
   Clock,
   Layers,
   Mic,
@@ -29,7 +28,6 @@ import {
   FlashcardError,
   useFlashcardScope,
 } from '@/components/flashcards/FlashcardBoundary'
-import { FlashcardActions } from '@/components/flashcards/FlashcardActions'
 import { PremiumResultOffer } from '@/components/billing/PremiumResultOffer'
 import {
   BackPreference,
@@ -109,7 +107,7 @@ function FlashcardsContent({
   const [reviewError, setReviewError] = useState(false)
   const [managing, setManaging] = useState(false)
   const [recording, setRecording] = useState(false)
-  const preference = useBackPreference(stage === 'review')
+  const preference = useBackPreference(true)
   const backContent = preference.value
   const generatingRef = useRef(false)
 
@@ -607,6 +605,53 @@ function FlashcardsContent({
               ))}
             </div>
           </fieldset>
+                    <div className="border-fl-border bg-fl-surface flex shrink-0 flex-wrap items-end justify-between gap-2 border px-3 py-2">
+                      {/* Mode toggle */}
+                      <div
+                        role="group"
+                        aria-label={t('reviewMode')}
+                        className="border-fl-border flex max-w-full flex-wrap gap-1 border p-1"
+                      >
+                        <button
+                          aria-pressed={!speakingMode}
+                          disabled={
+                            reviewing ||
+                            reviewError ||
+                            managing ||
+                            recording ||
+                            generating
+                          }
+                          onClick={() => {
+                            setSpeakingMode(false)
+                            setFlipped(false)
+                          }}
+                          className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+                        >
+                          <BookOpen className="size-4 shrink-0" aria-hidden="true" />
+                          <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
+                        </button>
+                        <button
+                          aria-pressed={speakingMode}
+                          disabled={
+                            reviewing ||
+                            reviewError ||
+                            managing ||
+                            recording ||
+                            generating
+                          }
+                          onClick={() => {
+                            setSpeakingMode(true)
+                            setFlipped(false)
+                          }}
+                          className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
+                        >
+                          <Mic className="size-4 shrink-0" aria-hidden="true" />
+                          <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
+                        </button>
+                      </div>
+                      {!speakingMode && <BackPreference preference={preference} />}
+                    </div>
+
           <button
             disabled={generating}
             onClick={startSession}
@@ -729,9 +774,10 @@ function FlashcardsContent({
                   generating
                 }
                 onClick={() => setStage('summary')}
-                className="fl-btn-text"
+                aria-label={t('sessionFinish')}
+                className="fl-btn-icon shrink-0"
               >
-                {t('sessionFinish')}
+                <X className="size-5" aria-hidden="true" />
               </button>
             </div>
             <div
@@ -750,53 +796,6 @@ function FlashcardsContent({
               />
             </div>
           </div>
-          <div className="border-fl-border bg-fl-surface flex shrink-0 flex-wrap items-end justify-between gap-2 border px-3 py-2">
-            {/* Mode toggle */}
-            <div
-              role="group"
-              aria-label={t('reviewMode')}
-              className="border-fl-border flex max-w-full flex-wrap gap-1 border p-1"
-            >
-              <button
-                aria-pressed={!speakingMode}
-                disabled={
-                  reviewing ||
-                  reviewError ||
-                  managing ||
-                  recording ||
-                  generating
-                }
-                onClick={() => {
-                  setSpeakingMode(false)
-                  setFlipped(false)
-                }}
-                className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-              >
-                <BookOpen className="size-4 shrink-0" aria-hidden="true" />
-                <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
-              </button>
-              <button
-                aria-pressed={speakingMode}
-                disabled={
-                  reviewing ||
-                  reviewError ||
-                  managing ||
-                  recording ||
-                  generating
-                }
-                onClick={() => {
-                  setSpeakingMode(true)
-                  setFlipped(false)
-                }}
-                className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
-              >
-                <Mic className="size-4 shrink-0" aria-hidden="true" />
-                <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
-              </button>
-            </div>
-            {!speakingMode && <BackPreference preference={preference} />}
-          </div>
-
           {/* ── Standard mode ── */}
           {!speakingMode && (
             <>
@@ -1068,60 +1067,6 @@ function FlashcardsContent({
               )}
             </div>
           )}
-          <div className="border-fl-border bg-fl-surface shrink-0 space-y-2 border p-3">
-            <FlashcardActions
-              key={cards[current].id}
-              card={cards[current]}
-              disabled={reviewing || reviewError || recording || generating}
-              onInteractionChange={setManaging}
-              onUpdate={(updated) => {
-                if (updated.is_suspended) removeCurrent(false)
-                else
-                  setCards((items) =>
-                    items.map((item) =>
-                      item.id === updated.id ? updated : item
-                    )
-                  )
-                setDueCards((items) =>
-                  items.map((item) => (item.id === updated.id ? updated : item))
-                )
-              }}
-              onDelete={() => removeCurrent(true)}
-            />
-            <p className="text-fl-muted-2 hidden text-sm leading-relaxed sm:block">
-              {t('suspendHint')}
-            </p>
-          </div>
-
-          <details className="border-fl-border bg-fl-surface group border">
-            <summary className="text-fl-muted-1 focus-visible:outline-fl-accent flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
-              {t('reviewDetails')}
-              <ChevronDown
-                className="size-4 shrink-0 group-open:rotate-180"
-                aria-hidden="true"
-              />
-            </summary>
-            <dl className="border-fl-border grid grid-cols-3 gap-3 border-t p-4 text-sm">
-              <div>
-                <dt className="text-fl-muted-2 font-code">EF</dt>
-                <dd className="text-fl-fg font-code mt-1 tabular-nums">
-                  {cards[current].ease_factor.toFixed(2)}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-fl-muted-2">{t('interval')}</dt>
-                <dd className="text-fl-fg font-code mt-1 tabular-nums">
-                  {cards[current].interval}d
-                </dd>
-              </div>
-              <div>
-                <dt className="text-fl-muted-2">{t('repetitions')}</dt>
-                <dd className="text-fl-fg font-code mt-1 tabular-nums">
-                  {cards[current].repetitions}
-                </dd>
-              </div>
-            </dl>
-          </details>
         </div>
       )}
     </div>

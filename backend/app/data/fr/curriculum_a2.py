@@ -19,7 +19,7 @@ A2_UNITS: list[CurriculumUnit] = [
             "passe-compose-vs-imparfait",
         ],
         vocabulary_set_ids=["voyages_fr_a2", "experiences_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Forme le passé composé avec avoir + participe passé pour la majorité des verbes",
             "Utilise être avec aller, venir, arriver, partir, naître, mourir et les emplois intransitifs courants de monter, descendre ou sortir; distingue Elle est sortie de Elle a sorti le chien",
@@ -41,7 +41,7 @@ A2_UNITS: list[CurriculumUnit] = [
             "description-passee",
         ],
         vocabulary_set_ids=["enfance_fr_a2", "souvenirs_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Conjugue l'imparfait pour tous les verbes sur le radical de la première personne du pluriel au présent (nous parlons → je parlais)",
             "Utilise l'imparfait pour les descriptions, les habitudes passées et les actions en cours interrompues",
@@ -59,7 +59,7 @@ A2_UNITS: list[CurriculumUnit] = [
         title="Les pronoms compléments",
         grammar_points=["pronoms-cod", "pronoms-coi", "pronoms-y-en", "ordre-pronoms"],
         vocabulary_set_ids=["achats_fr_a2", "cadeaux_fr_a2", "argent_prix_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Remplace les compléments d'objet direct par le/la/l'/les : Tu vois le film ? Oui, je le vois",
             "Utilise les pronoms d'objet indirect lui/leur : Je lui parle, Je leur donne le livre",
@@ -77,7 +77,7 @@ A2_UNITS: list[CurriculumUnit] = [
         title="Comparaisons et superlatifs",
         grammar_points=["comparatifs", "superlatifs", "meilleur-mieux"],
         vocabulary_set_ids=["villes_fr_a2", "culture_fr_a2", "animaux_nature_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Compare avec plus/moins/aussi + adjectif/adverbe + que : Paris est plus grand que Lyon",
             "Forme le superlatif avec le/la/les + plus/moins + adjectif + de : C'est la plus belle ville de France",
@@ -100,7 +100,7 @@ A2_UNITS: list[CurriculumUnit] = [
             "imperatif-irregulier",
         ],
         vocabulary_set_ids=["sante_fr_a2", "conseils_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Forme l'impératif affirmatif à la 2e personne du singulier et aux 1re et 2e personnes du pluriel en utilisant le présent sans le pronom sujet",
             "Maîtrise les quatre verbes irréguliers à l'impératif : être (sois/soyons/soyez), avoir (aie/ayons/ayez), savoir (sache/sachons/sachez), vouloir (veuille/veuillons/veuillez)",
@@ -126,7 +126,7 @@ A2_UNITS: list[CurriculumUnit] = [
             "futur-anterieur",
         ],
         vocabulary_set_ids=["travail_fr_a2", "projets_fr_a2", "connecteurs_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Forme le futur simple sur le radical du futur et ajoute -ai, -as, -a, -ons, -ez, -ont; supprime le e final des infinitifs en -re: prendre → prendrai",
             "Maîtrise les radicaux irréguliers du futur : être (ser-), avoir (aur-), aller (ir-), faire (fer-), pouvoir (pourr-), vouloir (voudr-), venir (viendr-), voir (verr-), savoir (saur-)",
@@ -153,7 +153,7 @@ A2_UNITS: list[CurriculumUnit] = [
             "subjonctif-passe",
         ],
         vocabulary_set_ids=["histoires_fr_a2", "anecdotes_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Enchaîne des événements avec des marqueurs de séquence : d'abord, ensuite, puis, après, plus tard, alors, finalement, à la fin",
             "Utilise les pronoms relatifs simples qui (sujet) et que (objet) pour enrichir les phrases : le livre que j'ai lu, la personne qui parle",
@@ -183,7 +183,7 @@ A2_UNITS: list[CurriculumUnit] = [
             "relatifs-simples",
         ],
         vocabulary_set_ids=["revision_fr_a2"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Gère des situations sociales courantes (achats, rendez-vous, indications) avec un usage approprié des temps verbaux",
             "Utilise avec précision les pronoms compléments et les formes de l'impératif dans des échanges fonctionnels brefs",

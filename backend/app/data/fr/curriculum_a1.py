@@ -23,7 +23,7 @@ A1_UNITS: list[CurriculumUnit] = [
             "salutations_fr_a1",
             "presentations_fr_a1",
         ],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Se présente en utilisant être et avoir : nom, âge, nationalité (Je m'appelle Marie, j'ai 25 ans, je suis française)",
             "Salue et prend congé avec le registre approprié : bonjour, bonsoir, salut, au revoir, à bientôt",
@@ -41,7 +41,7 @@ A1_UNITS: list[CurriculumUnit] = [
         title="Nationalités et professions",
         grammar_points=["genre-noms", "articles-indefinis", "cest-il-est"],
         vocabulary_set_ids=["nationalites_fr_a1", "professions_fr_a1"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Exprime la nationalité et la profession avec être, avec la forme masculine/féminine correcte : je suis anglais/anglaise, je suis médecin",
             "Applique l'accord en genre entre le nom et l'adjectif : un professeur français, une étudiante anglaise",
@@ -69,7 +69,7 @@ A1_UNITS: list[CurriculumUnit] = [
             "corps_fr_a1",
             "vetements_fr_a1",
         ],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Nomme les membres de la famille et utilise avoir pour l'âge et les relations : J'ai deux frères, Ma mère a 50 ans",
             "Utilise correctement les possessifs mon/ton/son/notre/votre/leur avec les noms au singulier et au pluriel",
@@ -94,7 +94,7 @@ A1_UNITS: list[CurriculumUnit] = [
             "participes-passes",
         ],
         vocabulary_set_ids=["routine_fr_a1", "heures_fr_a1"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Conjugue les verbes réguliers en -ER au présent pour toutes les personnes (parler, habiter, travailler, aimer)",
             "Conjugue finir et les verbes fréquents faire, prendre, venir et boire au présent pour parler de ses activités quotidiennes",
@@ -116,7 +116,7 @@ A1_UNITS: list[CurriculumUnit] = [
         title="Goûts et préférences",
         grammar_points=["aimer-detester", "articles-partitifs", "negation-simple"],
         vocabulary_set_ids=["nourriture_fr_a1", "loisirs_fr_a1"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Exprime ses goûts avec aimer, adorer, détester, préférer + nom ou infinitif : J'aime le cinéma, Je déteste faire la cuisine",
             "Utilise les articles partitifs du/de la/des avec les aliments et boissons : je mange du pain, je bois de l'eau",
@@ -134,7 +134,7 @@ A1_UNITS: list[CurriculumUnit] = [
         title="Lieux et directions",
         grammar_points=["il-y-a", "prepositions-lieu", "aller-a-chez"],
         vocabulary_set_ids=["lieux_fr_a1", "directions_fr_a1", "maison_fr_a1"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Utilise il y a pour exprimer l'existence : Il y a une boulangerie près d'ici",
             "Localise des lieux avec : à côté de, en face de, près de, loin de, entre, dans, sur, sous, devant, derrière",
@@ -160,7 +160,7 @@ A1_UNITS: list[CurriculumUnit] = [
             "conditionnel-present",
         ],
         vocabulary_set_ids=["transport_fr_a1", "meteo_fr_a1", "dates_fr_a1"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Forme correctement le futur proche avec aller + infinitif pour exprimer des projets : Je vais étudier lundi, Qu'est-ce que tu vas faire demain ?",
             "Utilise vouloir + infinitif pour les souhaits, pouvoir pour la capacité ou permission, devoir pour l'obligation",
@@ -198,7 +198,7 @@ A1_UNITS: list[CurriculumUnit] = [
             "futur-simple",
         ],
         vocabulary_set_ids=["revision_fr_a1"],
-        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "review"],
+        lesson_types=["grammar", "vocabulary", "listening", "reading", "writing", "speaking", "review"],
         competency_checklist=[
             "Maintient un échange oral ou écrit simple sur des sujets familiers sans blocages majeurs",
             "Distingue en contexte les usages principaux de être (identité, profession, nationalité, description) et avoir (âge, possession)",

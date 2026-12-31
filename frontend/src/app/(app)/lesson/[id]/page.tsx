@@ -14,6 +14,7 @@ import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
 import {
   BookMarked,
+  BookOpen,
   Check,
   ChevronLeft,
   ChevronRight,
@@ -486,6 +487,10 @@ function LessonContent() {
     useState(false)
   const [nativeExplanationError, setNativeExplanationError] = useState(false)
   const [nativeExplanationOpen, setNativeExplanationOpen] = useState(false)
+  const [lessonStep, setLessonStep] = useState(0)
+  useEffect(() => {
+    setLessonStep(0)
+  }, [id])
   const [
     loadingExerciseNativeExplanationId,
     setLoadingExerciseNativeExplanationId,
@@ -997,6 +1002,7 @@ function LessonContent() {
   ]
   const isScaffoldLevel =
     lesson?.cefr_level === 'A1' || lesson?.cefr_level === 'A2'
+  const showStep = (step: number) => isReview || lessonStep === step
   const lessonTextCombined = [
     String(
       (lesson?.content?.explanation as Record<string, unknown> | undefined)
@@ -1021,6 +1027,35 @@ function LessonContent() {
   return (
     <>
       <div className="mx-auto max-w-4xl space-y-4 p-6">
+        {!isReview && (
+          <div
+            role="tablist"
+            aria-label={t('label')}
+            className="border-fl-border bg-fl-surface flex rounded-xl border p-1"
+          >
+            {[
+              { step: 0, label: t('label'), Icon: BookOpen },
+              { step: 1, label: t('exercise'), Icon: ListChecks },
+              { step: 2, label: t('vocabulary'), Icon: Languages },
+            ].map(({ step, label, Icon }) => (
+              <button
+                key={step}
+                role="tab"
+                aria-selected={lessonStep === step}
+                onClick={() => setLessonStep(step)}
+                className={cn(
+                  'flex flex-1 items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-sm font-semibold transition-colors motion-reduce:transition-none',
+                  lessonStep === step
+                    ? 'bg-fl-accent text-fl-accent-fg'
+                    : 'text-fl-muted-1 hover:text-fl-fg'
+                )}
+              >
+                <Icon className="h-4 w-4" aria-hidden="true" />
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
         {!isReview && <FreemiumQuotaBanner feature="lessons" />}
         {isReview && lesson && (
           <LessonVoicePracticeButton
@@ -1030,6 +1065,7 @@ function LessonContent() {
           />
         )}
         {/* Lesson header */}
+        {showStep(0) && (
         <div className="border-fl-border bg-fl-surface rounded-xl border shadow-sm">
           <div className="border-fl-border flex items-center justify-between border-b px-6 py-4">
             <div className="flex items-center gap-2">
@@ -1563,8 +1599,9 @@ function LessonContent() {
           </div>
         </div>
 
+        )}
         {/* Exercise */}
-        {exercise && (
+        {showStep(1) && exercise && (
           <div className="border-fl-border bg-fl-surface rounded-xl border shadow-sm">
             <div className="border-fl-border flex flex-wrap items-center justify-between gap-3 border-b px-6 py-4">
               <div className="flex items-center gap-2">
@@ -2100,6 +2137,8 @@ function LessonContent() {
           </div>
         )}
 
+        {showStep(2) && (
+          <>
         {/* Vocabulary */}
         {(() => {
           const vocabItems = (lesson?.content?.vocabulary ??
@@ -2211,6 +2250,39 @@ function LessonContent() {
             </div>
           )
         })()}
+          </>
+        )}
+        {!isReview && (
+          <div className="flex items-center justify-between">
+            <button
+              type="button"
+              onClick={() => setLessonStep((value) => Math.max(value - 1, 0))}
+              disabled={lessonStep === 0}
+              className="fl-btn-secondary rounded-full disabled:opacity-40"
+            >
+              {tCommon('back')}
+            </button>
+            <div className="flex gap-1.5">
+              {[0, 1, 2].map((step) => (
+                <span
+                  key={step}
+                  className={cn(
+                    'h-2.5 rounded-full transition-all motion-reduce:transition-none',
+                    lessonStep === step ? 'bg-fl-accent w-6' : 'bg-fl-border-2 w-2.5'
+                  )}
+                />
+              ))}
+            </div>
+            <button
+              type="button"
+              onClick={() => setLessonStep((value) => Math.min(value + 1, 2))}
+              disabled={lessonStep === 2}
+              className="fl-btn-brand rounded-full disabled:opacity-40"
+            >
+              {tCommon('next')}
+            </button>
+          </div>
+        )}
       </div>
 
       <ConfirmDialog

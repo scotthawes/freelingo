@@ -881,7 +881,7 @@ function FlashcardsContent({
                       as="span"
                       key="front"
                       languageCode={targetLanguageCode}
-                      className="text-fl-fg max-w-full text-4xl font-bold [overflow-wrap:anywhere] break-words sm:text-6xl lg:text-7xl"
+                      className={`text-fl-fg max-w-full font-bold [overflow-wrap:anywhere] break-words ${cards[current].word.length <= 12 ? 'text-5xl sm:text-7xl' : cards[current].word.length <= 30 ? 'text-4xl sm:text-6xl' : cards[current].word.length <= 60 ? 'text-3xl sm:text-5xl' : 'text-2xl sm:text-4xl'}`}
                     >
                       {cards[current].word}
                     </TargetLanguageText>
@@ -889,7 +889,9 @@ function FlashcardsContent({
                     <>
                       {backContent === 'translation' &&
                       cards[current].translation.trim() ? (
-                        <span className="text-fl-fg-2 max-w-full font-sans text-2xl leading-relaxed [overflow-wrap:anywhere] break-words sm:text-3xl">
+                        <span
+                          className={`text-fl-fg-2 max-w-full font-sans leading-relaxed [overflow-wrap:anywhere] break-words ${cards[current].translation.length <= 30 ? 'text-2xl sm:text-3xl' : cards[current].translation.length <= 80 ? 'text-xl sm:text-2xl' : 'text-lg sm:text-xl'}`}
+                        >
                           {cards[current].translation}
                         </span>
                       ) : (

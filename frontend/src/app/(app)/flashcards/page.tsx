@@ -14,6 +14,8 @@ import {
   Plus,
   RotateCcw,
   Sparkles,
+  Star,
+  X,
 } from 'lucide-react'
 import { apiFetch } from '@/lib/api'
 import { AudioPlayer } from '@/components/ui/AudioPlayer'
@@ -771,7 +773,7 @@ function FlashcardsContent({
                 className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${!speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
               >
                 <BookOpen className="size-4 shrink-0" aria-hidden="true" />
-                {t('standardMode')}
+                <span className="sr-only sm:not-sr-only">{t('standardMode')}</span>
               </button>
               <button
                 aria-pressed={speakingMode}
@@ -789,7 +791,7 @@ function FlashcardsContent({
                 className={`focus-visible:outline-fl-accent inline-flex min-h-11 items-center justify-center gap-2 px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40 ${speakingMode ? 'bg-fl-fg text-fl-bg' : 'text-fl-muted-1 hover:bg-fl-surface-2 hover:text-fl-fg'}`}
               >
                 <Mic className="size-4 shrink-0" aria-hidden="true" />
-                {t('speakingMode')}
+                <span className="sr-only sm:not-sr-only">{t('speakingMode')}</span>
               </button>
             </div>
             {!speakingMode && <BackPreference preference={preference} />}
@@ -958,28 +960,32 @@ function FlashcardsContent({
                       {
                         key: 'again',
                         q: 0,
+                        Icon: X,
                         classes:
                           'border-fl-error-fg/60 text-fl-error-fg bg-fl-error-fg/10 hover:bg-fl-error-fg/20',
                       },
                       {
                         key: 'hard',
                         q: 3,
+                        Icon: Minus,
                         classes:
                           'border-fl-warning/60 text-fl-warning bg-fl-warning/10 hover:bg-fl-warning/20',
                       },
                       {
                         key: 'good',
                         q: 4,
+                        Icon: Check,
                         classes:
                           'border-fl-success/60 text-fl-success bg-fl-success/10 hover:bg-fl-success/20',
                       },
                       {
                         key: 'easy',
                         q: 5,
+                        Icon: Star,
                         classes:
                           'border-fl-accent text-fl-accent-fg bg-fl-accent hover:opacity-90',
                       },
-                    ].map(({ key, q, classes }) => (
+                    ].map(({ key, q, classes, Icon }) => (
                       <div key={q} className="space-y-2 text-center">
                         <button
                           disabled={
@@ -987,9 +993,12 @@ function FlashcardsContent({
                           }
                           onClick={() => reviewCard(q)}
                           aria-describedby={`flashcard-rating-${key}-hint`}
-                          className={`${classes} focus-visible:outline-fl-accent min-h-12 w-full rounded-full border px-2 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40`}
+                          className={`${classes} focus-visible:outline-fl-accent flex min-h-14 w-full flex-col items-center justify-center gap-1 rounded-2xl border px-2 py-2.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 disabled:cursor-not-allowed disabled:opacity-40`}
                         >
-                          {t(key)}
+                          <Icon className="size-5 shrink-0" aria-hidden="true" />
+                          <span className="text-xs font-semibold sm:text-sm">
+                            {t(key)}
+                          </span>
                         </button>
                         <p
                           id={`flashcard-rating-${key}-hint`}

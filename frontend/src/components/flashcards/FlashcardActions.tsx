@@ -177,7 +177,7 @@ export function FlashcardActions({
           }}
         >
           <Pencil className="size-4 shrink-0" aria-hidden="true" />
-          {t('editCard')}
+          <span className="sr-only sm:not-sr-only">{t('editCard')}</span>
         </button>
         <button
           disabled={disabled || pending || mode !== null}
@@ -189,7 +189,9 @@ export function FlashcardActions({
           ) : (
             <Pause className="size-4 shrink-0" aria-hidden="true" />
           )}
-          {card.is_suspended ? t('reactivate') : t('suspend')}
+          <span className="sr-only sm:not-sr-only">
+            {card.is_suspended ? t('reactivate') : t('suspend')}
+          </span>
         </button>
         <button
           disabled={disabled || pending || mode !== null}
@@ -201,7 +203,7 @@ export function FlashcardActions({
           }}
         >
           <Trash2 className="size-4 shrink-0" aria-hidden="true" />
-          {common('delete')}
+          <span className="sr-only sm:not-sr-only">{common('delete')}</span>
         </button>
       </div>
       {mode === 'edit' && (

@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Oppitunnistasi — paina Aloita kun olet valmis.",
     "goalAuto": "Istuntosi rakentuu heikoimmista verbin × aikamuodon yhdistelmistä sekoitettuna uusiin opittaviin.",
     "goalFocused": "Kohdennettu istunto oppitunnistasi — harjoitus käyttää vain tätä tavoitetta.",
-    "goalAutoTenses": "Kaikki aikamuodot"
+    "goalAutoTenses": "Kaikki aikamuodot",
+    "stemHint": "vartalo: {stem}- + pääte",
+    "mcqTypedNow": "Se on muoto — kirjoita se nyt."
   }
 }

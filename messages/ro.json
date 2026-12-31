@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Din lecția ta — apasă Începe când ești gata.",
     "goalAuto": "Sesiunea ta este construită din cele mai slabe combinații verb × timp, amestecate cu unele noi de învățat.",
     "goalFocused": "Sesiune direcționată din lecția ta — exercițiul va folosi doar acest obiectiv.",
-    "goalAutoTenses": "Toate timpurile"
+    "goalAutoTenses": "Toate timpurile",
+    "stemHint": "radicală: {stem}- + terminație",
+    "mcqTypedNow": "Asta e forma — acum scrie-o."
   }
 }

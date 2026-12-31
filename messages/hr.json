@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Iz tvoje lekcije — pritisni Započni kad si spreman.",
     "goalAuto": "Tvoja sesija gradi se iz tvojih najslabijih kombinacija glagol × vrijeme, pomiješanih s novima za učenje.",
     "goalFocused": "Usredotočena sesija iz tvoje lekcije — vježba će koristiti samo ovaj cilj.",
-    "goalAutoTenses": "Sva vremena"
+    "goalAutoTenses": "Sva vremena",
+    "stemHint": "osnova: {stem}- + nastavak",
+    "mcqTypedNow": "To je oblik — sada ga napiši."
   }
 }

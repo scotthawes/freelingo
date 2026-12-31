@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Von deiner Lektion — drücke Start, wenn du bereit bist.",
     "goalAuto": "Deine Sitzung wird aus deinen schwächsten Verb × Tempus-Kombinationen zusammengestellt, gemischt mit neuen.",
     "goalFocused": "Fokussierte Sitzung aus deiner Lektion — der Drill nutzt nur dieses Ziel.",
-    "goalAutoTenses": "Alle Zeiten"
+    "goalAutoTenses": "Alle Zeiten",
+    "stemHint": "Stamm: {stem}- + Endung",
+    "mcqTypedNow": "Das ist die Form — jetzt tippe sie."
   }
 }

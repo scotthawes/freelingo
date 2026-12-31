@@ -1,4 +1,5 @@
 import asyncio
+import random
 import copy
 import json
 import re
@@ -647,15 +648,22 @@ async def conjugation_mastery(
             select(
                 ConjugationAttempt.infinitive,
                 ConjugationAttempt.tense,
+                ConjugationAttempt.person,
                 ConjugationAttempt.correct,
             ).where(ConjugationAttempt.user_id == current_user.id)
         )
     ).all()
-    grouped: dict[tuple[str, str], dict] = {}
-    for infinitive, tense, correct in rows:
+    grouped: dict[tuple[str, str, int], dict] = {}
+    for infinitive, tense, person, correct in rows:
         bucket = grouped.setdefault(
-            (infinitive, tense),
-            {"infinitive": infinitive, "tense": tense, "correct": 0, "total": 0},
+            (infinitive, tense, person),
+            {
+                "infinitive": infinitive,
+                "tense": tense,
+                "person": person,
+                "correct": 0,
+                "total": 0,
+            },
         )
         bucket["total"] += 1
         if correct:
@@ -708,23 +716,118 @@ async def check_conjugation(
     else:
         example = f"{pronoun} {expected}."
     is_correct = _norm(answer) == _norm(expected)
-    db.add(
-        ConjugationAttempt(
-            user_id=current_user.id,
-            study_plan_id=plan.id,
-            infinitive=infinitive,
-            tense=tense,
-            person=person,
-            correct=is_correct,
+    if body.get("record", True):
+        db.add(
+            ConjugationAttempt(
+                user_id=current_user.id,
+                study_plan_id=plan.id,
+                infinitive=infinitive,
+                tense=tense,
+                person=person,
+                correct=is_correct,
+            )
         )
-    )
-    await db.commit()
+        await db.commit()
     return {
         "correct": is_correct,
         "expected": expected,
         "example_sentence": example,
         "person_label": pronoun,
     }
+
+
+@router.post("/conjugation/prompt")
+@limiter.limit("60/minute")
+async def conjugation_prompt(
+    request: Request,
+    current_user: User = Depends(get_current_user),
+) -> dict:
+    """Aid material for one prompt: MCQ options and the paradigm stem.
+
+    Deterministic from the conjugation engine. Records nothing: attempts
+    are recorded only through /conjugation/check.
+    """
+    from app.data.conjugation import TENSES, VERBS, conjugate
+
+    body = await request.json()
+    infinitive = str(body.get("infinitive") or "")
+    tense = str(body.get("tense") or "")
+    try:
+        person = int(body.get("person"))
+    except (TypeError, ValueError):
+        raise HTTPException(status_code=422, detail="person must be an integer 0-5") from None
+    negative = bool(body.get("negative"))
+    if (
+        infinitive not in VERBS
+        or tense not in TENSES
+        or not (0 <= person <= 5)
+        or (tense == "imperatif" and person not in (1, 3, 4))
+    ):
+        raise HTTPException(status_code=422, detail="Invalid verb, tense or person")
+
+    def _try(inf: str, t: str, per: int) -> str | None:
+        try:
+            return conjugate(inf, t, per, negative=negative)
+        except Exception:
+            return None
+
+    expected = conjugate(infinitive, tense, person, negative=negative)
+
+    allowed = [1, 3, 4] if tense == "imperatif" else list(range(6))
+    candidates: list[str] = []
+    for per in allowed:
+        if per != person:
+            form = _try(infinitive, tense, per)
+            if form:
+                candidates.append(form)
+    other_tenses = [t for t in TENSES if t != tense]
+    random.shuffle(other_tenses)
+    for t in other_tenses:
+        if t == "imperatif" and person not in (1, 3, 4):
+            continue
+        form = _try(infinitive, t, person)
+        if form:
+            candidates.append(form)
+    others_pool = [v for v in VERBS if v != infinitive]
+    random.shuffle(others_pool)
+    for inf in others_pool:
+        form = _try(inf, tense, person)
+        if form:
+            candidates.append(form)
+        if len(candidates) >= 6:
+            break
+
+    distractors: list[str] = []
+    for form in candidates:
+        if form != expected and form not in distractors:
+            distractors.append(form)
+        if len(distractors) == 3:
+            break
+    options = [expected, *distractors]
+    random.shuffle(options)
+
+    # Stem hint: longest common prefix of the affirmative paradigm forms.
+    forms = []
+    for per in allowed:
+        form = _try(infinitive, tense, per)
+        if form:
+            cleaned = form
+            for prefix in ("se ", "me ", "te ", "nous ", "vous ", "en "):
+                if cleaned.startswith(prefix):
+                    cleaned = cleaned[len(prefix):]
+                    break
+            forms.append(cleaned)
+    stem_hint = None
+    if forms:
+        stem = forms[0]
+        for form in forms[1:]:
+            i = 0
+            while i < len(stem) and i < len(form) and stem[i] == form[i]:
+                i += 1
+            stem = stem[:i]
+        stem_hint = stem if len(stem) >= 2 else None
+
+    return {"options": options, "stem_hint": stem_hint}
 
 
 @router.get("/reading-diet")

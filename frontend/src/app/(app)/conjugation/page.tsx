@@ -35,8 +35,6 @@ function allowedPersons(tense: string): number[] {
 
 type Tense = (typeof TENSES)[number]
 type Phase = 'setup' | 'drill' | 'summary'
-type AidLevel = 'aided' | 'hint' | 'unaided'
-
 interface VerbOption {
   infinitive: string
   group: string
@@ -47,6 +45,7 @@ interface VerbOption {
 interface MasteryEntry {
   infinitive: string
   tense: string
+  person: number
   correct: number
   total: number
 }
@@ -95,12 +94,12 @@ function splitStemEnding(form: string): [string, string] {
   return [head + word.slice(0, Math.max(1, word.length - 2)), word.slice(-2)]
 }
 
-function aidLevelFor(entry: MasteryEntry | undefined): AidLevel {
-  if (!entry || entry.total === 0) return 'aided'
-  const pct = entry.correct / entry.total
-  if (pct >= 0.8 && entry.total >= 5) return 'unaided'
-  if (pct < 0.5) return 'aided'
-  return 'hint'
+type AidStage = 0 | 1 | 2 | 3
+
+function initialStage(entry: MasteryEntry | undefined): AidStage {
+  if (!entry || entry.total === 0) return 2
+  if (entry.correct / entry.total < 0.5) return 1
+  return 0
 }
 
 function randomItem<T>(items: readonly T[]): T {
@@ -122,8 +121,13 @@ export default function ConjugationPage() {
   const [result, setResult] = useState<CheckResult | null>(null)
   const [checking, setChecking] = useState(false)
   const [score, setScore] = useState({ correct: 0, total: 0 })
-  const [showHint, setShowHint] = useState(false)
   const [deepLinked, setDeepLinked] = useState(false)
+  const [stage, setStage] = useState<AidStage>(0)
+  const [options, setOptions] = useState<string[]>([])
+  const [stemHintText, setStemHintText] = useState<string | null>(null)
+  const [wrongOptions, setWrongOptions] = useState<string[]>([])
+  const [recorded, setRecorded] = useState(false)
+  const [mcqDone, setMcqDone] = useState(false)
 
   const loadMastery = async () => {
     try {
@@ -163,8 +167,13 @@ export default function ConjugationPage() {
     }
   }, [])
 
-  const masteryFor = (infinitive: string, tenseValue: string) =>
-    mastery.find((m) => m.infinitive === infinitive && m.tense === tenseValue)
+  const masteryFor = (infinitive: string, tenseValue: string, person?: number) =>
+    mastery.find(
+      (m) =>
+        m.infinitive === infinitive &&
+        m.tense === tenseValue &&
+        (person === undefined || m.person === person)
+    )
 
   const pickCombo = (): {
     infinitive: string
@@ -215,13 +224,44 @@ export default function ConjugationPage() {
     }
   }
 
+  const fetchAidMaterial = async (target: typeof prompt) => {
+    if (!target) return
+    try {
+      const res = await apiFetch('/api/lessons/conjugation/prompt', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          infinitive: target.infinitive,
+          tense: target.tense,
+          person: target.person,
+          negative: target.negative,
+        }),
+      })
+      if (!res.ok) return
+      const data = (await res.json()) as { options: string[]; stem_hint: string | null }
+      setOptions(data.options)
+      setStemHintText(data.stem_hint)
+    } catch {
+      // Aids are best-effort: the typed form still works without them.
+    }
+  }
+
   const nextPrompt = () => {
     const combo = pickCombo()
     if (!combo) return
     setPrompt(combo)
     setAnswer('')
     setResult(null)
-    setShowHint(false)
+    setRecorded(false)
+    setMcqDone(false)
+    setWrongOptions([])
+    setOptions([])
+    setStemHintText(null)
+    const startStage = initialStage(
+      masteryFor(combo.infinitive, combo.tense, combo.person)
+    )
+    setStage(startStage)
+    if (startStage >= 1) void fetchAidMaterial(combo)
   }
 
   // Drilling starts when entering the drill phase (or arrives deep-linked).
@@ -241,9 +281,12 @@ export default function ConjugationPage() {
     void loadMastery()
   }
 
-  const check = async () => {
-    if (!prompt || checking || !answer.trim()) return
+  const check = async (answerText?: string, fromMcq = false) => {
+    if (!prompt || checking) return
+    const typed = (answerText ?? answer).trim()
+    if (!typed) return
     setChecking(true)
+    const record = !recorded
     try {
       const res = await apiFetch('/api/lessons/conjugation/check', {
         method: 'POST',
@@ -252,19 +295,33 @@ export default function ConjugationPage() {
           infinitive: prompt.infinitive,
           tense: prompt.tense,
           person: prompt.person,
-          answer: answer.trim(),
+          answer: typed,
           negative: prompt.negative,
+          record,
         }),
       })
       if (!res.ok) throw new Error(`${res.status}`)
       const data = (await res.json()) as CheckResult
-      setResult(data)
-      setScore((prev) => ({
-        correct: prev.correct + (data.correct ? 1 : 0),
-        total: prev.total + 1,
-      }))
-      void loadMastery()
-      if (!data.correct) {
+      setRecorded(true)
+      if (data.correct) {
+        if (record) {
+          setScore((prev) => ({ correct: prev.correct + 1, total: prev.total }))
+          void loadMastery()
+        }
+        if (fromMcq) {
+          // Recognition proven — now produce the form by typing it.
+          setMcqDone(true)
+          setStage(3)
+          setResult(null)
+          setAnswer('')
+          return
+        }
+        setResult(data)
+        setScore((prev) => ({ ...prev, total: prev.total + 1 }))
+        return
+      }
+      // Miss: escalate aids; the correct form is never shown before correction.
+      if (record && !fromMcq) {
         void apiFetch('/api/flashcards', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -275,7 +332,17 @@ export default function ConjugationPage() {
             translation: data.expected,
           }),
         })
+        void loadMastery()
       }
+      setResult(null)
+      if (fromMcq) {
+        setWrongOptions((prev) => [...prev, typed])
+        return
+      }
+      const nextStage: AidStage = stage === 0 ? 1 : 2
+      setStage(nextStage)
+      if (nextStage >= 1 && !stemHintText) void fetchAidMaterial(prompt)
+      setAnswer('')
     } catch {
       setFailed(true)
     } finally {
@@ -292,20 +359,9 @@ export default function ConjugationPage() {
   }
 
 
-  const promptAid: AidLevel | null = prompt
-    ? aidLevelFor(masteryFor(prompt.infinitive, prompt.tense))
-    : null
   const [expectedStem, expectedEnding] = result
     ? splitStemEnding(result.expected)
     : ['', '']
-  const stemHint = prompt
-    ? (() => {
-        // Preview the stem from the infinitive group rules (imparfait/futur stems).
-        const verb = verbs?.find((v) => v.infinitive === prompt.infinitive)
-        void verb
-        return TENSE_RULES[prompt.tense]
-      })()
-    : ''
 
   const goalLabel =
     focusedTense || focusedVerb
@@ -394,13 +450,35 @@ export default function ConjugationPage() {
                 prompt.infinitive}
             </TargetLanguageText>
 
-            {promptAid === 'aided' && (
-              <p className="text-fl-muted-1 max-w-md text-center text-sm">
-                {PERSONS[prompt.person]} ___ · {stemHint}
+            {stage >= 1 && stemHintText && (
+              <p role="status" className="text-fl-muted-1 max-w-md text-center text-sm">
+                {t('stemHint', { stem: stemHintText })}
+              </p>
+            )}
+            {mcqDone && (
+              <p role="status" className="text-fl-success max-w-md text-center text-sm font-semibold">
+                {t('mcqTypedNow')}
               </p>
             )}
 
-            {!result ? (
+            {stage === 2 && !result ? (
+              <div className="grid w-full max-w-md grid-cols-2 gap-2">
+                {options.map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    disabled={wrongOptions.includes(option) || checking}
+                    onClick={() => void check(option, true)}
+                    className={cn(
+                      'fl-btn-secondary min-h-14 rounded-2xl px-3 text-lg font-bold disabled:opacity-50',
+                      wrongOptions.includes(option) && 'line-through'
+                    )}
+                  >
+                    {option}
+                  </button>
+                ))}
+              </div>
+            ) : !result ? (
               <form
                 className="flex w-full max-w-md gap-2"
                 onSubmit={(event) => {
@@ -462,25 +540,6 @@ export default function ConjugationPage() {
               </div>
             )}
 
-            {promptAid === 'hint' && result && !result.correct && (
-              <p className="text-fl-muted-1 max-w-md text-center text-sm">
-                {stemHint}
-              </p>
-            )}
-            {promptAid === 'aided' && !result && (
-              <button
-                type="button"
-                onClick={() => setShowHint((value) => !value)}
-                className="fl-btn-text text-sm"
-              >
-                {showHint ? t('hideHint') : t('showHint')}
-              </button>
-            )}
-            {promptAid === 'aided' && showHint && (
-              <p className="text-fl-muted-1 max-w-md text-center text-sm">
-                {TENSE_RULES[prompt.tense]}
-              </p>
-            )}
           </div>
 
         </div>

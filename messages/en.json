@@ -2803,6 +2803,8 @@
     "deepLinkNote": "From your lesson — press Start when ready.",
     "goalAuto": "Your session is built from your weakest verb × tense combinations, mixed with unseen ones to learn.",
     "goalFocused": "Focused session from your lesson — the drill will use only this target.",
-    "goalAutoTenses": "All tenses"
+    "goalAutoTenses": "All tenses",
+    "stemHint": "stem: {stem}- + ending",
+    "mcqTypedNow": "That's the form — now type it."
   }
 }

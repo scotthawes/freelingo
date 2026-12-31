@@ -2803,6 +2803,8 @@
     "deepLinkNote": "레슨에서 왔습니다. 준비되면 시작을 누르세요.",
     "goalAuto": "세션은 가장 약한 동사×시제 조합과 새로 배울 것들이 섞여 구성됩니다.",
     "goalFocused": "레슨에서 온 집중 세션입니다. 드릴은 이 목표만 사용합니다.",
-    "goalAutoTenses": "모든 시제"
+    "goalAutoTenses": "모든 시제",
+    "stemHint": "어간: {stem}- + 어미",
+    "mcqTypedNow": "그 형태입니다. 이제 입력하세요."
   }
 }

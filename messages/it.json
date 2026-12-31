@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Dalla tua lezione — premi Inizia quando sei pronto.",
     "goalAuto": "La tua sessione è costruita dalle combinazioni verbo × tempo più deboli, mescolate a nuove da imparare.",
     "goalFocused": "Sessione mirata dalla tua lezione: l'esercizio userà solo questo obiettivo.",
-    "goalAutoTenses": "Tutti i tempi"
+    "goalAutoTenses": "Tutti i tempi",
+    "stemHint": "radicale: {stem}- + desinenza",
+    "mcqTypedNow": "È la forma giusta — ora scrivila."
   }
 }

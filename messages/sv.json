@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Från din lektion — tryck på Start när du är redo.",
     "goalAuto": "Din session byggs av dina svagaste verb × tempus-kombinationer, blandat med nya att lära sig.",
     "goalFocused": "Fokuserad session från din lektion — övningen använder bara detta mål.",
-    "goalAutoTenses": "Alla tider"
+    "goalAutoTenses": "Alla tider",
+    "stemHint": "stam: {stem}- + ändelse",
+    "mcqTypedNow": "Det är formen — skriv den nu."
   }
 }

@@ -2803,6 +2803,8 @@
     "deepLinkNote": "来自你的课程——准备好后点击开始。",
     "goalAuto": "你的会话由你最弱的动词×时态组合构成，并混入待学的新组合。",
     "goalFocused": "来自你的课程的专注会话——练习只使用这个目标。",
-    "goalAutoTenses": "所有时态"
+    "goalAutoTenses": "所有时态",
+    "stemHint": "词干：{stem}- + 结尾",
+    "mcqTypedNow": "这就是正确形式——现在输入它。"
   }
 }

@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Desde tu lección: pulsa Empezar cuando estés listo.",
     "goalAuto": "Tu sesión se construye desde tus combinaciones verbo × tiempo más débiles, mezcladas con otras nuevas por aprender.",
     "goalFocused": "Sesión enfocada desde tu lección: el ejercicio usará solo este objetivo.",
-    "goalAutoTenses": "Todos los tiempos"
+    "goalAutoTenses": "Todos los tiempos",
+    "stemHint": "raíz: {stem}- + terminación",
+    "mcqTypedNow": "Esa es la forma: ahora escríbela."
   }
 }

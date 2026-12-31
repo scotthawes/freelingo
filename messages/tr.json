@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Dersinden — hazır olduğunda Başlat'a bas.",
     "goalAuto": "Oturumun, en zayıf fiil × zaman kombinasyonlarından ve öğrenilecek yenilerden karma oluşturuluyor.",
     "goalFocused": "Dersinden odaklı oturum — alıştırma yalnızca bu hedefi kullanacak.",
-    "goalAutoTenses": "Tüm zamanlar"
+    "goalAutoTenses": "Tüm zamanlar",
+    "stemHint": "kök: {stem}- + ek",
+    "mcqTypedNow": "İşte form — şimdi yaz."
   }
 }

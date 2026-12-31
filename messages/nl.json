@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Uit je les — druk op Starten als je er klaar voor bent.",
     "goalAuto": "Je sessie is opgebouwd uit je zwakste werkwoord × tijd-combinaties, gemengd met nieuwe om te leren.",
     "goalFocused": "Gerichte sessie uit je les — de oefening gebruikt alleen dit doel.",
-    "goalAutoTenses": "Alle tijden"
+    "goalAutoTenses": "Alle tijden",
+    "stemHint": "stam: {stem}- + uitgang",
+    "mcqTypedNow": "Dat is de vorm — typ hem nu."
   }
 }

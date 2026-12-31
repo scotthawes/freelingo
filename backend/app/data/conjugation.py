@@ -194,6 +194,8 @@ def _imparfait_stem(verb: dict) -> str:
 def _future_stem(verb: dict) -> str:
     if verb.get("future_stem"):
         return verb["future_stem"]
+    if verb.get("group") == "re" and verb["infinitive"].endswith("e"):
+        return verb["infinitive"][:-1]
     return verb["infinitive"]
 
 

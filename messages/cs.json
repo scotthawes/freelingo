@@ -2803,6 +2803,8 @@
     "deepLinkNote": "Z vaší lekce — stiskněte Začít, až budete připraveni.",
     "goalAuto": "Vaše relace je postavena z vašich nejslabších kombinací sloveso × čas, smíchaná s novými k naučení.",
     "goalFocused": "Zaměřená relace z vaší lekce — cvičení použije pouze tento cíl.",
-    "goalAutoTenses": "Všechny časy"
+    "goalAutoTenses": "Všechny časy",
+    "stemHint": "kmen: {stem}- + koncovka",
+    "mcqTypedNow": "To je tvar — teď ho napiš."
   }
 }

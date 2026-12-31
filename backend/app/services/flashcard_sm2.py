@@ -125,6 +125,7 @@ async def translate_flashcards(
         ],
         TranslationBatch,
         deadline=deadline,
+        light=True,
     )
     return [item.translation for item in sorted(result.translations, key=lambda item: item.index)]
 
@@ -189,5 +190,6 @@ async def lookup_word(
     result = await llm_adapter.structured_output(
         [{"role": "system", "content": prompt}],
         _LookupFlashcard,
+        light=True,
     )
     return result

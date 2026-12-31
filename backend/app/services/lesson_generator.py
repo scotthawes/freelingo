@@ -438,6 +438,7 @@ async def evaluate_pronunciation(
     result = await llm_adapter.structured_output(
         [{"role": "system", "content": eval_prompt}],
         PronunciationEvaluation,
+        light=True,
     )
     return result
 
@@ -467,5 +468,6 @@ async def evaluate_fill_blank(
     result = await llm_adapter.structured_output(
         [{"role": "system", "content": eval_prompt}],
         FillBlankEvaluation,
+        light=True,
     )
     return result

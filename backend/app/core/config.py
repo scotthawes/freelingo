@@ -16,6 +16,11 @@ class Settings(BaseSettings):
     LLM_PROVIDER: Literal["ollama", "openai", "anthropic", "deepseek"] = "ollama"
     OLLAMA_BASE_URL: str = "http://host.docker.internal:11434"
     OLLAMA_MODEL: str = ""
+    # Lightweight-task routing (evaluations/translations): local model by
+    # default so high-frequency formulaic calls stay off the main provider.
+    LIGHT_LLM_PROVIDER: str = "ollama"
+    LIGHT_LLM_MODEL: str = "gemma4:e4b"
+    LIGHT_OLLAMA_BASE_URL: str = "http://ollama:11434"
     EXERCISE_GENERATION_TIMEOUT_SECONDS: int = Field(default=600, ge=1)
     OPENAI_API_KEY: str = ""
     OPENAI_MODEL: str = ""

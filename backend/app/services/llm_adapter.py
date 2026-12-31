@@ -944,8 +944,18 @@ class LLMAdapter:
         return content
 
     async def structured_output(
-        self, messages: list[dict], schema: type[BaseModel], *, deadline: float | None = None
+        self,
+        messages: list[dict],
+        schema: type[BaseModel],
+        *,
+        deadline: float | None = None,
+        light: bool = False,
     ) -> BaseModel:
+        if light and light_llm_adapter is not self:
+            try:
+                return await light_llm_adapter._structured_via_json(messages, schema, deadline=deadline)
+            except Exception:
+                pass  # fall through to the main provider
         # Use JSON mode for all providers — more reliable across versions
         if deadline is None:
             return await self._structured_via_json(messages, schema)
@@ -1168,6 +1178,29 @@ class LLMAdapter:
 
 
 llm_adapter = LLMAdapter()
+
+
+def _make_light_adapter() -> LLMAdapter:
+    """Second adapter pinned to the configured light (local) model."""
+    adapter = LLMAdapter()
+    provider = (settings.LIGHT_LLM_PROVIDER or "").strip().lower()
+    if provider in {"ollama", "openai", "anthropic", "deepseek"}:
+        adapter.provider = provider
+        adapter._settings.LLM_PROVIDER = provider  # type: ignore[assignment]
+    light_model = (settings.LIGHT_LLM_MODEL or "").strip()
+    if light_model:
+        setattr(adapter._settings, f"{adapter.provider.upper()}_MODEL", light_model)
+    if adapter.provider == "ollama":
+        # The main OLLAMA_BASE_URL may point at a hosted endpoint (DB-driven
+        # provider switches); light traffic always uses the local service.
+        adapter._settings.OLLAMA_BASE_URL = settings.LIGHT_OLLAMA_BASE_URL
+    adapter.__dict__.pop("model", None)
+    adapter.__dict__.pop("client", None)
+    adapter.__dict__.pop("_anthropic", None)
+    return adapter
+
+
+light_llm_adapter = _make_light_adapter()
 
 
 def parse_llm_json(raw: str) -> dict:

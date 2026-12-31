@@ -128,6 +128,7 @@ export default function ConjugationPage() {
   const [wrongOptions, setWrongOptions] = useState<string[]>([])
   const [recorded, setRecorded] = useState(false)
   const [mcqDone, setMcqDone] = useState(false)
+  const [startedAtMcq, setStartedAtMcq] = useState(false)
 
   const loadMastery = async () => {
     try {
@@ -260,6 +261,7 @@ export default function ConjugationPage() {
     const startStage = initialStage(
       masteryFor(combo.infinitive, combo.tense, combo.person)
     )
+    setStartedAtMcq(startStage === 2)
     setStage(startStage)
     if (startStage >= 1) void fetchAidMaterial(combo)
   }
@@ -308,8 +310,15 @@ export default function ConjugationPage() {
           setScore((prev) => ({ correct: prev.correct + 1, total: prev.total }))
           void loadMastery()
         }
+        if (fromMcq && startedAtMcq) {
+          // First encounter: recognition completes the prompt. Typed
+          // production enters at the stem-aided stage from here on.
+          setResult(data)
+          setScore((prev) => ({ ...prev, total: prev.total + 1 }))
+          return
+        }
         if (fromMcq) {
-          // Recognition proven — now produce the form by typing it.
+          // Recognition proven after a miss — now produce the form by typing it.
           setMcqDone(true)
           setStage(3)
           setResult(null)

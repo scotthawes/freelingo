@@ -558,7 +558,16 @@
     "description": "Miejsce do utrwalania zdobytej wiedzy i dalszego ćwiczenia języków w krótkich rozgrywkach.",
     "emptyTitle": "Przygotowujemy pierwsze gry",
     "emptyDescription": "Nie ma jeszcze dostępnych gier. Będziemy dodawać nowe aktywności; tymczasem możesz kontynuować naukę ze swoim planem.",
-    "goToPlan": "Przejdź do mojego planu"
+    "goToPlan": "Przejdź do mojego planu",
+    "quiEstCeTitle": "Kim jest ta osoba?",
+    "quiEstCeDescription": "Odgadnij postać z francuskiego opisu, eliminując tych, którzy nie pasują.",
+    "quiEstCeHowTo": "Przeczytaj opis, stuknij karty, aby wyeliminować niepasujących, a następnie wybierz swoją osobę.",
+    "quiEstCeGuess": "To ta osoba!",
+    "quiEstCeGuessButton": "To ona/on",
+    "quiEstCeGuessesLeft": "Pozostałe próby:",
+    "quiEstCeNewGame": "Nowa gra",
+    "quiEstCeWin": "Dobrze — trafione!",
+    "quiEstCeLose": "Koniec prób — to była/to był:"
   },
   "nav": {
     "situations": "Codzienne sytuacje",

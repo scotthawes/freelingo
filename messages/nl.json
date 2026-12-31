@@ -558,7 +558,16 @@
     "description": "Een plek om het geleerde te versterken en talen te blijven oefenen met korte spellen.",
     "emptyTitle": "We bereiden de eerste spellen voor",
     "emptyDescription": "Er zijn nog geen spellen beschikbaar. We zullen nieuwe activiteiten toevoegen; ondertussen kun je verder leren met je studieplan.",
-    "goToPlan": "Naar mijn plan"
+    "goToPlan": "Naar mijn plan",
+    "quiEstCeTitle": "Wie is het?",
+    "quiEstCeDescription": "Raad het personage uit een Franse beschrijving door te elimineren wie niet past.",
+    "quiEstCeHowTo": "Lees de beschrijving, tik op kaarten om uit te sluiten wie niet past en kies dan je persoon.",
+    "quiEstCeGuess": "Dat is de persoon!",
+    "quiEstCeGuessButton": "Dat is zij/hij",
+    "quiEstCeGuessesLeft": "Resterende pogingen:",
+    "quiEstCeNewGame": "Nieuw spel",
+    "quiEstCeWin": "Correct — goed gezien!",
+    "quiEstCeLose": "Geen pogingen meer — het was:"
   },
   "nav": {
     "situations": "Alledaagse situaties",

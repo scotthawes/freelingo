@@ -558,7 +558,16 @@
     "description": "Ein Bereich, um Gelerntes zu festigen und mit kurzen Spielen weiter Sprachen zu üben.",
     "emptyTitle": "Wir bereiten die ersten Spiele vor",
     "emptyDescription": "Es sind noch keine Spiele verfügbar. Wir werden neue Aktivitäten hinzufügen. Bis dahin kannst du mit deinem Lernplan weiterlernen.",
-    "goToPlan": "Zu meinem Plan"
+    "goToPlan": "Zu meinem Plan",
+    "quiEstCeTitle": "Wer ist das?",
+    "quiEstCeDescription": "Errate die Person anhand einer französischen Beschreibung, indem du ausschließt, wer nicht passt.",
+    "quiEstCeHowTo": "Lies die Beschreibung, tippe Karten an, um Unpassende auszuschließen, und wähle dann deine Person.",
+    "quiEstCeGuess": "Das ist die Person!",
+    "quiEstCeGuessButton": "Das ist sie/er",
+    "quiEstCeGuessesLeft": "Übrige Versuche:",
+    "quiEstCeNewGame": "Neues Spiel",
+    "quiEstCeWin": "Richtig — gut erkannt!",
+    "quiEstCeLose": "Keine Versuche mehr — es war:"
   },
   "nav": {
     "situations": "Alltagssituationen",

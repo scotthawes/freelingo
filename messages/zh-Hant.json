@@ -558,7 +558,16 @@
     "description": "玩幾個小遊戲，鞏固學過的知識，讓語言練習輕鬆繼續。",
     "emptyTitle": "首批遊戲正在準備中",
     "emptyDescription": "暫時沒有可玩的遊戲。我們會陸續推出新活動，在此期間，你可以繼續按學習計畫學習。",
-    "goToPlan": "前往我的計畫"
+    "goToPlan": "前往我的計畫",
+    "quiEstCeTitle": "這是誰？",
+    "quiEstCeDescription": "根據法語描述排除不符的人物來猜角色。",
+    "quiEstCeHowTo": "閱讀描述，點擊卡片排除不符的人，然後選擇你的人選並猜測。",
+    "quiEstCeGuess": "就是這個人！",
+    "quiEstCeGuessButton": "是她/他",
+    "quiEstCeGuessesLeft": "剩餘次數：",
+    "quiEstCeNewGame": "新遊戲",
+    "quiEstCeWin": "答對了！",
+    "quiEstCeLose": "次數用完——是："
   },
   "nav": {
     "situations": "生活情境對話",

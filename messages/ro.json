@@ -558,7 +558,16 @@
     "description": "Un spațiu pentru a consolida ce ai învățat și a continua să exersezi limbile prin jocuri scurte.",
     "emptyTitle": "Pregătim primele jocuri",
     "emptyDescription": "Nu există încă jocuri disponibile. Vom adăuga activități noi; între timp, poți continua să înveți cu planul tău de studiu.",
-    "goToPlan": "Mergi la planul meu"
+    "goToPlan": "Mergi la planul meu",
+    "quiEstCeTitle": "Cine este?",
+    "quiEstCeDescription": "Ghicește personajul dintr-o descriere în franceză eliminându-i pe cei care nu se potrivesc.",
+    "quiEstCeHowTo": "Citește descrierea, atinge cărțile pentru a-i elimina pe cei care nu se potrivesc, apoi alege-ți persoana.",
+    "quiEstCeGuess": "Este acea persoană!",
+    "quiEstCeGuessButton": "Este ea/el",
+    "quiEstCeGuessesLeft": "Încercări rămase:",
+    "quiEstCeNewGame": "Joc nou",
+    "quiEstCeWin": "Corect — bine observat!",
+    "quiEstCeLose": "Fără încercări — era:"
   },
   "nav": {
     "situations": "Situații cotidiene",

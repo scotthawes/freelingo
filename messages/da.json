@@ -558,7 +558,16 @@
     "description": "Et sted, hvor du kan styrke det, du har lært, og fortsætte med at øve sprog gennem korte spil.",
     "emptyTitle": "Vi forbereder de første spil",
     "emptyDescription": "Der er endnu ingen spil tilgængelige. Vi tilføjer nye aktiviteter; i mellemtiden kan du fortsætte med at lære med din studieplan.",
-    "goToPlan": "Gå til min plan"
+    "goToPlan": "Gå til min plan",
+    "quiEstCeTitle": "Hvem er det?",
+    "quiEstCeDescription": "Gæt karakteren ud fra en fransk beskrivelse ved at udelukke dem, der ikke passer.",
+    "quiEstCeHowTo": "Læs beskrivelsen, tryk på kort for at udelukke dem, der ikke passer, og vælg din person.",
+    "quiEstCeGuess": "Det er den person!",
+    "quiEstCeGuessButton": "Det er hende/ham",
+    "quiEstCeGuessesLeft": "Gæt tilbage:",
+    "quiEstCeNewGame": "Nyt spil",
+    "quiEstCeWin": "Korrekt — godt set!",
+    "quiEstCeLose": "Ingen gæt tilbage — det var:"
   },
   "nav": {
     "situations": "Hverdagssituationer",

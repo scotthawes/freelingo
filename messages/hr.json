@@ -558,7 +558,16 @@
     "description": "Prostor za utvrđivanje naučenog i nastavak vježbanja jezika kroz kratke igre.",
     "emptyTitle": "Pripremamo prve igre",
     "emptyDescription": "Još nema dostupnih igara. Dodavat ćemo nove aktivnosti; u međuvremenu možeš nastaviti učiti uz svoj plan učenja.",
-    "goToPlan": "Idi na moj plan"
+    "goToPlan": "Idi na moj plan",
+    "quiEstCeTitle": "Tko je to?",
+    "quiEstCeDescription": "Pogodi lik iz opisa na francuskom eliminirajući one koji ne odgovaraju.",
+    "quiEstCeHowTo": "Pročitaj opis, dodirni karte da eliminiraš one koji ne odgovaraju i odaberi svoju osobu.",
+    "quiEstCeGuess": "To je ta osoba!",
+    "quiEstCeGuessButton": "To je ona/on",
+    "quiEstCeGuessesLeft": "Preostali pokušaji:",
+    "quiEstCeNewGame": "Nova igra",
+    "quiEstCeWin": "Točno — dobro uočeno!",
+    "quiEstCeLose": "Ponestalo pokušaja — bio/bila je to:"
   },
   "nav": {
     "situations": "Svakodnevne situacije",

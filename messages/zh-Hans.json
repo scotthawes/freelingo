@@ -558,7 +558,16 @@
     "description": "玩几个小游戏，巩固学过的知识，让语言练习轻松继续。",
     "emptyTitle": "首批游戏正在准备中",
     "emptyDescription": "暂时没有可玩的游戏。我们会陆续推出新活动，在此期间，你可以继续按学习计划学习。",
-    "goToPlan": "前往我的计划"
+    "goToPlan": "前往我的计划",
+    "quiEstCeTitle": "这是谁？",
+    "quiEstCeDescription": "根据法语描述排除不符的人物来猜角色。",
+    "quiEstCeHowTo": "阅读描述，点击卡片排除不符的人，然后选择你的人选并猜测。",
+    "quiEstCeGuess": "就是这个人！",
+    "quiEstCeGuessButton": "是她/他",
+    "quiEstCeGuessesLeft": "剩余次数：",
+    "quiEstCeNewGame": "新游戏",
+    "quiEstCeWin": "答对了！",
+    "quiEstCeLose": "次数用完——是："
   },
   "nav": {
     "situations": "生活情景对话",

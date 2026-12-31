@@ -558,7 +558,16 @@
     "description": "A space to reinforce what you have learnt and keep practising languages with short games.",
     "emptyTitle": "We are preparing the first games",
     "emptyDescription": "There are no games available yet. We will be adding new activities; in the meantime, you can keep learning with your study plan.",
-    "goToPlan": "Go to my plan"
+    "goToPlan": "Go to my plan",
+    "quiEstCeTitle": "Who is it?",
+    "quiEstCeDescription": "Guess the character from a French description by eliminating who doesn't fit.",
+    "quiEstCeHowTo": "Read the description, tap cards to cross out who doesn't match, then pick your person and guess.",
+    "quiEstCeGuess": "That's them!",
+    "quiEstCeGuessButton": "That's them",
+    "quiEstCeGuessesLeft": "Guesses left:",
+    "quiEstCeNewGame": "New game",
+    "quiEstCeWin": "Correct — well spotted!",
+    "quiEstCeLose": "Out of guesses — it was:"
   },
   "nav": {
     "situations": "Everyday situations",

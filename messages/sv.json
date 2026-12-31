@@ -558,7 +558,16 @@
     "description": "En plats för att befästa det du har lärt dig och fortsätta öva språk med korta spel.",
     "emptyTitle": "Vi förbereder de första spelen",
     "emptyDescription": "Det finns inga spel tillgängliga ännu. Vi kommer att lägga till nya aktiviteter; under tiden kan du fortsätta lära dig med din studieplan.",
-    "goToPlan": "Gå till min plan"
+    "goToPlan": "Gå till min plan",
+    "quiEstCeTitle": "Vem är det?",
+    "quiEstCeDescription": "Gissa karaktären från en fransk beskrivning genom att eliminera dem som inte passar.",
+    "quiEstCeHowTo": "Läs beskrivningen, tryck på kort för att eliminera dem som inte passar och välj sedan din person.",
+    "quiEstCeGuess": "Det är den personen!",
+    "quiEstCeGuessButton": "Det är hon/han",
+    "quiEstCeGuessesLeft": "Gissningar kvar:",
+    "quiEstCeNewGame": "Nytt spel",
+    "quiEstCeWin": "Rätt — bra sett!",
+    "quiEstCeLose": "Inga gissningar kvar — det var:"
   },
   "nav": {
     "situations": "Vardagssituationer",

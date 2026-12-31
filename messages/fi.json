@@ -558,7 +558,16 @@
     "description": "Paikka, jossa voit vahvistaa oppimaasi ja jatkaa kielten harjoittelua lyhyillä peleillä.",
     "emptyTitle": "Valmistelemme ensimmäisiä pelejä",
     "emptyDescription": "Pelejä ei ole vielä saatavilla. Lisäämme uusia tehtäviä; sillä välin voit jatkaa opiskelua oman opiskelusuunnitelmasi mukaan.",
-    "goToPlan": "Siirry omaan suunnitelmaan"
+    "goToPlan": "Siirry omaan suunnitelmaan",
+    "quiEstCeTitle": "Kuka se on?",
+    "quiEstCeDescription": "Arvaa hahmo ranskalaisesta kuvauksesta eliminoimalla ne, jotka eivät sovi.",
+    "quiEstCeHowTo": "Lue kuvaus, napauta kortteja sulkeaksesi pois ne, jotka eivät sovi, ja valitse henkilsi.",
+    "quiEstCeGuess": "Se on tuo henkilö!",
+    "quiEstCeGuessButton": "Se on hän",
+    "quiEstCeGuessesLeft": "Arvauksia jäljellä:",
+    "quiEstCeNewGame": "Uusi peli",
+    "quiEstCeWin": "Oikein — hyvin havaittu!",
+    "quiEstCeLose": "Arvaukset loppuivat — se oli:"
   },
   "nav": {
     "situations": "Arjen tilanteet",

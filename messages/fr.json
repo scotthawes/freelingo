@@ -558,7 +558,16 @@
     "description": "Un espace pour consolider tes acquis et continuer à pratiquer les langues avec des parties courtes.",
     "emptyTitle": "Nous préparons les premiers jeux",
     "emptyDescription": "Aucun jeu n'est encore disponible. Nous ajouterons de nouvelles activités ; en attendant, tu peux continuer à apprendre avec ton plan d'étude.",
-    "goToPlan": "Aller à mon plan"
+    "goToPlan": "Aller à mon plan",
+    "quiEstCeTitle": "Qui est-ce ?",
+    "quiEstCeDescription": "Devine le personnage à partir d'une description en français en éliminant ceux qui ne correspondent pas.",
+    "quiEstCeHowTo": "Lis la description, touche les cartes pour éliminer ceux qui ne correspondent pas, puis choisis ta personne et devine.",
+    "quiEstCeGuess": "C'est cette personne !",
+    "quiEstCeGuessButton": "C'est elle/lui",
+    "quiEstCeGuessesLeft": "Essais restants :",
+    "quiEstCeNewGame": "Nouvelle partie",
+    "quiEstCeWin": "Correct — bien vu !",
+    "quiEstCeLose": "Plus d'essais — c'était :"
   },
   "nav": {
     "situations": "Situations du quotidien",

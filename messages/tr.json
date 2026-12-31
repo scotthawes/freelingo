@@ -558,7 +558,16 @@
     "description": "Öğrendiklerini pekiştirmek ve kısa oyunlarla dil pratiğine devam etmek için bir alan.",
     "emptyTitle": "İlk oyunları hazırlıyoruz",
     "emptyDescription": "Henüz kullanıma hazır oyun yok. Yeni etkinlikler ekleyeceğiz; bu sırada çalışma planınla öğrenmeye devam edebilirsin.",
-    "goToPlan": "Planıma git"
+    "goToPlan": "Planıma git",
+    "quiEstCeTitle": "Kim bu?",
+    "quiEstCeDescription": "Fransızca bir açıklamadan karakteri, uymayanları eleyerek tahmin et.",
+    "quiEstCeHowTo": "Açıklamayı oku, uymayanları elemek için kartlara dokun ve kişinin seç.",
+    "quiEstCeGuess": "İşte o kişi!",
+    "quiEstCeGuessButton": "O kişi",
+    "quiEstCeGuessesLeft": "Kalan tahmin:",
+    "quiEstCeNewGame": "Yeni oyun",
+    "quiEstCeWin": "Doğru — iyi fark ettin!",
+    "quiEstCeLose": "Tahmin kalmadı — o şuydu:"
   },
   "nav": {
     "situations": "Günlük yaşam durumları",

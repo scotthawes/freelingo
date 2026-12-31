@@ -558,7 +558,16 @@
     "description": "短いゲームで、学んだ言葉や文法を楽しく復習しましょう。",
     "emptyTitle": "最初のゲームを準備しています",
     "emptyDescription": "現在プレイできるゲームはありません。新しいゲームが加わるまで、学習プランで学習を続けられます。",
-    "goToPlan": "学習プランを開く"
+    "goToPlan": "学習プランを開く",
+    "quiEstCeTitle": "誰でしょう？",
+    "quiEstCeDescription": "フランス語の説明から、合わない人物を消してキャラクターを当ててください。",
+    "quiEstCeHowTo": "説明を読み、合わないカードをタップして除外し、人物を選んで当ててください。",
+    "quiEstCeGuess": "その人です！",
+    "quiEstCeGuessButton": "その人",
+    "quiEstCeGuessesLeft": "残りの試行回数：",
+    "quiEstCeNewGame": "新しいゲーム",
+    "quiEstCeWin": "正解です！",
+    "quiEstCeLose": "試行回数終了 — 正解は："
   },
   "nav": {
     "situations": "場面別会話",

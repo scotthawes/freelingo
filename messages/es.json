@@ -558,7 +558,16 @@
     "description": "Un espacio para reforzar lo aprendido y seguir practicando idiomas con partidas cortas.",
     "emptyTitle": "Estamos preparando los primeros juegos",
     "emptyDescription": "Todavía no hay juegos disponibles. Iremos añadiendo nuevas actividades; mientras tanto, puedes seguir aprendiendo en tu plan de estudio.",
-    "goToPlan": "Ir a mi plan"
+    "goToPlan": "Ir a mi plan",
+    "quiEstCeTitle": "¿Quién es?",
+    "quiEstCeDescription": "Adivina el personaje a partir de una descripción en francés eliminando a quien no encaja.",
+    "quiEstCeHowTo": "Lee la descripción, toca las cartas para descartar a quien no encaja y elige a tu persona.",
+    "quiEstCeGuess": "¡Es esa persona!",
+    "quiEstCeGuessButton": "Es ella/él",
+    "quiEstCeGuessesLeft": "Intentos restantes:",
+    "quiEstCeNewGame": "Juego nuevo",
+    "quiEstCeWin": "¡Correcto! ¡Bien visto!",
+    "quiEstCeLose": "Sin intentos — era:"
   },
   "nav": {
     "situations": "Situaciones cotidianas",

@@ -558,7 +558,16 @@
     "description": "Zopakujte si, co už umíte, a procvičujte jazyk v krátkých hrách.",
     "emptyTitle": "Připravujeme první hry",
     "emptyDescription": "Zatím tu nejsou žádné hry. Nové aktivity budou přibývat. Mezitím můžete pokračovat ve svém studijním plánu.",
-    "goToPlan": "Přejít na můj studijní plán"
+    "goToPlan": "Přejít na můj studijní plán",
+    "quiEstCeTitle": "Kdo to je?",
+    "quiEstCeDescription": "Uhodněte postavu z francouzského popisu tím, že vyloučíte ty, kteří neodpovídají.",
+    "quiEstCeHowTo": "Přečtěte si popis, klepněte na karty a vyřaďte ty, kteří neodpovídají, a vyberte svou osobu.",
+    "quiEstCeGuess": "To je ta osoba!",
+    "quiEstCeGuessButton": "To je ona/on",
+    "quiEstCeGuessesLeft": "Zbývající pokusy:",
+    "quiEstCeNewGame": "Nová hra",
+    "quiEstCeWin": "Správně — dobře postřehnuto!",
+    "quiEstCeLose": "Došly pokusy — byla to:"
   },
   "nav": {
     "situations": "Každodenní situace",

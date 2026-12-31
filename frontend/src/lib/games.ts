@@ -26,4 +26,10 @@ export const availableGames: readonly GameDefinition[] = [
     titleKey: 'vocabularyPairsTitle',
     descriptionKey: 'vocabularyPairsDescription',
   },
+  {
+    id: 'qui-est-ce',
+    href: '/games/qui-est-ce',
+    titleKey: 'quiEstCeTitle',
+    descriptionKey: 'quiEstCeDescription',
+  },
 ]
